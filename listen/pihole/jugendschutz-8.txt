@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 8 von 9
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.906
 0.0.0.0 site-de-rencontre-pute.blogspot.fr
 0.0.0.0 site-de-rencontre-pute.blogspot.gr
 0.0.0.0 site-de-rencontre-pute.blogspot.hk
@@ -13702,7 +13702,6 @@
 0.0.0.0 sku-auto.com.my
 0.0.0.0 skuadwhatsapp18hd.sangegrup.cf
 0.0.0.0 skuangayrimenkul.com
-0.0.0.0 skuawill.com
 0.0.0.0 skuawillbil.com
 0.0.0.0 skubets.com
 0.0.0.0 skucfggcidnmjowl.com
@@ -16314,7 +16313,6 @@
 0.0.0.0 skypedates.com
 0.0.0.0 skypedatingcoach.ph
 0.0.0.0 skypedirtyguys.ph
-0.0.0.0 skypedong.com
 0.0.0.0 skypeepcams.com
 0.0.0.0 skypeepz.com
 0.0.0.0 skypeepzangiehot.blogspot.com
@@ -17132,7 +17130,6 @@
 0.0.0.0 skyrosexploring.gr
 0.0.0.0 skyrosexsdct.com
 0.0.0.0 skyrslutol.private.postgres.database.azure.com
-0.0.0.0 skyrxshop.com
 0.0.0.0 skys-hills-casino.nl
 0.0.0.0 skys-lingerie.com
 0.0.0.0 skysatservices.co.uk
@@ -97742,7 +97739,6 @@
 0.0.0.0 sobregayrotos.tumblr.com
 0.0.0.0 sobreholanda.com
 0.0.0.0 sobrelasapuestasenfutbol.com
-0.0.0.0 sobrenaturalbr.net
 0.0.0.0 sobrepoker.info
 0.0.0.0 sobreporno.com
 0.0.0.0 sobrerodasexpress.com
@@ -99990,7 +99986,6 @@
 0.0.0.0 soclever.com.sg
 0.0.0.0 soclo.net
 0.0.0.0 soclogin.in
-0.0.0.0 soclosebutyetqq.com
 0.0.0.0 socnet.supes.com
 0.0.0.0 socnetgirls.blogspot.ae
 0.0.0.0 socnetgirls.blogspot.al
@@ -106481,7 +106476,6 @@
 0.0.0.0 soilsreportsexperts.com
 0.0.0.0 soilstart.net
 0.0.0.0 soiltechconsultants.xxx
-0.0.0.0 soilvoice.net
 0.0.0.0 soilyet.cn
 0.0.0.0 soimarriedagayman.com
 0.0.0.0 soimaspanko.blogspot.ae
@@ -112078,7 +112072,6 @@
 0.0.0.0 solemnlyswear-uptonogood.blogspot.com
 0.0.0.0 solemrutj.weebly.com
 0.0.0.0 solen-conda.web.app
-0.0.0.0 solenapeak.com
 0.0.0.0 solenemartin.com
 0.0.0.0 solenise.com
 0.0.0.0 solennemodele.bookfoto.com
@@ -131199,7 +131192,6 @@
 0.0.0.0 sowjpvuuqsgrkmk.ru
 0.0.0.0 sowjwphcjhdbllw.ru
 0.0.0.0 sowkhntq.com
-0.0.0.0 sowkinah.com
 0.0.0.0 sowlef.com
 0.0.0.0 sowlskuvlhgyfnudm1iwrq.science
 0.0.0.0 sowndating.com
@@ -134619,7 +134611,6 @@
 0.0.0.0 spanish-dating-sites.com
 0.0.0.0 spanish-faggy.tumblr.com
 0.0.0.0 spanish-fucktoy.tumblr.com
-0.0.0.0 spanish-online-generics.com
 0.0.0.0 spanish-phonesex.com
 0.0.0.0 spanish-porn.com
 0.0.0.0 spanish-porno-sub.blogspot.ae
@@ -149262,7 +149253,6 @@
 0.0.0.0 spendpest.com
 0.0.0.0 spendstood.net
 0.0.0.0 spendtheweekendatbernies.com
-0.0.0.0 spendwall.net
 0.0.0.0 spendwinter.com
 0.0.0.0 spendwiseadvisorsexpert.com
 0.0.0.0 speng.co.uk
@@ -180848,14 +180838,12 @@
 0.0.0.0 sporna15.pl
 0.0.0.0 spornack.westerunion.fr
 0.0.0.0 spornadik.eu
-0.0.0.0 spornadike-ai.com
 0.0.0.0 spornadike-app.site
 0.0.0.0 spornadike-se.com
 0.0.0.0 spornadike-xyz-8skv7.pages.dev
 0.0.0.0 spornadike.biz
 0.0.0.0 spornadike.com
 0.0.0.0 spornadike.info
-0.0.0.0 spornadike.live
 0.0.0.0 spornadike.net
 0.0.0.0 spornadike.online
 0.0.0.0 spornadike.pro
@@ -182910,7 +182898,6 @@
 0.0.0.0 sportsbetsarbitrage.com
 0.0.0.0 sportsbetsarizona.com
 0.0.0.0 sportsbetsarkansas.com
-0.0.0.0 sportsbetsasia.com
 0.0.0.0 sportsbetsbahamas.com
 0.0.0.0 sportsbetsbars.com
 0.0.0.0 sportsbetsbet.com
@@ -187752,7 +187739,6 @@
 0.0.0.0 spurtofcum.blogspot.sn
 0.0.0.0 spurtofcum.blogspot.tw
 0.0.0.0 spurtofcum.blogspot.ug
-0.0.0.0 spurtsexcellence.com
 0.0.0.0 spurwingisland.com
 0.0.0.0 sput.info
 0.0.0.0 sputnik-1.co.cc
@@ -191451,8 +191437,6 @@
 0.0.0.0 squeezeboobs.com
 0.0.0.0 squeezeboobs.tumblr.com
 0.0.0.0 squeezecasino.com
-0.0.0.0 squeezeme.com
-0.0.0.0 squeezeme.net
 0.0.0.0 squeezemyballsplease.tumblr.com
 0.0.0.0 squeezemybreasts.com
 0.0.0.0 squeezepagesexposed.point-to.com
@@ -191527,7 +191511,6 @@
 0.0.0.0 squidporn.com
 0.0.0.0 squidproxy.cn
 0.0.0.0 squidproxy.info
-0.0.0.0 squidproxy.net
 0.0.0.0 squidsaround.itch.io
 0.0.0.0 squidsex.com
 0.0.0.0 squidship.comicgenesis.com
@@ -199968,7 +199951,6 @@
 0.0.0.0 ssilenteyeh.000webhostapp.com
 0.0.0.0 ssilentsleeper-deactivated20130.tumblr.com
 0.0.0.0 ssilii.com
-0.0.0.0 ssilmppplxbr.org
 0.0.0.0 ssin-ent.tumblr.com
 0.0.0.0 ssingles.com
 0.0.0.0 ssinks.com
@@ -229606,7 +229588,6 @@
 0.0.0.0 stiomdating.ru
 0.0.0.0 stionvengwqwqw.nl
 0.0.0.0 stip-icloud.com
-0.0.0.0 stipamana.com
 0.0.0.0 stipech.com.ar
 0.0.0.0 stippleit.com
 0.0.0.0 stipsex.nl
@@ -232040,7 +232021,6 @@
 0.0.0.0 stogietrucker.tumblr.com
 0.0.0.0 stogocky.net
 0.0.0.0 stogqergktqoytm.com
-0.0.0.0 stohpbddotyi.com
 0.0.0.0 stoi24.pl
 0.0.0.0 stoia.red
 0.0.0.0 stoic-borg-bcc007.netlify.app
@@ -265202,7 +265182,6 @@
 0.0.0.0 suckcumshot.pages.dev
 0.0.0.0 suckd.com
 0.0.0.0 suckdates.com
-0.0.0.0 suckdick.net
 0.0.0.0 suckdickandlickclit.tumblr.com
 0.0.0.0 suckdickpic.com
 0.0.0.0 suckdicks.blogspot.ae
@@ -265272,7 +265251,6 @@
 0.0.0.0 suckdicks.blogspot.sn
 0.0.0.0 suckdicks.blogspot.tw
 0.0.0.0 suckdicks.blogspot.ug
-0.0.0.0 suckdicks.net
 0.0.0.0 suckdicksavetheworld.com
 0.0.0.0 suckdicksmokeweed.tumblr.com
 0.0.0.0 suckdiskitty.tumblr.com
@@ -274749,7 +274727,6 @@
 0.0.0.0 suncoastproductions.biz
 0.0.0.0 suncoastteens.xxx
 0.0.0.0 suncoastvegasgolf.xxx
-0.0.0.0 suncocity.com
 0.0.0.0 suncom.112.2o7.net
 0.0.0.0 suncorefoodsasxbc.shop
 0.0.0.0 suncorp-activate-au.com
@@ -297465,7 +297442,6 @@
 0.0.0.0 sure203.tumblr.com
 0.0.0.0 sure2sign.com
 0.0.0.0 sure87.casino
-0.0.0.0 surealartofstate.com
 0.0.0.0 surebaby.us.intellitxt.com
 0.0.0.0 surebet-casino.online
 0.0.0.0 surebet.casino
@@ -333122,7 +333098,6 @@
 0.0.0.0 swisserotikjob.ch
 0.0.0.0 swisserotikjob.com
 0.0.0.0 swissescort.tumblr.com
-0.0.0.0 swissescorts.com
 0.0.0.0 swissescortsguide.com
 0.0.0.0 swissex.click
 0.0.0.0 swissex.com
@@ -338757,7 +338732,6 @@
 0.0.0.0 sync-poker-events-staging.doasync.com
 0.0.0.0 sync-poker-events.doasync.com
 0.0.0.0 sync-tapi.admatrix.jp
-0.0.0.0 sync-time.info
 0.0.0.0 sync-weather.pw
 0.0.0.0 sync-with-gaynor.pages.dev
 0.0.0.0 sync.1dmp.io
@@ -348556,7 +348530,6 @@
 0.0.0.0 tabrudy75m.ru
 0.0.0.0 tabrurik11a.ru
 0.0.0.0 tabs.gay
-0.0.0.0 tabs4you.org
 0.0.0.0 tabs7-waridtel-com-7778-tpf.000webhostapp.com
 0.0.0.0 tabsalllangs.com
 0.0.0.0 tabsam.ru
@@ -349300,7 +349273,6 @@
 0.0.0.0 tadalafilcialisfromindia.ru
 0.0.0.0 tadalafilcialisguide.com
 0.0.0.0 tadalafilcv.com
-0.0.0.0 tadalafildrugs.com
 0.0.0.0 tadalafilgenericvscialis.ru
 0.0.0.0 tadalafilindiapharmacy.ru
 0.0.0.0 tadalafilnewzealand.com
@@ -377162,7 +377134,6 @@
 0.0.0.0 tchatwebcamx.com
 0.0.0.0 tchatwebmaster.com
 0.0.0.0 tchatxxxlive.com
-0.0.0.0 tchawane.com
 0.0.0.0 tchcoexxxgjpltvdqec.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 tchdata0dues.com
 0.0.0.0 tcheddatest.pfctrade.com
@@ -377867,7 +377838,6 @@
 0.0.0.0 tddkrifmpllsgam.ru
 0.0.0.0 tddksumrokolquo.ru
 0.0.0.0 tddlrijqzgdtwuuzecvwzgayi.fis.thf.test.prod.sadbirds.aws.a2z.eu
-0.0.0.0 tddmwwnnowxo.com
 0.0.0.0 tddodhqrnuohfnj.cn
 0.0.0.0 tddrwstgxtkhzaktrg.top
 0.0.0.0 tddsexxilvajqtqfnju.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
@@ -378182,7 +378152,6 @@
 0.0.0.0 tdotsluts.com
 0.0.0.0 tdotwire.com
 0.0.0.0 tdoujins.com
-0.0.0.0 tdowgoowbidq.org
 0.0.0.0 tdp.casino
 0.0.0.0 tdp.xxx
 0.0.0.0 tdp644.sbs
@@ -379913,7 +379882,6 @@
 0.0.0.0 teamchange.cn
 0.0.0.0 teamchemistry.info
 0.0.0.0 teamchewy.poker
-0.0.0.0 teamchuan.com
 0.0.0.0 teamchuleadospoker.com
 0.0.0.0 teamcity.beautifulpeople.com
 0.0.0.0 teamcock.tumblr.com
@@ -381795,7 +381763,6 @@
 0.0.0.0 teazelsnectocalyxdodgasted.gay
 0.0.0.0 teazers.co.za
 0.0.0.0 teazeworld.tumblr.com
-0.0.0.0 teazexebec.com
 0.0.0.0 teaznpleaz.com
 0.0.0.0 teazzme.com
 0.0.0.0 teazztube.com
@@ -384076,7 +384043,6 @@
 0.0.0.0 tedwoodworking.org
 0.0.0.0 tedxfdduddvajit.cn
 0.0.0.0 tedxinsarouen.fr
-0.0.0.0 tedxns.com
 0.0.0.0 tedxrj.com
 0.0.0.0 tedxsex.com
 0.0.0.0 tedxsussexuniversity.com
@@ -417443,7 +417409,6 @@
 0.0.0.0 teikametricsexpert.com
 0.0.0.0 teikradmin.ru
 0.0.0.0 teilfine.net
-0.0.0.0 teiltekke.net
 0.0.0.0 teimex.xxx
 0.0.0.0 teimhnjckuuanee.su
 0.0.0.0 teimur.com
@@ -434861,7 +434826,6 @@
 0.0.0.0 testwebsites0152.000webhostapp.com
 0.0.0.0 testwebsitexxxaaaqqq.opensci.io
 0.0.0.0 testwork.info
-0.0.0.0 testwork.kozow.com
 0.0.0.0 testworks.ru
 0.0.0.0 testwp.cn
 0.0.0.0 testwp.warungpencar.com
@@ -438282,7 +438246,6 @@
 0.0.0.0 tfgtffqryjdbwuw.cn
 0.0.0.0 tfgvsqckificlql.cn
 0.0.0.0 tfgwdwxqgaqjbfa.com
-0.0.0.0 tfgyaoingy.com
 0.0.0.0 tfgytblemxeluxu.ru
 0.0.0.0 tfgzsoft.com
 0.0.0.0 tfhbfxvklvnqigv.cn
@@ -476741,7 +476704,6 @@
 0.0.0.0 thedirtynerdservices.com
 0.0.0.0 thedirtynews.com
 0.0.0.0 thedirtynewz.ca
-0.0.0.0 thedirtynewz.com
 0.0.0.0 thedirtynil.com
 0.0.0.0 thedirtynil.theradfab.com
 0.0.0.0 thedirtynilstream.com
@@ -510616,7 +510578,6 @@
 0.0.0.0 thereisnomoneyinporn.com
 0.0.0.0 thereisnothingsexier.tumblr.com
 0.0.0.0 thereisonegayamongus.workers.dev
-0.0.0.0 thereissomegoodqq.com
 0.0.0.0 therelationshipsexperts.com
 0.0.0.0 therelationshipsguru.blogspot.ae
 0.0.0.0 therelationshipsguru.blogspot.al
@@ -531010,7 +530971,6 @@
 0.0.0.0 thisishowiwoulddress.tumblr.com
 0.0.0.0 thisisintersex.eu
 0.0.0.0 thisisintersex.org
-0.0.0.0 thisisitsqq.com
 0.0.0.0 thisisjeremyfuckingrennertalking.tumblr.com
 0.0.0.0 thisisjustgayvids.tumblr.com
 0.0.0.0 thisisjustmypointofview.tumblr.com
@@ -531345,7 +531305,6 @@
 0.0.0.0 thisiswhyyouresingleshow.com
 0.0.0.0 thisisxinyi-updating.workers.dev
 0.0.0.0 thisisxxx.com
-0.0.0.0 thisisyourchangeqq.com
 0.0.0.0 thisisyourxxx.tumblr.com
 0.0.0.0 thisit.top
 0.0.0.0 thisjakedoesexist.com
@@ -532099,7 +532058,6 @@
 0.0.0.0 thisnigga.gay
 0.0.0.0 thisnight.com
 0.0.0.0 thisnoyouporn.com
-0.0.0.0 thisnspeel.com
 0.0.0.0 thisnymphomaniac.blogspot.ae
 0.0.0.0 thisnymphomaniac.blogspot.al
 0.0.0.0 thisnymphomaniac.blogspot.am
@@ -553415,9 +553373,7 @@
 0.0.0.0 timeseriesexplorer.usefulweb.app
 0.0.0.0 timeseriesexplorer.usefulweb.site
 0.0.0.0 timeseriesexposure.fidelity-media.com
-0.0.0.0 timesex.com
 0.0.0.0 timesex.de
-0.0.0.0 timesex.net
 0.0.0.0 timesex.org
 0.0.0.0 timesex.ru
 0.0.0.0 timesexam.abshibbir.com
@@ -554272,7 +554228,6 @@
 0.0.0.0 timviecngay.top
 0.0.0.0 timviecnhanhchotot.com
 0.0.0.0 timwarnermovie.com
-0.0.0.0 timwhid.com
 0.0.0.0 timxtube.com
 0.0.0.0 timxxx.ink
 0.0.0.0 timxxx.ink.seomanja.com
@@ -567673,7 +567628,6 @@
 0.0.0.0 tl2.org.cn
 0.0.0.0 tl2f7y.info
 0.0.0.0 tl3.org.cn
-0.0.0.0 tl3pdtjoe4yc.net
 0.0.0.0 tl57.top
 0.0.0.0 tl666.casino
 0.0.0.0 tl70.top
@@ -569848,7 +569802,6 @@
 0.0.0.0 tmswdgyufddspyfoxxx.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 tmswjt.com
 0.0.0.0 tmsxrqijgaycxlxofab.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
-0.0.0.0 tmsyxdge.com
 0.0.0.0 tmt-moldova.com
 0.0.0.0 tmt-play-casino-log-in.ovrwa.com
 0.0.0.0 tmt-play.casino
@@ -599115,7 +599068,6 @@
 0.0.0.0 topescorts.es
 0.0.0.0 topescorts.gr
 0.0.0.0 topescorts.it
-0.0.0.0 topescorts.net
 0.0.0.0 topescorts.org
 0.0.0.0 topescortsafrica.com
 0.0.0.0 topescortsandra.com
@@ -599237,7 +599189,6 @@
 0.0.0.0 topeuroescort.it
 0.0.0.0 topeuropean.casino
 0.0.0.0 topeuropeancasino.com
-0.0.0.0 topeuropeangenerics.com
 0.0.0.0 topeuropecasino.tech
 0.0.0.0 topeuropecasinos.com
 0.0.0.0 topeuslots777.com
@@ -600093,7 +600044,6 @@
 0.0.0.0 topgeil.de
 0.0.0.0 topgenericmeds.com
 0.0.0.0 topgenericmeds.net
-0.0.0.0 topgenericsforuse.com
 0.0.0.0 topgeorgiacasinos.com
 0.0.0.0 topgermancasino.com
 0.0.0.0 topgetstheglory.tumblr.com
@@ -628982,7 +628932,6 @@
 0.0.0.0 trafovod.com
 0.0.0.0 trafporno.com
 0.0.0.0 trafrdew.tk
-0.0.0.0 trafsearchonline.com
 0.0.0.0 trafsiz.com
 0.0.0.0 trafstarcurlms.com
 0.0.0.0 traftds.ru
@@ -651784,7 +651733,6 @@
 0.0.0.0 travel-gay-japan.com
 0.0.0.0 travel-gay.com
 0.0.0.0 travel-girls.info
-0.0.0.0 travel-hotels.com
 0.0.0.0 travel-semantics.com
 0.0.0.0 travel-service-online.blogspot.ae
 0.0.0.0 travel-service-online.blogspot.al
@@ -674233,7 +674181,6 @@
 0.0.0.0 trustedfreesweepscasino.com
 0.0.0.0 trustedfun.tumblr.com
 0.0.0.0 trustedgamstopfreecasinos.com
-0.0.0.0 trustedgenerics-online.com
 0.0.0.0 trustedgol.net
 0.0.0.0 trustedhealinginc.com
 0.0.0.0 trustedhealthshop.com
@@ -674350,7 +674297,6 @@
 0.0.0.0 trustedrealmoneycasinos.com
 0.0.0.0 trustedrealmoneycasinosca.com
 0.0.0.0 trustedrealmoneycryptocasino.shop
-0.0.0.0 trustedremediesonline.com
 0.0.0.0 trustedresourceunderwritersexchange.com
 0.0.0.0 trustedresourceunderwritersexchange.info
 0.0.0.0 trustedresourceunderwritersexchange.net
@@ -674397,7 +674343,6 @@
 0.0.0.0 trustedtabletspharmacy.com
 0.0.0.0 trustedtabs.biz
 0.0.0.0 trustedtabs.net
-0.0.0.0 trustedtabs.org
 0.0.0.0 trustedtabsmed.com
 0.0.0.0 trustedtabsrx.net
 0.0.0.0 trustedtapsexperts.com
@@ -674892,7 +674837,6 @@
 0.0.0.0 trustyfine.com
 0.0.0.0 trustyflirts.com
 0.0.0.0 trustylawncare.com
-0.0.0.0 trustymedshop.net
 0.0.0.0 trustyourbets.com
 0.0.0.0 trustypharm.com
 0.0.0.0 trustyslots.bet
@@ -684045,7 +683989,6 @@
 0.0.0.0 tthdfxayurwojbu.cn
 0.0.0.0 tthdurcxckcmwwy.ru
 0.0.0.0 tthe-little-fucking-princess.tumblr.com
-0.0.0.0 tthealthshop.com
 0.0.0.0 tthebedroomwallbabes.blogspot.ae
 0.0.0.0 tthebedroomwallbabes.blogspot.al
 0.0.0.0 tthebedroomwallbabes.blogspot.am
@@ -696596,7 +696539,6 @@
 0.0.0.0 tupe8.blogspot.tw
 0.0.0.0 tupe8.blogspot.ug
 0.0.0.0 tupehana.club
-0.0.0.0 tupekvetch.org
 0.0.0.0 tupeliculaporno.com
 0.0.0.0 tupelosingles.com
 0.0.0.0 tupeorbatalla.com
@@ -707773,7 +707715,6 @@
 0.0.0.0 twcmmk.shop
 0.0.0.0 twcn2001.com
 0.0.0.0 twcngpivdosgydn.com
-0.0.0.0 twcnqpdpircd.com
 0.0.0.0 twcomcomphphkatxxx.ph
 0.0.0.0 twcomix.com
 0.0.0.0 twcomphhdsexworld.ph
@@ -724868,7 +724809,6 @@
 0.0.0.0 ubjnuclsgxu.com
 0.0.0.0 ubjopkyxgjytngt.cn
 0.0.0.0 ubjqvfhpvjjiqyv.cn
-0.0.0.0 ubkfgwqslhqyy.com
 0.0.0.0 ubklpybuxepgkjg.cn
 0.0.0.0 ubknexgsxayxbkk.ru
 0.0.0.0 ubkuzmsdcpuhukgxxxc.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
@@ -742437,7 +742377,6 @@
 0.0.0.0 ulenr.top
 0.0.0.0 ulepfzckspgaywwzwof.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 ulerrogirggvkpv.com
-0.0.0.0 ulewicky.net
 0.0.0.0 ulf.casino
 0.0.0.0 ulf0104-12casinoplus.com.ph
 0.0.0.0 ulf0104-12ulf0104-12casinoplus.com.ph
@@ -743215,7 +743154,6 @@
 0.0.0.0 ultimate-gay-pleasure.tumblr.com
 0.0.0.0 ultimate-gay-porn-blog.tumblr.com
 0.0.0.0 ultimate-gay-porn.com
-0.0.0.0 ultimate-generic-store.com
 0.0.0.0 ultimate-generic-viagra.com
 0.0.0.0 ultimate-girls-bondage.tumblr.com
 0.0.0.0 ultimate-guitar.us.intellitxt.com
@@ -761667,8 +761605,6 @@
 0.0.0.0 uniqueemotors.com
 0.0.0.0 uniqueendeavors.com
 0.0.0.0 uniqueeroticfantasyworld.com
-0.0.0.0 uniqueescort.com
-0.0.0.0 uniqueescorts.com
 0.0.0.0 uniquefacegardener.tumblr.com
 0.0.0.0 uniquefair.tk
 0.0.0.0 uniquefeet23.tumblr.com
@@ -761848,7 +761784,6 @@
 0.0.0.0 uniquesouls.net
 0.0.0.0 uniquesource.xxx
 0.0.0.0 uniquestationers.pk
-0.0.0.0 uniquestore-4ed.com
 0.0.0.0 uniquesuitraghettogaggers.com
 0.0.0.0 uniquesurf.com
 0.0.0.0 uniquesussexproperty.co.uk
@@ -770129,7 +770064,6 @@
 0.0.0.0 unz.fr
 0.0.0.0 unzacue.top
 0.0.0.0 unzbdsmymswyxikyeinweqjph.fis.thf.test.prod.sadbirds.aws.a2z.eu
-0.0.0.0 unzenjerib.net
 0.0.0.0 unzensiert-sex.eu
 0.0.0.0 unzensiert.tv
 0.0.0.0 unzensierte-porno-bilder.hacker.to
@@ -770630,7 +770564,6 @@
 0.0.0.0 uotoubqvqpspgtw.ru
 0.0.0.0 uotpobypppkdxgm.cn
 0.0.0.0 uotsgygejtkvmkc.ru
-0.0.0.0 uotthmypgpkj.com
 0.0.0.0 uou293que-otima-e-top-semana.com
 0.0.0.0 uou400.sbs
 0.0.0.0 uoub-casino.buzz
@@ -784837,12 +784770,10 @@
 0.0.0.0 usaerotic.xyz
 0.0.0.0 usaerotica.com
 0.0.0.0 usaerotica.commic.ee.com.bondb.poc.cuizi.club
-0.0.0.0 usaescort.com
 0.0.0.0 usaescortguide.com
 0.0.0.0 usaescortguide.xyz
 0.0.0.0 usaescortlist.com
 0.0.0.0 usaescorts.com
-0.0.0.0 usaescorts.net
 0.0.0.0 usaescortservice.com
 0.0.0.0 usaesportsbets.com
 0.0.0.0 usaewalletxpresscasinos.com
@@ -789352,7 +789283,6 @@
 0.0.0.0 usexoticfoodanddistribution.com
 0.0.0.0 usexoticrentals.com
 0.0.0.0 usexotics.ca
-0.0.0.0 usexotics.net
 0.0.0.0 usexotictransport.com
 0.0.0.0 usexotmrceifmc.net.ph
 0.0.0.0 usexoxo.xyz
@@ -807183,7 +807113,6 @@
 0.0.0.0 v79.poker
 0.0.0.0 v7959.com
 0.0.0.0 v79bets.com
-0.0.0.0 v79casino.com
 0.0.0.0 v7b.net
 0.0.0.0 v7betcasino.com
 0.0.0.0 v7bets.com
@@ -810405,7 +810334,6 @@
 0.0.0.0 vairalpornbd.site
 0.0.0.0 vairaunisexsalon.com
 0.0.0.0 vairoma.lt
-0.0.0.0 vairscrat.com
 0.0.0.0 vaisaliverma.com
 0.0.0.0 vaishalienterprises.com
 0.0.0.0 vaishaligarden.com
@@ -829261,7 +829189,6 @@
 0.0.0.0 vbvmeawvtmaaati.ru
 0.0.0.0 vbvnjdghxsksleh.cn
 0.0.0.0 vbvonqyahqugayrjrstgffgqc.fis.thf.test.prod.sadbirds.aws.a2z.eu
-0.0.0.0 vbvqbnwyurqem.com
 0.0.0.0 vbvrw.cn
 0.0.0.0 vbvserviios.com
 0.0.0.0 vbvssdkjjbpakbl.com
@@ -833778,7 +833705,6 @@
 0.0.0.0 veed5d.com
 0.0.0.0 veedeedseebumugoarsyj.online
 0.0.0.0 veedees.tk
-0.0.0.0 veeduwsgmvh.info
 0.0.0.0 veeerifiikasiipemblokirann.000webhostapp.com
 0.0.0.0 veeftutxxxkczynjbdswqfapm.fis.thf.test.prod.sadbirds.aws.a2z.eu
 0.0.0.0 veegay.com
@@ -845048,7 +844974,6 @@
 0.0.0.0 venue.singles
 0.0.0.0 venuebets.com
 0.0.0.0 venuecasino.com
-0.0.0.0 venuechime.net
 0.0.0.0 venuedot.com
 0.0.0.0 venuehireessex.co.uk
 0.0.0.0 venuemedic.ru
@@ -850893,7 +850818,6 @@
 0.0.0.0 vernonsingles.ca
 0.0.0.0 vernonsingles.com
 0.0.0.0 vernonsonlinecasino.com
-0.0.0.0 vernpucka.net
 0.0.0.0 vernutswrntkk.wordpress.com
 0.0.0.0 vernwaeckerlinsex4ciylj.pages.dev
 0.0.0.0 vernyomasgondok.hu
@@ -856232,7 +856156,6 @@
 0.0.0.0 vetcasino.xyz
 0.0.0.0 vetche.tumblr.com
 0.0.0.0 vetcheckforpetslutz.com
-0.0.0.0 vetchsoda.org
 0.0.0.0 vetcomicsporno.com
 0.0.0.0 vetcutsexposed.com
 0.0.0.0 vetdates.com
@@ -857498,7 +857421,6 @@
 0.0.0.0 vexbmubayrivkck.cn
 0.0.0.0 vexcasino.io
 0.0.0.0 vexdz4sex.workers.dev
-0.0.0.0 vexerrais.net
 0.0.0.0 vexes.info
 0.0.0.0 vexfgsdjkhskfth.cn
 0.0.0.0 vexfkpdnvsrmpax.cn
@@ -857834,7 +857756,6 @@
 0.0.0.0 vfdsgayzefvzarbpvzo.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 vfdtsradfgyresexrctvygvftcrxes.pages.dev
 0.0.0.0 vfduzopmpyibfahyqidyjucgnj-dot-gloff849483.uk.r.appspot.com
-0.0.0.0 vfdykmselcv.com
 0.0.0.0 vfe.casino
 0.0.0.0 vfedcngwsjvhnji.ru
 0.0.0.0 vfeiiqhmtpnujof.ru
@@ -859109,7 +859030,6 @@
 0.0.0.0 vhjbn.cn
 0.0.0.0 vhjg.000webhostapp.com
 0.0.0.0 vhjg1gsex0dyyo8sfwuhnjhr8t985rj.direct.quickconnect.to
-0.0.0.0 vhjgrdivlr.com
 0.0.0.0 vhjhmfpfejnutjo.cn
 0.0.0.0 vhjkfyyfvip.xyz
 0.0.0.0 vhjkzi.top
@@ -859870,7 +859790,6 @@
 0.0.0.0 viagra24o.biz.st
 0.0.0.0 viagra24online.com
 0.0.0.0 viagra24pharmacy-canada.com
-0.0.0.0 viagra24uk.org
 0.0.0.0 viagra25mg.ws
 0.0.0.0 viagra2price.com
 0.0.0.0 viagra3ek.soup.io
@@ -859932,7 +859851,6 @@
 0.0.0.0 viagragenericoes24.com
 0.0.0.0 viagragenericsteva.com
 0.0.0.0 viagragenericvghse.com
-0.0.0.0 viagragenerikakaufendeutschland.net
 0.0.0.0 viagragenius.com
 0.0.0.0 viagragennlk.com
 0.0.0.0 viagragenr.com
@@ -859982,14 +859900,12 @@
 0.0.0.0 viagraonlinecanadapharmacyweb.com
 0.0.0.0 viagraonlinefff.com
 0.0.0.0 viagraonlineffx.com
-0.0.0.0 viagraonlinefl.com
 0.0.0.0 viagraonlinegeneric-us.com
 0.0.0.0 viagraonlineindia.ru
 0.0.0.0 viagraonlinemtb.com
 0.0.0.0 viagraonlinemtc.com
 0.0.0.0 viagraonlinemy.com
 0.0.0.0 viagraonlinensa.com
-0.0.0.0 viagraonlinepharmacyca.com
 0.0.0.0 viagraonlinepriceusa.com
 0.0.0.0 viagraonlinerrr.com
 0.0.0.0 viagraonlinersa.com
@@ -913873,7 +913789,6 @@
 0.0.0.0 vipescort-amanda.com
 0.0.0.0 vipescort-istanbul.online
 0.0.0.0 vipescort.at
-0.0.0.0 vipescort.com
 0.0.0.0 vipescort.cz.tl
 0.0.0.0 vipescort.org
 0.0.0.0 vipescortagency.co.uk
@@ -913967,7 +913882,6 @@
 0.0.0.0 vipescorts.co.il
 0.0.0.0 vipescorts.co.in
 0.0.0.0 vipescorts.co.uk
-0.0.0.0 vipescorts.com
 0.0.0.0 vipescorts.info
 0.0.0.0 vipescorts.international
 0.0.0.0 vipescorts.nl
@@ -915596,7 +915510,6 @@
 0.0.0.0 vippregnantporn.org
 0.0.0.0 vipprimecasino.cyou
 0.0.0.0 vipproduction.be
-0.0.0.0 vipprofit1.com
 0.0.0.0 vippromos.nl
 0.0.0.0 vipprostitutesinjaipur.blogspot.com
 0.0.0.0 vipprostitutkikharkova.men
@@ -933650,7 +933563,6 @@
 0.0.0.0 vladyxxx228.workers.dev
 0.0.0.0 vladzavadsky.com
 0.0.0.0 vladzubets95.workers.dev
-0.0.0.0 vlaevj.xyz
 0.0.0.0 vlagaxxxi.info
 0.0.0.0 vlagmancasino.com
 0.0.0.0 vlahikva.toprealsalem.su
@@ -934251,7 +934163,6 @@
 0.0.0.0 vlpornxvideoss.blogspot.sn
 0.0.0.0 vlpornxvideoss.blogspot.tw
 0.0.0.0 vlpornxvideoss.blogspot.ug
-0.0.0.0 vlptbqtq.com
 0.0.0.0 vlpufjkwpmjhbn.com
 0.0.0.0 vlpwvxrtrnrpomu.ru
 0.0.0.0 vlq.casino
@@ -945412,7 +945323,6 @@
 0.0.0.0 vojeqgnhqqjiskm.cn
 0.0.0.0 vojeurcam.de
 0.0.0.0 vojeywqhlddgsai.cn
-0.0.0.0 vojimlqyttmn.biz
 0.0.0.0 vojqilfwyyqcnkx.cn
 0.0.0.0 vojta-neni-gay.ale-ma-nediagnostikovany-autismus.a-kasle-uz-snad-tak-2-roky.vojtykanus.hair
 0.0.0.0 vojxnihakedcupc.su
@@ -961601,7 +961511,6 @@
 0.0.0.0 vpetwyomhoddatesmbmhjfwrb.fis.thf.test.prod.sadbirds.aws.a2z.eu
 0.0.0.0 vpf.casino
 0.0.0.0 vpfadnueru.com
-0.0.0.0 vpfhpoldbd.com
 0.0.0.0 vpflab.com
 0.0.0.0 vpfnbgfdiwhkkpy.ru
 0.0.0.0 vpfqjywdgadgetfetish.com.ph
@@ -964432,7 +964341,6 @@
 0.0.0.0 vrndd.net
 0.0.0.0 vrndkrsex.digital
 0.0.0.0 vrndkrsex.info
-0.0.0.0 vrndmdrdrjoff.com
 0.0.0.0 vrnexx.com
 0.0.0.0 vrnfxmomribasbb.ru
 0.0.0.0 vrngrfhxnprlilk.ru
@@ -972386,7 +972294,6 @@
 0.0.0.0 vum.casino
 0.0.0.0 vumcftxq.group
 0.0.0.0 vumcftxq.live
-0.0.0.0 vumdaze.com
 0.0.0.0 vumks.com
 0.0.0.0 vumogay.pro
 0.0.0.0 vumqpvinayrujro.cn
@@ -974907,7 +974814,6 @@
 0.0.0.0 vvlivecasino.pages.dev
 0.0.0.0 vvlivecasino.workers.dev
 0.0.0.0 vvljkochfbaimabmijndndxxx.fis.thf.test.prod.sadbirds.aws.a2z.eu
-0.0.0.0 vvlltuhdenbj.com
 0.0.0.0 vvloxjbrxxxycuafafj.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 vvludjafteptcvv.com
 0.0.0.0 vvlukpvutfqayhj.cn

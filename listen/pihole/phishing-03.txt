@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 3 von 33
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.971
 0.0.0.0 rb-ags.de.tatar
 0.0.0.0 rb-ags.de.tattoo
 0.0.0.0 rb-ags.de.tax
@@ -460113,7 +460113,6 @@
 0.0.0.0 rileg.bing
 0.0.0.0 rileg.bingo
 0.0.0.0 rileg.bio
-0.0.0.0 rileg.biz
 0.0.0.0 rileg.bj
 0.0.0.0 rileg.black
 0.0.0.0 rileg.blackfriday
@@ -472035,7 +472034,6 @@
 0.0.0.0 roblox.com.ee
 0.0.0.0 roblox.com.ge
 0.0.0.0 roblox.com.gt
-0.0.0.0 roblox.com.ss
 0.0.0.0 roblox.com.sy
 0.0.0.0 roblox.gs
 0.0.0.0 roblox.so
@@ -482236,7 +482234,6 @@
 0.0.0.0 runsonapples.ph
 0.0.0.0 ruoen-rennsteig-sparkasse.de
 0.0.0.0 ruokapple.cc
-0.0.0.0 ruoom.com
 0.0.0.0 ruossappley.workers.dev
 0.0.0.0 rup-store-amazon-pay-api.speccom-staging.captiveaire.com
 0.0.0.0 rupertappleyard.com
@@ -556577,7 +556574,6 @@
 0.0.0.0 santander-de.zw
 0.0.0.0 santander-dev-week.vercel.app
 0.0.0.0 santander-efty-applesupport.com.ph
-0.0.0.0 santander-emiratesnbdegy-adidas.com.ph
 0.0.0.0 santander-inicio.vercel.app
 0.0.0.0 santander-uob-amazonuk.com.ph
 0.0.0.0 santander.aaa
@@ -573858,11 +573854,8 @@
 0.0.0.0 scarnhauserhbank.de
 0.0.0.0 scarnhausherbank.de
 0.0.0.0 scarnhhauserbank.de
-0.0.0.0 scarpeadidas.com
 0.0.0.0 scarpeadidas.in.net
 0.0.0.0 scary-blue-p8lf9qgb-dpik5au5s42v.edgeone.dev
-0.0.0.0 scb-adidas-bitdefender.ph
-0.0.0.0 scb-adidas.ph
 0.0.0.0 scb-amazoncapital-marksandspence.ph
 0.0.0.0 scb-amazoncapital.ph
 0.0.0.0 scb-applesupport.com.ph
@@ -588097,7 +588090,6 @@
 0.0.0.0 scribeamazon.ph
 0.0.0.0 scrill.com
 0.0.0.0 scrimmagegrappler.com
-0.0.0.0 script-sendix-adidas.com.ph
 0.0.0.0 scrollbadapple.spin4team.com
 0.0.0.0 scrtd-apple.ph
 0.0.0.0 scruffyapple.com
@@ -593963,7 +593955,6 @@
 0.0.0.0 se4vdesk.de
 0.0.0.0 se6desk.at
 0.0.0.0 se6desk.de
-0.0.0.0 sea-adidas.com
 0.0.0.0 sea-apple-orchard.sariya.garden
 0.0.0.0 sea-apple.com
 0.0.0.0 sea-apple.org
@@ -597052,23 +597043,8 @@
 0.0.0.0 sfeampowered.com
 0.0.0.0 sfeiermaerkische.at
 0.0.0.0 sfexpress-adidas-asia.ph
-0.0.0.0 sfexpress-adidas-china.ph
-0.0.0.0 sfexpress-adidas-europe.ph
-0.0.0.0 sfexpress-adidas-france.ph
-0.0.0.0 sfexpress-adidas-germany.ph
 0.0.0.0 sfexpress-adidas-global.ph
-0.0.0.0 sfexpress-adidas-hungary.ph
-0.0.0.0 sfexpress-adidas-india.ph
-0.0.0.0 sfexpress-adidas-italy.ph
-0.0.0.0 sfexpress-adidas-malaysia.ph
-0.0.0.0 sfexpress-adidas-netherlands.ph
-0.0.0.0 sfexpress-adidas-norway.ph
-0.0.0.0 sfexpress-adidas-oman.ph
-0.0.0.0 sfexpress-adidas-portugal.ph
 0.0.0.0 sfexpress-adidas-russia.ph
-0.0.0.0 sfexpress-adidas-saudiarabia.ph
-0.0.0.0 sfexpress-adidas-singapore.ph
-0.0.0.0 sfexpress-adidas-southkorea.ph
 0.0.0.0 sfexpress-adidas-spain.ph
 0.0.0.0 sfexpress-adidas-sweden.ph
 0.0.0.0 sfexpress-adidas-uk.ph
@@ -597781,7 +597757,6 @@
 0.0.0.0 shiftdigital-verification-s3-ap-south-1-amazonaws-9cnqab7b.pages.dev
 0.0.0.0 shiftdigital-verification-s3-ap-south-1-amazonaws-coidag7y.pages.dev
 0.0.0.0 shiftdigital-verification-s3-ap-south-1-amazonaws-idlmquvv.pages.dev
-0.0.0.0 shijiebeiqiuyiadidasi.szsxcn.com
 0.0.0.0 shikshya-setu-apple-demo.pages.dev
 0.0.0.0 shilpaapple10.workers.dev
 0.0.0.0 shimlaapple.com
@@ -597959,7 +597934,6 @@
 0.0.0.0 shopadidas.eu
 0.0.0.0 shopadidas.online
 0.0.0.0 shopadidasonline.com
-0.0.0.0 shopadidassale.com
 0.0.0.0 shopadidassalemy.com
 0.0.0.0 shopadidaswrestling.shop
 0.0.0.0 shopadidasza.com
@@ -598106,7 +598080,6 @@
 0.0.0.0 shopify-order-flow-applet-test.pages.dev
 0.0.0.0 shopify.joy4u-joy.shop
 0.0.0.0 shopify2amazon.com
-0.0.0.0 shopifyadidas.com.ph
 0.0.0.0 shopifyamazon.biz.ua
 0.0.0.0 shopifyapple.biz.ua
 0.0.0.0 shopifytoamazon.app
@@ -598686,7 +598659,6 @@
 0.0.0.0 signin.microsoft.com.cerblos.ch
 0.0.0.0 signin01-amazoninfo.com.ph
 0.0.0.0 signinaccount-amazon-secure.20-169-82-185.cpanel.site
-0.0.0.0 signinadidasph.ph
 0.0.0.0 signinamazon.ph
 0.0.0.0 signinapplehelp.top
 0.0.0.0 signinauth-amazon.ph
@@ -655164,7 +655136,6 @@
 0.0.0.0 sopb-bank.de
 0.0.0.0 sopfcw.de
 0.0.0.0 sophakkemappleid.workers.dev
-0.0.0.0 sophiadidasko.com
 0.0.0.0 sophieapple.com
 0.0.0.0 sophieappleby.com
 0.0.0.0 sophieappleby.de

@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 6 von 9
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.920
 0.0.0.0 mobilepornx.blogspot.pe
 0.0.0.0 mobilepornx.blogspot.pt
 0.0.0.0 mobilepornx.blogspot.qa
@@ -77678,7 +77678,6 @@
 0.0.0.0 muchx.top
 0.0.0.0 muchyield-ck.tk
 0.0.0.0 muci-english.top
-0.0.0.0 mucicsitta.net
 0.0.0.0 mucidatester.fun
 0.0.0.0 mucindongnai.net
 0.0.0.0 mucitkids-slots.pages.dev
@@ -208964,7 +208963,6 @@
 0.0.0.0 nawa-dates.com
 0.0.0.0 nawa.bz
 0.0.0.0 nawa89.casino
-0.0.0.0 nawabmyops.net
 0.0.0.0 nawadates.co
 0.0.0.0 nawadates.com
 0.0.0.0 nawadates.sa
@@ -222304,7 +222302,6 @@
 0.0.0.0 neofolk.fr
 0.0.0.0 neofortune.casino
 0.0.0.0 neofriend.co.kr
-0.0.0.0 neofulk.com
 0.0.0.0 neofusex.networkhubx365.com
 0.0.0.0 neogainstrades.com
 0.0.0.0 neogalaxycasino.com
@@ -223750,7 +223747,6 @@
 0.0.0.0 neospincasino.at
 0.0.0.0 neospincasino.autobotgroup.com
 0.0.0.0 neospincasino.best
-0.0.0.0 neospincasino.bet
 0.0.0.0 neospincasino.biz
 0.0.0.0 neospincasino.ca
 0.0.0.0 neospincasino.cc
@@ -239289,7 +239285,6 @@
 0.0.0.0 new-york-city.bonepage.com
 0.0.0.0 new-york-dating-agency.v-cgw.com
 0.0.0.0 new-york-dating.com
-0.0.0.0 new-york-escorts.com
 0.0.0.0 new-york-magazine-dating-review.madagascar-blog.info
 0.0.0.0 new-york-online-casinos-it-com.pages.dev
 0.0.0.0 new-york-online-casinos.com
@@ -252927,7 +252922,6 @@
 0.0.0.0 newvirtualrealityporn.com
 0.0.0.0 newvirtualrealityporn.daksinc.net
 0.0.0.0 newvirus.elitesingles.com
-0.0.0.0 newvirusdomain28.com
 0.0.0.0 newvisiondating.com
 0.0.0.0 newvisionopticallab.com
 0.0.0.0 newvisionsadultdaycare.org
@@ -253405,7 +253399,6 @@
 0.0.0.0 newyearssingles.com
 0.0.0.0 newyearssinglesparty.com
 0.0.0.0 newyearsslots.com
-0.0.0.0 newyearstellcompany.com
 0.0.0.0 newyearsurf.tk
 0.0.0.0 newyearsvideopoker.com
 0.0.0.0 newyer.site
@@ -253823,14 +253816,11 @@
 0.0.0.0 newyorkerotic.xyz
 0.0.0.0 newyorkeroticfilm.ph
 0.0.0.0 newyorkeroticmodels.com
-0.0.0.0 newyorkescort.com
-0.0.0.0 newyorkescort.net
 0.0.0.0 newyorkescortescort.com
 0.0.0.0 newyorkescortlady.com
 0.0.0.0 newyorkescortlist.com
 0.0.0.0 newyorkescortplaymate.com
 0.0.0.0 newyorkescorts.com
-0.0.0.0 newyorkescorts.net
 0.0.0.0 newyorkescortsnow.com
 0.0.0.0 newyorkfamilyhistoryschool.org
 0.0.0.0 newyorkfetishparty.com
@@ -253853,8 +253843,6 @@
 0.0.0.0 newyorkgayscene.com
 0.0.0.0 newyorkgaysingles.com
 0.0.0.0 newyorkgaytours.com
-0.0.0.0 newyorkgirls.com
-0.0.0.0 newyorkgirls.net
 0.0.0.0 newyorkgirlsdating.com
 0.0.0.0 newyorkhobbyist.blogspot.com
 0.0.0.0 newyorkholdempoker.com
@@ -253987,7 +253975,6 @@
 0.0.0.0 newyorkscasinos.com
 0.0.0.0 newyorkseniordating.com
 0.0.0.0 newyorkseniorsingles.com
-0.0.0.0 newyorksex.com
 0.0.0.0 newyorksex.net
 0.0.0.0 newyorksex.xyz
 0.0.0.0 newyorksexabuse.com
@@ -254342,7 +254329,6 @@
 0.0.0.0 nexdtbetcasino.ph
 0.0.0.0 nexdyjipnnivpjm.cn
 0.0.0.0 nexearn.com
-0.0.0.0 nexefwfbmkbvmf.com
 0.0.0.0 nexel-boost.tumblr.com
 0.0.0.0 nexelwire.xxx
 0.0.0.0 nexen.sexy
@@ -264269,7 +264255,6 @@
 0.0.0.0 nicedollar.info
 0.0.0.0 nicedreamscash.com
 0.0.0.0 nicedrop.top
-0.0.0.0 nicedrugs.org
 0.0.0.0 niceelitdating.top
 0.0.0.0 niceerotica.com
 0.0.0.0 niceeroticpussy.com
@@ -286951,7 +286936,6 @@
 0.0.0.0 niteqite.com.ng
 0.0.0.0 nitequeen.com
 0.0.0.0 niterail.com
-0.0.0.0 nitercatha.com
 0.0.0.0 niterflirt.com
 0.0.0.0 niteriderr.tumblr.com
 0.0.0.0 nites-casino.com
@@ -291695,7 +291679,6 @@
 0.0.0.0 nltrwxiyifvcjie.com
 0.0.0.0 nltube.com
 0.0.0.0 nltuinartikelenl.com
-0.0.0.0 nltvids.com
 0.0.0.0 nltxektsddvoirf.cn
 0.0.0.0 nltzieywjkfb.com
 0.0.0.0 nlu.casino
@@ -293040,7 +293023,6 @@
 0.0.0.0 nmvqiegiqhefuhe.cn
 0.0.0.0 nmvsexa.info
 0.0.0.0 nmvsexcq.agzncbxo.lyuhwljdr.577iq6z1c4tav1ep.10practitionerinfamilyhealthpllcny.aivaosbrand.com
-0.0.0.0 nmvvnopqjojj.com
 0.0.0.0 nmw.casino
 0.0.0.0 nmwater.com
 0.0.0.0 nmwcasino.ph
@@ -294592,7 +294574,6 @@
 0.0.0.0 nnvpptbyodumxpxxxzw.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 nnvrxigwegnvyie.ru
 0.0.0.0 nnvtlfvdpwwdlxw.su
-0.0.0.0 nnvulkriujjq.net
 0.0.0.0 nnvun.com
 0.0.0.0 nnwapjtoywpfqcx.com
 0.0.0.0 nnwctwouygkjipy.com
@@ -300339,7 +300320,6 @@
 0.0.0.0 nohu.casino
 0.0.0.0 nohu.dating
 0.0.0.0 nohu.gay
-0.0.0.0 nohu.poker
 0.0.0.0 nohu.sex
 0.0.0.0 nohu.singles
 0.0.0.0 nohu09-casino.com
@@ -313187,7 +313167,6 @@
 0.0.0.0 normacasino.com
 0.0.0.0 normacivil.com
 0.0.0.0 normacode.com
-0.0.0.0 normadnex.net
 0.0.0.0 normagmurphy.blogspot.ae
 0.0.0.0 normagmurphy.blogspot.al
 0.0.0.0 normagmurphy.blogspot.am
@@ -344784,7 +344763,6 @@
 0.0.0.0 nude-girls.blogspot.ug
 0.0.0.0 nude-girls.chat.ru
 0.0.0.0 nude-girls.com
-0.0.0.0 nude-girls.net
 0.0.0.0 nude-girls.org
 0.0.0.0 nude-girls.pics
 0.0.0.0 nude-girlsxx.blogspot.com
@@ -358438,7 +358416,6 @@
 0.0.0.0 nudeleakers.com
 0.0.0.0 nudeleaks.fun
 0.0.0.0 nudeleaks.tv
-0.0.0.0 nudeleaksteens.com
 0.0.0.0 nudeleakxxx.com
 0.0.0.0 nudelements.net
 0.0.0.0 nudelesbian-picture.com
@@ -383713,7 +383690,6 @@
 0.0.0.0 ny-dating.moltingyeti.com
 0.0.0.0 ny-dolls.com
 0.0.0.0 ny-escort.net
-0.0.0.0 ny-escorts.com
 0.0.0.0 ny-foxconn.com
 0.0.0.0 ny-funcpl.tumblr.com
 0.0.0.0 ny-gets-tranny.blogspot.ae
@@ -383794,7 +383770,6 @@
 0.0.0.0 ny-onlinecasinolist.com
 0.0.0.0 ny-pandemic-helppaymentgov.com
 0.0.0.0 ny-poker.com
-0.0.0.0 ny-sex.com
 0.0.0.0 ny-sexabuselawyer.com
 0.0.0.0 ny-sexualharassment.com
 0.0.0.0 ny-spillcasino-norsk77.fun
@@ -384199,7 +384174,6 @@
 0.0.0.0 nyadultcare.org
 0.0.0.0 nyadultcare.us
 0.0.0.0 nyadultdating.com
-0.0.0.0 nyadultguide.com
 0.0.0.0 nyaexpekt.casino
 0.0.0.0 nyaexpektcasino.com
 0.0.0.0 nyaexpektcasino.com.se
@@ -384833,7 +384807,6 @@
 0.0.0.0 nycadultdating.com
 0.0.0.0 nycadulted.com
 0.0.0.0 nycadultedlabels.nyc
-0.0.0.0 nycadultguide.com
 0.0.0.0 nycadultspa.com
 0.0.0.0 nycadultstore.com
 0.0.0.0 nycadultuse.com
@@ -385169,7 +385142,6 @@
 0.0.0.0 nycromancer.tumblr.com
 0.0.0.0 nycryptocasinos.com
 0.0.0.0 nycsex.club
-0.0.0.0 nycsex.com
 0.0.0.0 nycsex0001.btco.com
 0.0.0.0 nycsexabuseinfo.com
 0.0.0.0 nycsexabuselaw.com
@@ -389895,8 +389867,6 @@
 0.0.0.0 nysefoundersexchange.com
 0.0.0.0 nysekolintsika.mg
 0.0.0.0 nysex.club
-0.0.0.0 nysex.com
-0.0.0.0 nysex.net
 0.0.0.0 nysexabuse.com
 0.0.0.0 nysexabuselaws.doodlekit.com
 0.0.0.0 nysexabuselawyer.com
@@ -389911,8 +389881,6 @@
 0.0.0.0 nysexed.com
 0.0.0.0 nysexeducation.com
 0.0.0.0 nysexfest.com
-0.0.0.0 nysexguide.com
-0.0.0.0 nysexguide.net
 0.0.0.0 nysexocoki.pro
 0.0.0.0 nysexoffenders.com
 0.0.0.0 nysexotics.com
@@ -389938,7 +389906,6 @@
 0.0.0.0 nysexualharassmentlawyers.com
 0.0.0.0 nysexualharassmenttraining.com
 0.0.0.0 nysexualharassmenttrainingcenter.com
-0.0.0.0 nysexvideos.com
 0.0.0.0 nysexwhm.www.mvd.wildcardprobe-1779207598716451660.makashate.update.321wwwdev.34-71-227-236.sslip.io
 0.0.0.0 nysexycouple4.tumblr.com
 0.0.0.0 nysexye.com
@@ -393256,7 +393223,6 @@
 0.0.0.0 oaibzaqh.com
 0.0.0.0 oaicandidatesearch.com
 0.0.0.0 oaicandidatesourcing.com
-0.0.0.0 oaifpapl.com
 0.0.0.0 oaihdk.com
 0.0.0.0 oaihxxxuvbzmnayajjedpmvvu.fis.thf.test.prod.sadbirds.aws.a2z.eu
 0.0.0.0 oaikonurxdxmqba.cn
@@ -401366,7 +401332,6 @@
 0.0.0.0 odingacorsituspoker.workers.dev
 0.0.0.0 odinhome.com
 0.0.0.0 odinincubus.tumblr.com
-0.0.0.0 odinmanto.com
 0.0.0.0 odinmode.tk
 0.0.0.0 odinphgkgugmsgw.su
 0.0.0.0 odinplus.com
@@ -408097,7 +408062,6 @@
 0.0.0.0 offuscationjustedladdermen.gay
 0.0.0.0 offwhite-tokyo.com
 0.0.0.0 offwhitehoodie.us.com
-0.0.0.0 offwhiteoallrightou.today
 0.0.0.0 offworldcasino.com
 0.0.0.0 offworldpoker.com
 0.0.0.0 offxstock.tk
@@ -410799,7 +410763,6 @@
 0.0.0.0 oheivmvjgyhaqpc.su
 0.0.0.0 ohejiguilbpymxw.ru
 0.0.0.0 ohelloguymyff.com
-0.0.0.0 ohelloguyqq.com
 0.0.0.0 ohelloweuqq.com
 0.0.0.0 ohemeqfqsywhgem.com
 0.0.0.0 ohemqyslrnfqykx.com
@@ -413883,7 +413846,6 @@
 0.0.0.0 oixpre.net
 0.0.0.0 oixpvoysdbfilbv.cn
 0.0.0.0 oixrqbkjqagxfqkw-dot-millinium.ey.r.appspot.com
-0.0.0.0 oixrv2gn.com
 0.0.0.0 oixsnevufeulycp.ru
 0.0.0.0 oixssp-lab.net
 0.0.0.0 oixumerznmduupyglzvrysexq.fis.thf.test.prod.sadbirds.aws.a2z.eu
@@ -437523,7 +437485,6 @@
 0.0.0.0 onbaise.fr
 0.0.0.0 onbaisedehors.canalblog.com
 0.0.0.0 onbasex.biz
-0.0.0.0 onbasex.com
 0.0.0.0 onbbc.com
 0.0.0.0 onbcl.com
 0.0.0.0 onbdoisqgilfyeifhtiakwnlm.fis.thf.test.prod.sadbirds.aws.a2z.eu
@@ -443143,7 +443104,6 @@
 0.0.0.0 onesex.com
 0.0.0.0 onesex.com.br
 0.0.0.0 onesex.cz
-0.0.0.0 onesex.net
 0.0.0.0 onesex.xyz
 0.0.0.0 onesex18.blogspot.com
 0.0.0.0 onesex24.com
@@ -475224,10 +475184,8 @@
 0.0.0.0 online-gift-quiz.ga
 0.0.0.0 online-giris-casino.top
 0.0.0.0 online-girl-lick-dating.psdtohtmlhint.com
-0.0.0.0 online-girl.com
 0.0.0.0 online-girls-24.com
 0.0.0.0 online-girls.cf
-0.0.0.0 online-girls.com
 0.0.0.0 online-globalsecureded-sign.weebly.com
 0.0.0.0 online-glory-casino-bd.com
 0.0.0.0 online-glory-casino.com
@@ -483387,7 +483345,6 @@
 0.0.0.0 onlinecasinominimumdeposit5.net
 0.0.0.0 onlinecasinomirror.com
 0.0.0.0 onlinecasinomissouri.co.com
-0.0.0.0 onlinecasinomit-paypal.at
 0.0.0.0 onlinecasinomit.com
 0.0.0.0 onlinecasinomit.de
 0.0.0.0 onlinecasinomit.gratis.bet
@@ -487489,7 +487446,6 @@
 0.0.0.0 onlinecasinosthatpayrealmoneyusaca.lol
 0.0.0.0 onlinecasinosthatpayrealmoneywi.lol
 0.0.0.0 onlinecasinosthattakeamericanexpress.com
-0.0.0.0 onlinecasinosthatusepaypal.com
 0.0.0.0 onlinecasinostime.ru.com
 0.0.0.0 onlinecasinostinellada.eu.com
 0.0.0.0 onlinecasinostinellada.gr.com
@@ -494809,7 +494765,6 @@
 0.0.0.0 onlinepharmacytabs24.com
 0.0.0.0 onlinepharmacywithoutaprescription.ru
 0.0.0.0 onlinepharmacywithovernightdelivery.ru
-0.0.0.0 onlinepharmacywww.net
 0.0.0.0 onlinepharmmart.ru
 0.0.0.0 onlinepharms.com
 0.0.0.0 onlinepharmshop.com
@@ -496229,7 +496184,6 @@
 0.0.0.0 onlinerussiandating.net
 0.0.0.0 onlinervcasino.org
 0.0.0.0 onlinervcasino.ru
-0.0.0.0 onlinerx-solution.com
 0.0.0.0 onlinerxassist.ru
 0.0.0.0 onlinerxbargain.ru
 0.0.0.0 onlinerxcomplete123.ru
@@ -496993,7 +496947,6 @@
 0.0.0.0 onlinesexparty.com
 0.0.0.0 onlinesexparty.fun
 0.0.0.0 onlinesexpersonals.com
-0.0.0.0 onlinesexphone.com
 0.0.0.0 onlinesexpics.com
 0.0.0.0 onlinesexpics.eu
 0.0.0.0 onlinesexpills.com
@@ -500542,7 +500495,6 @@
 0.0.0.0 onlyadult.es
 0.0.0.0 onlyadult.eu
 0.0.0.0 onlyadult.life
-0.0.0.0 onlyadult.net
 0.0.0.0 onlyadult.nl
 0.0.0.0 onlyadult.online
 0.0.0.0 onlyadult.pages.dev
@@ -500642,7 +500594,6 @@
 0.0.0.0 onlyadults.de
 0.0.0.0 onlyadults.eu
 0.0.0.0 onlyadults.fun
-0.0.0.0 onlyadults.net
 0.0.0.0 onlyadults.nl
 0.0.0.0 onlyadults.online
 0.0.0.0 onlyadults.org
@@ -505381,7 +505332,6 @@
 0.0.0.0 onlysex.lol
 0.0.0.0 onlysex.luxury
 0.0.0.0 onlysex.mx
-0.0.0.0 onlysex.net
 0.0.0.0 onlysex.nl
 0.0.0.0 onlysex.nu
 0.0.0.0 onlysex.one
@@ -506766,7 +506716,6 @@
 0.0.0.0 onlyuniqueporn.com
 0.0.0.0 onlyupskirts.tumblr.com
 0.0.0.0 onlyus.info
-0.0.0.0 onlyus.net
 0.0.0.0 onlyusdating.com
 0.0.0.0 onlyvaluebets.com
 0.0.0.0 onlyvegansingles.com
@@ -511679,7 +511628,6 @@
 0.0.0.0 ooxvocalor.yolasite.com
 0.0.0.0 ooxxgame.com
 0.0.0.0 ooxxporn.net
-0.0.0.0 ooxxsearch.com
 0.0.0.0 ooxxsex.com
 0.0.0.0 ooxxusolcasino-cod2.hzc.io
 0.0.0.0 ooxxx-free.cfd
@@ -532737,7 +532685,6 @@
 0.0.0.0 orwryfjxapscytu.com
 0.0.0.0 orwusvvkxcyugaybpoxoxewkz.fis.thf.test.prod.sadbirds.aws.a2z.eu
 0.0.0.0 orwuxokscfe92gayh63o2fjp.postgres.database.azure.com
-0.0.0.0 orwvifxds.com
 0.0.0.0 orxhrs.gay
 0.0.0.0 orxmbconyrpjknl.cn
 0.0.0.0 orxmcasinologin.ph
@@ -536216,7 +536163,6 @@
 0.0.0.0 ost-singles.de
 0.0.0.0 ost-yurist.com
 0.0.0.0 ost.casino
-0.0.0.0 ostaapillerihinta.org
 0.0.0.0 ostalposyaykcrk.ru
 0.0.0.0 ostami.org
 0.0.0.0 ostanviralsex.top
@@ -544162,7 +544108,6 @@
 0.0.0.0 outlook-368.com
 0.0.0.0 outlook-accountdevice.admimustram.com
 0.0.0.0 outlook-c97727.webflow.io
-0.0.0.0 outlook-live-authentitcitework.com
 0.0.0.0 outlook-live.digital
 0.0.0.0 outlook-log.nw.r.appspot.com
 0.0.0.0 outlook-mail-office.virginia-beach-carpet-cleaning.com
@@ -549298,7 +549243,6 @@
 0.0.0.0 owkaykay.blogspot.tw
 0.0.0.0 owkaykay.blogspot.ug
 0.0.0.0 owkbqoby.com
-0.0.0.0 owkcon.com
 0.0.0.0 owkd-paypalservis5g.servebeer.com
 0.0.0.0 owkgbunrafcjjhd.com
 0.0.0.0 owkiosybdsmkocjsche.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
@@ -550046,7 +549990,6 @@
 0.0.0.0 owt.dating
 0.0.0.0 owt405.sbs
 0.0.0.0 owtasmh.gay
-0.0.0.0 owtbbgoyr.com
 0.0.0.0 owtfersfnxienlc.cn
 0.0.0.0 owtkeyxagayvgrpynzxxjsfgu.fis.thf.test.prod.sadbirds.aws.a2z.eu
 0.0.0.0 owtl.e0yp21.cn
@@ -597920,7 +597863,6 @@
 0.0.0.0 partygirls.com
 0.0.0.0 partygirls.galerie.pl
 0.0.0.0 partygirls.gbook.nl
-0.0.0.0 partygirls.net
 0.0.0.0 partygirls24.com
 0.0.0.0 partygirlsex.com
 0.0.0.0 partygirlsexposed.com
@@ -613011,7 +612953,6 @@
 0.0.0.0 paypal-casino-de-mobile-2026.pages.dev
 0.0.0.0 paypal-casino-de.com
 0.0.0.0 paypal-casino-fr-com.pages.dev
-0.0.0.0 paypal-casino-it.com
 0.0.0.0 paypal-casino-liste.de
 0.0.0.0 paypal-casino-nederland.com
 0.0.0.0 paypal-casino-nl-com.pages.dev
@@ -615219,7 +615160,6 @@
 0.0.0.0 paypalbillinguk.com
 0.0.0.0 paypalbit.tk
 0.0.0.0 paypalbonus.ptctest.tk
-0.0.0.0 paypalbusinessaccount.com
 0.0.0.0 paypalbusinessaccountsupport.com
 0.0.0.0 paypalbusinessaccountverifyservices.com
 0.0.0.0 paypalcasino-co-nl.pages.dev
@@ -615227,7 +615167,6 @@
 0.0.0.0 paypalcasino-de.com
 0.0.0.0 paypalcasino-es.pages.dev
 0.0.0.0 paypalcasino-fi.top
-0.0.0.0 paypalcasino-it.com
 0.0.0.0 paypalcasino-ohne-deutsche-lizenz-online.pages.dev
 0.0.0.0 paypalcasino-ohne-deutsche-lizenz.online
 0.0.0.0 paypalcasino-online.de
@@ -615242,7 +615181,6 @@
 0.0.0.0 paypalcasino.cl
 0.0.0.0 paypalcasino.co.com
 0.0.0.0 paypalcasino.co.nl
-0.0.0.0 paypalcasino.co.nz
 0.0.0.0 paypalcasino.com
 0.0.0.0 paypalcasino.com.hr
 0.0.0.0 paypalcasino.cyou
@@ -615292,7 +615230,6 @@
 0.0.0.0 paypalcasinoohneoasis.de
 0.0.0.0 paypalcasinoohneoasis.radio.fm
 0.0.0.0 paypalcasinoonline.cz
-0.0.0.0 paypalcasinoplay.com
 0.0.0.0 paypalcasinos-ireland.ctvr.ie
 0.0.0.0 paypalcasinos-notbetstop.com
 0.0.0.0 paypalcasinos.at
@@ -639076,7 +639013,6 @@
 0.0.0.0 perfect-pussy-centre.blogspot.tw
 0.0.0.0 perfect-pussy-centre.blogspot.ug
 0.0.0.0 perfect-russian-escort.com
-0.0.0.0 perfect-rxgoods.com
 0.0.0.0 perfect-sex.com
 0.0.0.0 perfect-sex.de
 0.0.0.0 perfect-sex.net
@@ -657665,7 +657601,6 @@
 0.0.0.0 ph-luckystar-casino.com
 0.0.0.0 ph-macao.casino
 0.0.0.0 ph-mega-casino.com
-0.0.0.0 ph-mo.com
 0.0.0.0 ph-moba-casino-register-download.shop
 0.0.0.0 ph-mobile-casino.com
 0.0.0.0 ph-newsexplorer.com
@@ -659678,7 +659613,6 @@
 0.0.0.0 pharmacy-uk.com
 0.0.0.0 pharmacy-viagra.net
 0.0.0.0 pharmacy-webfreedom.tk
-0.0.0.0 pharmacy-withoutrx.com
 0.0.0.0 pharmacy.adult
 0.0.0.0 pharmacy.buy69.info
 0.0.0.0 pharmacy.com
@@ -670031,7 +669965,6 @@
 0.0.0.0 phoffers.com
 0.0.0.0 phoflindersexpress.shop
 0.0.0.0 phogovip.vn
-0.0.0.0 phohchaui.com
 0.0.0.0 phoilippinescasinos.ph
 0.0.0.0 phokadacasino.ph
 0.0.0.0 phokbetcasino.ph
@@ -686966,7 +686899,6 @@
 0.0.0.0 phpserotica.ph
 0.0.0.0 phpsexy.xyz
 0.0.0.0 phpsingles.com
-0.0.0.0 phpsitegooddecoder.com
 0.0.0.0 phpslots.club
 0.0.0.0 phpslots.ph
 0.0.0.0 phpsoldier.info
@@ -698575,7 +698507,6 @@
 0.0.0.0 pikabetsit.com
 0.0.0.0 pikabu.pro
 0.0.0.0 pikabu.singles
-0.0.0.0 pikabu.store
 0.0.0.0 pikacasino.com
 0.0.0.0 pikacasino.fi
 0.0.0.0 pikacasino.io
@@ -699265,7 +699196,6 @@
 0.0.0.0 pillenstarse.co.ua
 0.0.0.0 pillfair.com
 0.0.0.0 pillforex.co.cc
-0.0.0.0 pillforlife.net
 0.0.0.0 pillforsex.com
 0.0.0.0 pillgaytes.com
 0.0.0.0 pillgaytesonsol.live
@@ -734147,7 +734077,6 @@
 0.0.0.0 pinupz.blogspot.ug
 0.0.0.0 pinupz89.casino
 0.0.0.0 pinupzz.casino
-0.0.0.0 pinuserror.com
 0.0.0.0 pinuww.casino
 0.0.0.0 pinvest.co.ke
 0.0.0.0 pinwallpaper.top
@@ -736147,7 +736076,6 @@
 0.0.0.0 pirayapoker.com
 0.0.0.0 pircasexpediciones.com.ar
 0.0.0.0 pirchio.com
-0.0.0.0 pirckxungwkv.com
 0.0.0.0 pirdatesezfghusqgummzl.fis.pdx.globaltest.prod.sadbirds.aws.dev
 0.0.0.0 pirdateswap.com
 0.0.0.0 pirdkar.xlot.uk.dr.ag
@@ -783238,7 +783166,6 @@
 0.0.0.0 plozames.poker
 0.0.0.0 plp-group.com
 0.0.0.0 plpackingylogistics.com
-0.0.0.0 plpanaifheaighai.com
 0.0.0.0 plpapjybpqzxtkuq-dot-millinium.ey.r.appspot.com
 0.0.0.0 plpaycasino.ph
 0.0.0.0 plpaytimecasino.com.ph
@@ -786878,7 +786805,6 @@
 0.0.0.0 pne.casino
 0.0.0.0 pneezaf.cn
 0.0.0.0 pnefsvvznlvikbqh-dot-millinium.ey.r.appspot.com
-0.0.0.0 pnejutxhqbol.com
 0.0.0.0 pnejz.cfd
 0.0.0.0 pnelcsingle.xyz
 0.0.0.0 pneqksexwfenmkzeizaqocrsm.fis.thf.test.prod.sadbirds.aws.a2z.eu
@@ -853504,7 +853430,6 @@
 0.0.0.0 pomdating.com
 0.0.0.0 pomdeas.net
 0.0.0.0 pomdoors.com
-0.0.0.0 pomed.net
 0.0.0.0 pomegranatebox.com
 0.0.0.0 pomegranates.com.br
 0.0.0.0 pomehdnefnlvwsv.su
@@ -853756,7 +853681,6 @@
 0.0.0.0 pomporn.com.ph
 0.0.0.0 pompousprince.tumblr.com
 0.0.0.0 pomppoker.com
-0.0.0.0 pomppondy.net
 0.0.0.0 pompsex.nl
 0.0.0.0 pompsie-slots.com
 0.0.0.0 pompsie-slots.net
@@ -855864,7 +855788,6 @@
 0.0.0.0 pooftube.com
 0.0.0.0 poogaya.team
 0.0.0.0 poogriry.click
-0.0.0.0 poogvebsvuur.com
 0.0.0.0 pooh-casino.com
 0.0.0.0 pooh-casino.kr
 0.0.0.0 pooh502.tumblr.com
@@ -872235,7 +872158,6 @@
 0.0.0.0 porn-girl-tube.com
 0.0.0.0 porn-girl-video.sbs
 0.0.0.0 porn-girl-videos.com
-0.0.0.0 porn-girl.com
 0.0.0.0 porn-girl.info
 0.0.0.0 porn-girl.org
 0.0.0.0 porn-girl.sbs
@@ -895754,10 +895676,8 @@
 0.0.0.0 porn120.me
 0.0.0.0 porn1212.com
 0.0.0.0 porn123.biz
-0.0.0.0 porn123.com
 0.0.0.0 porn123.lol
 0.0.0.0 porn123.me
-0.0.0.0 porn123.net
 0.0.0.0 porn123.org
 0.0.0.0 porn123.site
 0.0.0.0 porn123.tv

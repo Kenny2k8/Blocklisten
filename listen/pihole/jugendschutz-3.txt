@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 3 von 9
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.930
 0.0.0.0 clubcindycupcakes.com
 0.0.0.0 clubcindystarfall.com
 0.0.0.0 clubclairedames.com
@@ -20447,7 +20447,6 @@
 0.0.0.0 coaltur.com
 0.0.0.0 coalugleebe.bar
 0.0.0.0 coalvillesexchat.ph
-0.0.0.0 coalvomer.com
 0.0.0.0 coamericanexpressexchange.ph
 0.0.0.0 coaminjbdutgvbw.cn
 0.0.0.0 coamsoda.com
@@ -62035,7 +62034,6 @@
 0.0.0.0 comprarviagra.net
 0.0.0.0 comprarviagra.ru
 0.0.0.0 comprarviagragenerico25mg.com
-0.0.0.0 comprarviagragenericobarato.com
 0.0.0.0 comprarviagragenericoonline.net
 0.0.0.0 comprarvideosbdsm.com
 0.0.0.0 comprarvigora.com
@@ -110563,7 +110561,6 @@
 0.0.0.0 covidporn.monster.thagodz.net
 0.0.0.0 covidporn.org
 0.0.0.0 covidporn.xyz
-0.0.0.0 covidpreventandcure.com
 0.0.0.0 covidproduct.in
 0.0.0.0 covidpromotion.com
 0.0.0.0 covidreleitd.com
@@ -112181,7 +112178,6 @@
 0.0.0.0 cozycondointagaytaycity.yeahotel.top
 0.0.0.0 cozycouture.life
 0.0.0.0 cozycribsaratogatagaytay.ph
-0.0.0.0 cozyculmy.com
 0.0.0.0 cozycxxx.com
 0.0.0.0 cozydates.com
 0.0.0.0 cozydatestatus.com
@@ -118895,7 +118891,6 @@
 0.0.0.0 crarchitetti.com
 0.0.0.0 crardhnpkbuhkxv.su
 0.0.0.0 crarefundservices.ca
-0.0.0.0 crarepo.com
 0.0.0.0 cras-atualize.gay
 0.0.0.0 crascasino.crashgplus.cc
 0.0.0.0 crasexclusive.com
@@ -140956,7 +140951,6 @@
 0.0.0.0 croftpress.com
 0.0.0.0 crogay.com
 0.0.0.0 crogisdeonlinedatingservicewebsite.com.ph
-0.0.0.0 crogtrt.com
 0.0.0.0 croh.ga
 0.0.0.0 crohasit.net
 0.0.0.0 crohnsexperience.com
@@ -237737,7 +237731,6 @@
 0.0.0.0 damehelenmirren.blogspot.tw
 0.0.0.0 damehelenmirren.blogspot.ug
 0.0.0.0 dameidaijia.com
-0.0.0.0 dameiuoflkwlswiqxcj.com
 0.0.0.0 dameixiangjiaoyizaikanoumei.org.cn
 0.0.0.0 damejaponesas.com
 0.0.0.0 damelaculona.tumblr.com
@@ -240848,7 +240841,6 @@
 0.0.0.0 danceclassesforadultsnearme.com
 0.0.0.0 danceclassesforadultsnearmeuk.com
 0.0.0.0 danceclassexpress.com
-0.0.0.0 danceclubs.net
 0.0.0.0 danceconnexionsexpo.com
 0.0.0.0 dancecourt.com
 0.0.0.0 dancecurator.com
@@ -242807,7 +242799,6 @@
 0.0.0.0 dangnichenshuishi.org.cn
 0.0.0.0 dangrajo.blogspot.com
 0.0.0.0 dangraphics.com
-0.0.0.0 dangras.net
 0.0.0.0 dangrite.tumblr.com
 0.0.0.0 dangsexchange.com
 0.0.0.0 dangshanpai.com
@@ -260755,9 +260746,7 @@
 0.0.0.0 dategirl.top
 0.0.0.0 dategirldiaries.com
 0.0.0.0 dategirls.chat
-0.0.0.0 dategirls.com
 0.0.0.0 dategirls.dk
-0.0.0.0 dategirls.net
 0.0.0.0 dategirls.unblog.fr
 0.0.0.0 dateglasgowsingles.co.uk
 0.0.0.0 dategloucestershiresingles.co.uk
@@ -273657,7 +273646,6 @@
 0.0.0.0 dating-optimize.workers.dev
 0.0.0.0 dating-options-search.today
 0.0.0.0 dating-options.co.uk
-0.0.0.0 dating-options.com
 0.0.0.0 dating-options.pro
 0.0.0.0 dating-or-related.com
 0.0.0.0 dating-organization.com
@@ -278913,7 +278901,6 @@
 0.0.0.0 dating.columbialoyds.com
 0.0.0.0 dating.columbuscoinopshop.com
 0.0.0.0 dating.columnloment.site
-0.0.0.0 dating.com
 0.0.0.0 dating.com-com.biz
 0.0.0.0 dating.com.00d4t000000f3avuas.live.siteforce.com
 0.0.0.0 dating.com.ai
@@ -316421,7 +316408,6 @@
 0.0.0.0 datting.site
 0.0.0.0 datting2016.blogspot.com
 0.0.0.0 dattinglovesex.pages.dev
-0.0.0.0 dattings-domain22.com
 0.0.0.0 dattingsex-55p.pages.dev
 0.0.0.0 dattingsex.pages.dev
 0.0.0.0 dattingsextoday.pages.dev
@@ -327864,7 +327850,6 @@
 0.0.0.0 ddrrslots.com
 0.0.0.0 ddrsex.com
 0.0.0.0 ddrsexpress.com
-0.0.0.0 ddrtot.shop
 0.0.0.0 ddruk.pl
 0.0.0.0 ddruzdgelpgayexhywl.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 ddrwkgr.com.cn
@@ -344247,7 +344232,6 @@
 0.0.0.0 dehaomana.blogspot.tw
 0.0.0.0 dehaomana.blogspot.ug
 0.0.0.0 dehardward.com
-0.0.0.0 dehaspas.com
 0.0.0.0 dehateet.com
 0.0.0.0 dehati-xxx-video.com
 0.0.0.0 dehati.cyou
@@ -375455,7 +375439,6 @@
 0.0.0.0 desireepcrjon.blogspot.tw
 0.0.0.0 desireepcrjon.blogspot.ug
 0.0.0.0 desireerotic.com
-0.0.0.0 desireescorts.com
 0.0.0.0 desireescorts.net
 0.0.0.0 desireescortslondon.tumblr.com
 0.0.0.0 desireesescorts.com
@@ -402737,10 +402720,7 @@
 0.0.0.0 diamondgay.xyz
 0.0.0.0 diamondgayrimenkul.com.tr
 0.0.0.0 diamondgays.com
-0.0.0.0 diamondgirl.com
-0.0.0.0 diamondgirl.net
 0.0.0.0 diamondgirl93.tumblr.com
-0.0.0.0 diamondgirls.net
 0.0.0.0 diamondgirlsbartenders.com
 0.0.0.0 diamondglassexpert.com
 0.0.0.0 diamondglassexperttx.com
@@ -445748,7 +445728,6 @@
 0.0.0.0 dirtylink.wtf
 0.0.0.0 dirtylinks.com
 0.0.0.0 dirtylinks.pages.dev
-0.0.0.0 dirtylinks.top
 0.0.0.0 dirtylinks.xyz
 0.0.0.0 dirtylion.com
 0.0.0.0 dirtylionmudrun.com
@@ -461224,7 +461203,6 @@
 0.0.0.0 dish1314.com
 0.0.0.0 dishagupta.in
 0.0.0.0 dishakaur.com
-0.0.0.0 dishakhan.com
 0.0.0.0 dishamilhigayi.in
 0.0.0.0 dishaoberoi.in
 0.0.0.0 dishapanday.in
@@ -465276,7 +465254,6 @@
 0.0.0.0 divineerotica.com
 0.0.0.0 divineeroticism.com
 0.0.0.0 divineescapes.org
-0.0.0.0 divineescorts.com
 0.0.0.0 divineetmoi.over-blog.com
 0.0.0.0 divinefeet.com
 0.0.0.0 divinefemininedating.com
@@ -482992,7 +482969,6 @@
 0.0.0.0 dojrzalesexkontakt.com
 0.0.0.0 dojrzalyflirt.com
 0.0.0.0 dojury.cyou
-0.0.0.0 dojxwvbnmmme.biz
 0.0.0.0 dojyilgpphnvjrx.ru
 0.0.0.0 dojzcuglgavudhqa-dot-millinium.ey.r.appspot.com
 0.0.0.0 dok.bz
@@ -503570,7 +503546,6 @@
 0.0.0.0 doubaobei.com
 0.0.0.0 doubaochengren5miaotiao30.cn
 0.0.0.0 doubaodianzi.com
-0.0.0.0 doubbehind.net
 0.0.0.0 doubbly.co
 0.0.0.0 doubel.robinsonhelicopter.ru
 0.0.0.0 doubelieveinthehereafter.blogspot.ae
@@ -507345,7 +507320,6 @@
 0.0.0.0 dowenbggmnvsikn.com
 0.0.0.0 dower88slots.com
 0.0.0.0 dowf7xxx.top
-0.0.0.0 dowfrecap.net
 0.0.0.0 dowfuturesexpert.com
 0.0.0.0 dowfx.tk
 0.0.0.0 dowhatsexpected.pages.ontraport.net
@@ -541651,7 +541625,6 @@
 0.0.0.0 dsexumxmuv.ctn.gts.multisan.pr-mec2.ap.gtr.certsbridge.com
 0.0.0.0 dsexuskcstarb.shop
 0.0.0.0 dsexv.me
-0.0.0.0 dsexvumt.biz
 0.0.0.0 dsexwind.direct.quickconnect.to
 0.0.0.0 dsexwtlur.com.ph
 0.0.0.0 dsexwv002.retire53.com
@@ -542394,7 +542367,6 @@
 0.0.0.0 dsigrantsexternalrequestqa9.dev.zilker.steeprock.io
 0.0.0.0 dsigrantsexternalrequestreplica.dev.zilker.steeprock.io
 0.0.0.0 dsigvjhztfjystvzvyyasexui.fis.thf.test.prod.sadbirds.aws.a2z.eu
-0.0.0.0 dsigyqupbnpfnneopce.com
 0.0.0.0 dsihrtuxybqdmsb.ru
 0.0.0.0 dsikr.365bbt.link
 0.0.0.0 dsimmons2782.tumblr.com
@@ -561472,7 +561444,6 @@
 0.0.0.0 dwacasinopt.biz
 0.0.0.0 dwaetwoebl894-so-net.xyz
 0.0.0.0 dwaikxxhmkxwpee.com
-0.0.0.0 dwalemong.net
 0.0.0.0 dwamerigis-odwpla.wikaba.com
 0.0.0.0 dwan-poker.player.net
 0.0.0.0 dwan.secondhandhomeappliances.com
@@ -591042,7 +591013,6 @@
 0.0.0.0 ecole-du-sexe.com
 0.0.0.0 ecole-les-omblais.pagesperso-orange.fr
 0.0.0.0 ecole-leslutins.org
-0.0.0.0 ecole-saint-simon.net
 0.0.0.0 ecole-sexotherapie-holistique.com
 0.0.0.0 ecole.pyc.ci
 0.0.0.0 ecoleadulte.ca
@@ -592158,7 +592128,6 @@
 0.0.0.0 ecstasycasino.xyz
 0.0.0.0 ecstasydata.org
 0.0.0.0 ecstasydating.com
-0.0.0.0 ecstasyescorts.com
 0.0.0.0 ecstasyinrestraints.tumblr.com
 0.0.0.0 ecstasymodels.net
 0.0.0.0 ecstasyporn.net
@@ -595909,7 +595878,6 @@
 0.0.0.0 edjagian.com
 0.0.0.0 edjamyucvenvtae.ru
 0.0.0.0 edje.com
-0.0.0.0 edjjbiyhoyyi.biz
 0.0.0.0 edjlncgiecghdce.su
 0.0.0.0 edjmr.com
 0.0.0.0 edjomxwmpefagnj.cn
@@ -596429,7 +596397,6 @@
 0.0.0.0 edpefcijtsuvrvd.su
 0.0.0.0 edpetersexteriorsolutionsma.hibuwebsites.com
 0.0.0.0 edpgoemlccygrwc.cn
-0.0.0.0 edph.net
 0.0.0.0 edpharmacie.pro
 0.0.0.0 edpharmarx.com
 0.0.0.0 edpharmstore.us
@@ -596439,7 +596406,6 @@
 0.0.0.0 edpills-delivered.info
 0.0.0.0 edpills-discount.com
 0.0.0.0 edpills365.net
-0.0.0.0 edpills4men.com
 0.0.0.0 edpillseasy.com
 0.0.0.0 edpillsguide.eu
 0.0.0.0 edpillshop.us
@@ -600762,7 +600728,6 @@
 0.0.0.0 eetgay.love.easyrencontre.com
 0.0.0.0 eethuisalexandre.be
 0.0.0.0 eethuisexodus-dordrecht.nl
-0.0.0.0 eetikffvsiie.com
 0.0.0.0 eetkryxupdnhisexsts.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 eetkvesnsmhfqmk.cn
 0.0.0.0 eetptahafxxxsthxytm.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
@@ -601995,7 +601960,6 @@
 0.0.0.0 effardates.com
 0.0.0.0 effataconsultoria.com.br
 0.0.0.0 effbwewqjhhdwqolas.weebly.com
-0.0.0.0 effcjjkeeekp.com
 0.0.0.0 effcoegypt.com
 0.0.0.0 effdating.com
 0.0.0.0 effebeffe.nl
@@ -673575,7 +673539,6 @@
 0.0.0.0 enyaxshionlayncasinolar.com
 0.0.0.0 enyaxsi.com
 0.0.0.0 enydjdtehhiyfbbs-dot-millinium.ey.r.appspot.com
-0.0.0.0 enyeikruptiukjorq.com
 0.0.0.0 enyenicasinobonus.com
 0.0.0.0 enyenicasinositeleri.top
 0.0.0.0 enyeniescortlar.com
@@ -678879,7 +678842,6 @@
 0.0.0.0 epz.casino
 0.0.0.0 epzlaepehptjhzenlzvubxqusz-dot-gleowayel400503.uc.r.appspot.com
 0.0.0.0 epzn6eqezsvqv4yfbkvvfxxx.ph
-0.0.0.0 epznngay.biz
 0.0.0.0 epzrfokxwdtlu.work
 0.0.0.0 epztherapy.com
 0.0.0.0 epzu4ebrmh.ivertiipolska.com.pl
@@ -678968,7 +678930,6 @@
 0.0.0.0 eqbgxhihhwdpktc.cn
 0.0.0.0 eqbjuqsoftlsexrntoj.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 eqbpjowushfyywr.ru
-0.0.0.0 eqbqcguiwcymao.info
 0.0.0.0 eqbqttvzxoicsxzuaeavsvmepmsibhbtgupw-dot-glenxpecial3009493.ey.r.appspot.com
 0.0.0.0 eqbrhcqjhx.melusfkp.com
 0.0.0.0 eqbsxjsexmkezctvujw.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
@@ -679184,7 +679145,6 @@
 0.0.0.0 eqriewcdpqxmonh.su
 0.0.0.0 eqrlectllhhndwp.ru
 0.0.0.0 eqrpgggayawhotsnntqahyzrn.fis.thf.test.prod.sadbirds.aws.a2z.eu
-0.0.0.0 eqrslkjjuicl.com
 0.0.0.0 eqruqtmmjmivhke.cn
 0.0.0.0 eqrvhjjdxxxrsmjzfhj.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 eqrwahookuenckx.ru
@@ -698986,7 +698946,6 @@
 0.0.0.0 erotica-center.com
 0.0.0.0 erotica-chat-city.com
 0.0.0.0 erotica-chat.callmisskay.com
-0.0.0.0 erotica-chatgpt-nofiltr.com
 0.0.0.0 erotica-cheque.nl
 0.0.0.0 erotica-club.com
 0.0.0.0 erotica-coach.net.ph
@@ -735567,7 +735526,6 @@
 0.0.0.0 escapade.gay
 0.0.0.0 escapade.nl
 0.0.0.0 escapadedating.com
-0.0.0.0 escapadeescorts.com
 0.0.0.0 escapadelibertine.com
 0.0.0.0 escapadesechangistes.blogspot.ae
 0.0.0.0 escapadesechangistes.blogspot.al
@@ -742286,7 +742244,6 @@
 0.0.0.0 escorting-gay.us
 0.0.0.0 escorting-geneva.tumblr.com
 0.0.0.0 escorting-paris.com
-0.0.0.0 escorting.net
 0.0.0.0 escortingadvice.org
 0.0.0.0 escortingent.be
 0.0.0.0 escortinghub.com
@@ -743245,7 +743202,6 @@
 0.0.0.0 escortnet.co.uk
 0.0.0.0 escortnet.net
 0.0.0.0 escortnetwork.co.za
-0.0.0.0 escortnetwork.com
 0.0.0.0 escortneuken.net
 0.0.0.0 escortnews.be
 0.0.0.0 escortnews.co.nz
@@ -746345,8 +746301,6 @@
 0.0.0.0 escortsexperience.com
 0.0.0.0 escortsexpert.com
 0.0.0.0 escortsexperts.xyz
-0.0.0.0 escortsexpress.com
-0.0.0.0 escortsexpress.net
 0.0.0.0 escortsexprostitutki.online
 0.0.0.0 escortsexputana.online
 0.0.0.0 escortsexputany.online
@@ -746692,7 +746646,6 @@
 0.0.0.0 escortsgroningen.nl
 0.0.0.0 escortsgroup.com
 0.0.0.0 escortsguiaadulta.files.fr
-0.0.0.0 escortsguide.com
 0.0.0.0 escortsguidetosex.com
 0.0.0.0 escortsgurgaon.co.in
 0.0.0.0 escortsgurgaon.com
@@ -747665,8 +747618,6 @@
 0.0.0.0 escortsnearmeukadult.blogspot.tw
 0.0.0.0 escortsnearmeukadult.blogspot.ug
 0.0.0.0 escortsnet.co.uk
-0.0.0.0 escortsnetwork.com
-0.0.0.0 escortsnetwork.net
 0.0.0.0 escortsnew.com
 0.0.0.0 escortsnewdelhi.com
 0.0.0.0 escortsnextdoor.com
@@ -758827,7 +758778,6 @@
 0.0.0.0 essexescort.com
 0.0.0.0 essexescorts-cheap.co.uk
 0.0.0.0 essexescorts.co.uk
-0.0.0.0 essexescorts.com
 0.0.0.0 essexescorts.net
 0.0.0.0 essexescortselect.co.uk
 0.0.0.0 essexescortselect.plumberselect.uk
@@ -765909,7 +765859,6 @@
 0.0.0.0 esurfer.info
 0.0.0.0 esurfing.info
 0.0.0.0 esurfproxy.tk
-0.0.0.0 esurgetd.com
 0.0.0.0 esusexch03.lawfirm.bz
 0.0.0.0 esusiw.com
 0.0.0.0 esussex.battery.cam
@@ -771729,7 +771678,6 @@
 0.0.0.0 eumdatingfs.cartiertrinity.xyz
 0.0.0.0 eume.info
 0.0.0.0 eumedstock.com
-0.0.0.0 eumedstore.com
 0.0.0.0 eumefoylbakluks.su
 0.0.0.0 eumegapanalocasino.com.ph
 0.0.0.0 eumegapanaloonlinecasino.com.ph
@@ -775739,14 +775687,12 @@
 0.0.0.0 europeandatingsites.org
 0.0.0.0 europeandeepstackpoker.com
 0.0.0.0 europeandocsexpress.com
-0.0.0.0 europeanedgenerics.com
 0.0.0.0 europeanenergygreecesinglememberprivatecompany.europeanenergy.dk
 0.0.0.0 europeanenjoy.tk
 0.0.0.0 europeaner.cf
 0.0.0.0 europeaner.gq
 0.0.0.0 europeaner.ml
 0.0.0.0 europeanescortgirls.com
-0.0.0.0 europeanescorts.com
 0.0.0.0 europeanfemalemodel.blogspot.ae
 0.0.0.0 europeanfemalemodel.blogspot.al
 0.0.0.0 europeanfemalemodel.blogspot.am
@@ -784063,7 +784009,6 @@
 0.0.0.0 evee.gay
 0.0.0.0 eveedyke.tumblr.com
 0.0.0.0 eveekennasext.direct.quickconnect.to
-0.0.0.0 eveencounters.com
 0.0.0.0 eveequeenbulksms.com
 0.0.0.0 eveerttinnyhh.weebly.com
 0.0.0.0 eveessex.com
@@ -820947,7 +820892,6 @@
 0.0.0.0 eylaunisex.com
 0.0.0.0 eylbpwvjfrhqojq.com
 0.0.0.0 eyle.info
-0.0.0.0 eylenirik.biz
 0.0.0.0 eyleolcsdyovtqy.ru
 0.0.0.0 eylkpqakcvkgczsmyvoknrfbthhjkhdkyicq-dot-cryptic-now-290917.ey.r.appspot.com
 0.0.0.0 eylkzhp.cn
@@ -838677,7 +838621,6 @@
 0.0.0.0 fadvyil.net
 0.0.0.0 fadway.com
 0.0.0.0 fadxoktsedajdkj.cn
-0.0.0.0 fadyacor.com
 0.0.0.0 fae.casino
 0.0.0.0 fae.gay
 0.0.0.0 fae4b91d8638a798.com
@@ -855097,7 +855040,6 @@
 0.0.0.0 fantasiesexpedition.com
 0.0.0.0 fantasiesexverhalen.nl
 0.0.0.0 fantasiesfrom1965.tumblr.com
-0.0.0.0 fantasiesgirls.com
 0.0.0.0 fantasieshop.be
 0.0.0.0 fantasieshop.nl
 0.0.0.0 fantasiesingifs.tumblr.com
@@ -864506,7 +864448,6 @@
 0.0.0.0 fast-fuck.alfaspace.net
 0.0.0.0 fast-fuck.co.uk
 0.0.0.0 fast-game-casino-real-money.shop
-0.0.0.0 fast-generics.com
 0.0.0.0 fast-ggpoker.com
 0.0.0.0 fast-hardcore-sex.com
 0.0.0.0 fast-hatte-sex-auf-dem-ersten-datum-flligkeiten-fr-sparbri.pages.dev
@@ -866640,7 +866581,6 @@
 0.0.0.0 fastgaysex.com
 0.0.0.0 fastgayvideos.com
 0.0.0.0 fastgenericsshop.ru
-0.0.0.0 fastgenerictabs.com
 0.0.0.0 fastgenerictrade.ru
 0.0.0.0 fastgeodating.com
 0.0.0.0 fastget.eu
@@ -943177,7 +943117,6 @@
 0.0.0.0 feudalxxx.xyz
 0.0.0.0 feudcohost.tk
 0.0.0.0 feudup.tk
-0.0.0.0 feuduprid.com
 0.0.0.0 feuer-flirt.com
 0.0.0.0 feuer-flirt.de
 0.0.0.0 feuer-und-eis-galerie.de
@@ -946898,7 +946837,6 @@
 0.0.0.0 ffwinsextou.com
 0.0.0.0 ffwinslots.com
 0.0.0.0 ffwlbiabff.com
-0.0.0.0 ffwlll.win
 0.0.0.0 ffwm-sbetsports.com.cn
 0.0.0.0 ffwmkbkrctlfnla.com
 0.0.0.0 ffwnnjpxbrbajna.ru
@@ -948191,7 +948129,6 @@
 0.0.0.0 fgesagrewgwe4fd.blogspot.tw
 0.0.0.0 fgesagrewgwe4fd.blogspot.ug
 0.0.0.0 fgesbabzkizsxxxruqv.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
-0.0.0.0 fget-career.com
 0.0.0.0 fget.info
 0.0.0.0 fgevsextgluaugxzuzf.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 fgewagsregf34rf3.blogspot.ae
@@ -952081,7 +952018,6 @@
 0.0.0.0 ficuoipsgaymfbdvfhzjsifps.fis.thf.test.prod.sadbirds.aws.a2z.eu
 0.0.0.0 ficusexperiences.com
 0.0.0.0 ficusexperiences.com.br
-0.0.0.0 ficussalm.com
 0.0.0.0 ficuvstcicsdfki.pw
 0.0.0.0 ficyrx.com
 0.0.0.0 fid.casino
@@ -952274,7 +952210,6 @@
 0.0.0.0 fiduciaryfocusllc.com
 0.0.0.0 fiduciarysecure-surfsurfs.tk
 0.0.0.0 fiduciarysecuresurfsurfs.tk
-0.0.0.0 fiduhwomde.top
 0.0.0.0 fidusdating.com
 0.0.0.0 fidusexecutivefirearms.com
 0.0.0.0 fidusexpress.com
@@ -953209,7 +953144,6 @@
 0.0.0.0 fifesexbook.co.uk
 0.0.0.0 fifesexsite.co.uk
 0.0.0.0 fifessex.org.uk
-0.0.0.0 fifgdbooosgt.com
 0.0.0.0 fifgroupcard.fifada.com
 0.0.0.0 fifi520.skyblog.com
 0.0.0.0 fifi7.com
@@ -977578,7 +977512,6 @@
 0.0.0.0 firstchoicecasino.com
 0.0.0.0 firstchoicedating.org
 0.0.0.0 firstchoicedatingonline.com
-0.0.0.0 firstchoicefantasy.com
 0.0.0.0 firstchoicegrainscommoditiesexpress.com.ph
 0.0.0.0 firstchoicegrainscommoditiesexpress.net.ph
 0.0.0.0 firstchoicegrainscommoditiesexpress.ph
@@ -978542,7 +978475,6 @@
 0.0.0.0 firstnet-att.pro
 0.0.0.0 firstnets.com
 0.0.0.0 firstnetworkr365.ru
-0.0.0.0 firstnews.net
 0.0.0.0 firstnewsexpress.com
 0.0.0.0 firstnewsupdate.com
 0.0.0.0 firstnflweek.tk
@@ -978761,7 +978693,6 @@
 0.0.0.0 firstsex.info
 0.0.0.0 firstsex.live
 0.0.0.0 firstsex.mobi
-0.0.0.0 firstsex.net
 0.0.0.0 firstsex.nl
 0.0.0.0 firstsex.ph
 0.0.0.0 firstsex.shop
@@ -994182,7 +994113,6 @@
 0.0.0.0 fleche-bleu.centerblog.net
 0.0.0.0 flecka.org
 0.0.0.0 fleckless-surveys.000webhostapp.com
-0.0.0.0 fleckmomus.net
 0.0.0.0 flecksmorbidinvolucrum.gay
 0.0.0.0 fleckyfleck.com
 0.0.0.0 flection.freedynamicdns.org

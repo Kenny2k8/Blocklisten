@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 5 von 33
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.988
 0.0.0.0 stadtsparkasse-schwalmsadtt.de
 0.0.0.0 stadtsparkasse-schwalmsatadt.de
 0.0.0.0 stadtsparkasse-schwalmsatdt.de
@@ -7375,7 +7375,6 @@
 0.0.0.0 stagdtsparkasse-burdorf.de
 0.0.0.0 stagdtsparkasse-lenerich.de
 0.0.0.0 stagdtsparkasse-rebenstein.de
-0.0.0.0 stage-adidasb2b.ourgiftcards.com
 0.0.0.0 stage-amazon-parser-api.amzhub.ai
 0.0.0.0 stage-amazon-parser.amzhub.ai
 0.0.0.0 stage-amazongref-onboarding.intuitiveai.ca
@@ -7904,7 +7903,6 @@
 0.0.0.0 starkware-malicious-dapp.pages.dev
 0.0.0.0 starleyamazon.com
 0.0.0.0 starlightamazons.com
-0.0.0.0 starlingbank-bpost-adidas.com.ph
 0.0.0.0 starlinkamazonas.com
 0.0.0.0 starmapapple.workers.dev
 0.0.0.0 starmovies.cc
@@ -27850,7 +27848,6 @@
 0.0.0.0 stuartappleby.com.platingsales.com
 0.0.0.0 stuartappleby.ph
 0.0.0.0 stuartapplebymedia.com
-0.0.0.0 stubhub-adidas-aws.ph
 0.0.0.0 stubhub-kpn-anzamazonbooka.ph
 0.0.0.0 stubhub.co.com
 0.0.0.0 stubhubcu.gr.com
@@ -109037,7 +109034,6 @@
 0.0.0.0 szokb.ch
 0.0.0.0 szolgaltatasok-elektronikus.com
 0.0.0.0 szoo.ch
-0.0.0.0 szpaomadidasha.cn
 0.0.0.0 szparda-b.de
 0.0.0.0 szparkasse-aachen.de
 0.0.0.0 szparkasse-adl.de
@@ -129270,7 +129266,6 @@
 0.0.0.0 teatroamazonas.com
 0.0.0.0 teatroamazonas.com.br
 0.0.0.0 teatroamazonas.org.br
-0.0.0.0 teatrodadidascalia.com
 0.0.0.0 teaunussparkass.de
 0.0.0.0 teawmbank.at
 0.0.0.0 teaymbank.at
@@ -138314,7 +138309,6 @@
 0.0.0.0 tiktoilc.com
 0.0.0.0 tiktoilk.com
 0.0.0.0 tiktoj.com
-0.0.0.0 tiktok-adidas.ph
 0.0.0.0 tiktok-amazon.com.ua
 0.0.0.0 tiktok-amazon.tranvudoan.com
 0.0.0.0 tiktok-amazonshop.com
@@ -138589,7 +138583,6 @@
 0.0.0.0 titch.us
 0.0.0.0 tithub.com
 0.0.0.0 titkok.com
-0.0.0.0 titles-adidas.com.ph
 0.0.0.0 titles-myamazon.ph
 0.0.0.0 titok.com
 0.0.0.0 titter.com
@@ -141306,7 +141299,6 @@
 0.0.0.0 trendyamazonfinds.com
 0.0.0.0 trendyamazonfinds.workers.dev
 0.0.0.0 trendyapple.com
-0.0.0.0 trendyol-adidas.com.ph
 0.0.0.0 trendyol-myamazon.com.ph
 0.0.0.0 trendyolamazoncapital.ph
 0.0.0.0 trendypineapple.net
@@ -147355,7 +147347,6 @@
 0.0.0.0 turnip-5q08-mvcv.ge0qqs.workers.dev
 0.0.0.0 turnkeyamazon.com
 0.0.0.0 turnpakadidas.nl
-0.0.0.0 turnpakjeadidas.nl
 0.0.0.0 turnrightattheamazon.com
 0.0.0.0 turnupamazon.ph
 0.0.0.0 turproject.org
@@ -253297,7 +253288,6 @@
 0.0.0.0 uraamazon.ph
 0.0.0.0 urabbank.ch
 0.0.0.0 uraderepublic.com
-0.0.0.0 uradidas.2ndsource.xyz
 0.0.0.0 uraembank.com
 0.0.0.0 uraiba-aitrang-rd.de
 0.0.0.0 uraiba-bett-gauk.de
@@ -274267,7 +274257,6 @@
 0.0.0.0 vanvedapp.com
 0.0.0.0 vanxcedapp.com
 0.0.0.0 vanxedapp.com
-0.0.0.0 vanzariadidasi.shop-sport.ro
 0.0.0.0 vaob-alb.de
 0.0.0.0 vaob-bl.de
 0.0.0.0 vaob-breisgau-nord.de
@@ -686451,7 +686440,6 @@
 0.0.0.0 vl.de
 0.0.0.0 vla.de
 0.0.0.0 vladbacher-bank.de
-0.0.0.0 vladidasha.ru
 0.0.0.0 vlapple.su
 0.0.0.0 vlappletao.org.ph
 0.0.0.0 vlaschenpost.de

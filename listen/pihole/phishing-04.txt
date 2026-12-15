@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 4 von 33
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.996
 0.0.0.0 sparkasse-hagenherdecke.auspost
 0.0.0.0 sparkasse-hagenherdecke.author
 0.0.0.0 sparkasse-hagenherdecke.auto
@@ -665572,7 +665572,6 @@
 0.0.0.0 spk-barni9m.de
 0.0.0.0 spk-barnie.de
 0.0.0.0 spk-barnii.de
-0.0.0.0 spk-barniim.de
 0.0.0.0 spk-barnij.de
 0.0.0.0 spk-barnijj.de
 0.0.0.0 spk-barnijm.de
@@ -678925,7 +678924,6 @@
 0.0.0.0 spk-bgengenbach.de
 0.0.0.0 spk-bgergkamen-boenen.de
 0.0.0.0 spk-bgerkamen-boenen.de
-0.0.0.0 spk-bgg.de
 0.0.0.0 spk-bgoettingen.de
 0.0.0.0 spk-bgrgkamen-boenen.de
 0.0.0.0 spk-bgs.de
@@ -735571,7 +735569,6 @@
 0.0.0.0 spk-in-ei.pf
 0.0.0.0 spk-in-ei.pfizer
 0.0.0.0 spk-in-ei.pg
-0.0.0.0 spk-in-ei.ph
 0.0.0.0 spk-in-ei.pharmacy
 0.0.0.0 spk-in-ei.phd
 0.0.0.0 spk-in-ei.philips
@@ -769588,7 +769585,6 @@
 0.0.0.0 spk-mk-de.pf
 0.0.0.0 spk-mk-de.pfizer
 0.0.0.0 spk-mk-de.pg
-0.0.0.0 spk-mk-de.ph
 0.0.0.0 spk-mk-de.pharmacy
 0.0.0.0 spk-mk-de.phd
 0.0.0.0 spk-mk-de.philips

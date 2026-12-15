@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 2 von 9
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.939
 0.0.0.0 bestcryptocasinoph.com
 0.0.0.0 bestcryptocasinopromos.com
 0.0.0.0 bestcryptocasinoreddit.com
@@ -5380,7 +5380,6 @@
 0.0.0.0 bestedgebets.ph
 0.0.0.0 bestediskretedatingseiten.de
 0.0.0.0 bestedmed.mediaplace.biz
-0.0.0.0 bestedproducts.com
 0.0.0.0 bestedutchcasino.com
 0.0.0.0 besteduwx.com
 0.0.0.0 bestee-casinos.de
@@ -9802,7 +9801,6 @@
 0.0.0.0 bestgiftcard.store
 0.0.0.0 bestgiftplace.com
 0.0.0.0 bestgirl.com
-0.0.0.0 bestgirl.net
 0.0.0.0 bestgirlcams.com
 0.0.0.0 bestgirlcamsex-frontend.pages.dev
 0.0.0.0 bestgirlcamsex.com
@@ -9814,7 +9812,6 @@
 0.0.0.0 bestgirls-dating.site
 0.0.0.0 bestgirls.com
 0.0.0.0 bestgirls.genblogger.com
-0.0.0.0 bestgirls.net
 0.0.0.0 bestgirls.porn
 0.0.0.0 bestgirls.webpark.sk
 0.0.0.0 bestgirls.xxx
@@ -10510,7 +10507,6 @@
 0.0.0.0 besthorsebets.com
 0.0.0.0 besthorsebetsites.com
 0.0.0.0 besthospitalporn.com
-0.0.0.0 besthospitals.net
 0.0.0.0 besthotassbabes.tumblr.com
 0.0.0.0 besthotassist.ru
 0.0.0.0 besthotcasino.ca
@@ -12475,7 +12471,6 @@
 0.0.0.0 bestlovedating.com
 0.0.0.0 bestlovedating.info
 0.0.0.0 bestlovelist.com
-0.0.0.0 bestlovelong.com
 0.0.0.0 bestloveproblemsexpert.com
 0.0.0.0 bestloveproblemsexpert.com.mohansaini.com
 0.0.0.0 bestloveproblemsexpert.workers.dev
@@ -12729,7 +12724,6 @@
 0.0.0.0 bestmalesoftheweb.blogspot.ug
 0.0.0.0 bestmaletoys.com
 0.0.0.0 bestmalevideos.com
-0.0.0.0 bestmalls.net
 0.0.0.0 bestmalluboobs.com
 0.0.0.0 bestmalluhot.com
 0.0.0.0 bestmallunude.com
@@ -17841,7 +17835,6 @@
 0.0.0.0 bestpaypalcasinos.com
 0.0.0.0 bestpaypalcasinos.com.latestbettingodds.com
 0.0.0.0 bestpaypalcasinos.net
-0.0.0.0 bestpaypalcasinos.org
 0.0.0.0 bestpaypalcasinosonline.co.uk
 0.0.0.0 bestpayporn-sites.com
 0.0.0.0 bestpayporn.com
@@ -21265,10 +21258,7 @@
 0.0.0.0 bestpuppydog.gay
 0.0.0.0 bestpurseshop.com
 0.0.0.0 bestpushgamingcasinos.com
-0.0.0.0 bestpussies.com
-0.0.0.0 bestpussies.net
 0.0.0.0 bestpusssyjuicy.tumblr.com
-0.0.0.0 bestpussy.net
 0.0.0.0 bestpussycloseups.com
 0.0.0.0 bestpussyeverr.tumblr.com
 0.0.0.0 bestpussylinks.com
@@ -24425,7 +24415,6 @@
 0.0.0.0 beststocktop.ru
 0.0.0.0 beststocktradingplatform.com
 0.0.0.0 beststocktrend.com
-0.0.0.0 beststores.net
 0.0.0.0 beststorysex.blogspot.ae
 0.0.0.0 beststorysex.blogspot.al
 0.0.0.0 beststorysex.blogspot.am
@@ -26428,7 +26417,6 @@
 0.0.0.0 bestwebhelp.su
 0.0.0.0 bestwebhosting.ml
 0.0.0.0 bestwebing.info
-0.0.0.0 bestweblinks.com
 0.0.0.0 bestwebmoneycasinos.com
 0.0.0.0 bestweboneqians.tk
 0.0.0.0 bestwebp.su
@@ -26454,7 +26442,6 @@
 0.0.0.0 bestwebsitesearch.info
 0.0.0.0 bestwebsitesforseniordating.doodlekit.com
 0.0.0.0 bestwebstitles.tk
-0.0.0.0 bestwebstore.com
 0.0.0.0 bestwebsurfing.info
 0.0.0.0 bestwebunlocker.ga
 0.0.0.0 bestwebunlocker.gq
@@ -49788,7 +49775,6 @@
 0.0.0.0 betonsports.casino
 0.0.0.0 betonsportscasino.com
 0.0.0.0 betonspot.com
-0.0.0.0 betonthenet.net
 0.0.0.0 betonua-casino.online
 0.0.0.0 betonuacasino.com.ua
 0.0.0.0 betonuacasino.site
@@ -117443,7 +117429,6 @@
 0.0.0.0 bghaertytionaleresdecnace.net
 0.0.0.0 bghbtmsmmjnwcon.com
 0.0.0.0 bghc3jlcwotmfjtvyxxxulhn2zntvjljiqmjco2i4blfc3uw4oka.verified.teels.dev
-0.0.0.0 bghcrqiinvvv.com
 0.0.0.0 bghcx.cn
 0.0.0.0 bghg-9betsports.com.cn
 0.0.0.0 bghgdiegbnadrgxjgxibnrrbetsx.fis.pdx.test.prod.sadbirds.aws.dev
@@ -118636,7 +118621,6 @@
 0.0.0.0 bhagalpurescorts.fun
 0.0.0.0 bhagateassociates.com
 0.0.0.0 bhagavadgita.live
-0.0.0.0 bhagavatirannade.org
 0.0.0.0 bhagay.ph
 0.0.0.0 bhagayadarpan.eu.org
 0.0.0.0 bhagayadarpan.usteurope.org
@@ -119134,7 +119118,6 @@
 0.0.0.0 bhdw.day
 0.0.0.0 bhe.casino
 0.0.0.0 bhe8v7g1r7.shop
-0.0.0.0 bheabfdfug.com
 0.0.0.0 bheact.com
 0.0.0.0 bheaxwhjoopp.kagakuningu.com
 0.0.0.0 bhecqaldgksagxn.cn
@@ -123128,7 +123111,6 @@
 0.0.0.0 bicock69.tumblr.com
 0.0.0.0 bicockhunt.tumblr.com
 0.0.0.0 bicockskr.tumblr.com
-0.0.0.0 bicodehl.com
 0.0.0.0 bicoincasino.com
 0.0.0.0 bicoincasinojp.eu.com
 0.0.0.0 bicoincasinosjapan2026.eu.com
@@ -146012,7 +145994,6 @@
 0.0.0.0 bigdealfuncasino.co.uk
 0.0.0.0 bigdealfuncasino.co.uk.hustler.dev
 0.0.0.0 bigdealist.com
-0.0.0.0 bigdeals.net
 0.0.0.0 bigdee03.tumblr.com
 0.0.0.0 bigdeerporn.com
 0.0.0.0 bigdefine.tk
@@ -154980,7 +154961,6 @@
 0.0.0.0 bigpuffynipples.blogspot.tw
 0.0.0.0 bigpuffynipples.blogspot.ug
 0.0.0.0 bigpussies.com
-0.0.0.0 bigpussies.net
 0.0.0.0 bigpussy.co.uk
 0.0.0.0 bigpussy.com
 0.0.0.0 bigpussy.genblogger.com
@@ -168044,7 +168024,6 @@
 0.0.0.0 bilborder.pl
 0.0.0.0 bilbosex.xyz
 0.0.0.0 bilboxxx.xyz
-0.0.0.0 bilchbenzo.net
 0.0.0.0 bild-casinos.com
 0.0.0.0 bild-dating-erfahrungen.com
 0.0.0.0 bild-dating-ppc.com
@@ -188062,7 +188041,6 @@
 0.0.0.0 bitdicecasino.org
 0.0.0.0 bitdicecasino.pl
 0.0.0.0 bitdicecasinonodeposit.click
-0.0.0.0 bitdig.com
 0.0.0.0 bitdirty.com.ph
 0.0.0.0 bitdirty.xyz
 0.0.0.0 bitdouble.casino
@@ -188656,7 +188634,6 @@
 0.0.0.0 biteporn.xyz
 0.0.0.0 biteqipaijiubanyouxidating.lol
 0.0.0.0 biteraide.centerblog.net
-0.0.0.0 bitermi.com
 0.0.0.0 biterotic.com
 0.0.0.0 biterotic.xyz
 0.0.0.0 bites-de-mecs.allmyblog.com
@@ -197332,7 +197309,6 @@
 0.0.0.0 bjvq.top
 0.0.0.0 bjvrqqslybljxac.com
 0.0.0.0 bjvsexjurbyivbbvzicspexvh.fis.thf.test.prod.sadbirds.aws.a2z.eu
-0.0.0.0 bjvsjkday.com
 0.0.0.0 bjvyyniekwmjylw.com
 0.0.0.0 bjw.casino
 0.0.0.0 bjwangayi.com
@@ -199312,7 +199288,6 @@
 0.0.0.0 blablasexe.fr
 0.0.0.0 blablasingles.de
 0.0.0.0 blablasphere.mabulle.com
-0.0.0.0 blablaworldqq.com
 0.0.0.0 blabporn.xyz
 0.0.0.0 blabsex.xyz
 0.0.0.0 blabsexit.xyz
@@ -230778,7 +230753,6 @@
 0.0.0.0 bleu-nuit.com
 0.0.0.0 bleu.over-blog.com
 0.0.0.0 bleubet.poker
-0.0.0.0 bleublanc.net
 0.0.0.0 bleuboys.blogspot.ae
 0.0.0.0 bleuboys.blogspot.al
 0.0.0.0 bleuboys.blogspot.am
@@ -314311,7 +314285,6 @@
 0.0.0.0 boostcasino-opas-com-ec03c08b.pages.dev
 0.0.0.0 boostcasino-opas.com
 0.0.0.0 boostcasino-software-digital.pages.dev
-0.0.0.0 boostcasino-software.digital
 0.0.0.0 boostcasino-suomi.com
 0.0.0.0 boostcasino-suomi.fi
 0.0.0.0 boostcasino-uk-com-64933-31m.pages.dev
@@ -338684,7 +338657,6 @@
 0.0.0.0 bpolsbloccare.com
 0.0.0.0 bpolsbloccare5333.com
 0.0.0.0 bpolsicurezzaweb.com
-0.0.0.0 bpooygayzj.biz
 0.0.0.0 bpopk19.com
 0.0.0.0 bpopoqaszxswedcvfrtbnghtyuimkliop.glitch.me
 0.0.0.0 bpopphxpicbjlro.cn
@@ -359427,7 +359399,6 @@
 0.0.0.0 brendl.xyz
 0.0.0.0 brendomcdirty.com
 0.0.0.0 brendon-mcgay.workers.dev
-0.0.0.0 brendon-sharjen.biz
 0.0.0.0 brendon.tv
 0.0.0.0 brendonandemmiesexpensetracker.pages.dev
 0.0.0.0 brendonbetsinger7zrr57pmz.pages.dev
@@ -377142,7 +377113,6 @@
 0.0.0.0 broomhall74385.xyz
 0.0.0.0 broomridersexpress.com
 0.0.0.0 broomwhimplet.com
-0.0.0.0 broonquipo.net
 0.0.0.0 broooo-skins.ml
 0.0.0.0 brooookie-monster.tumblr.com
 0.0.0.0 broothers.fr
@@ -397091,7 +397061,6 @@
 0.0.0.0 bugzndeb.blogspot.sn
 0.0.0.0 bugzndeb.blogspot.tw
 0.0.0.0 bugzndeb.blogspot.ug
-0.0.0.0 bugzyincs.com
 0.0.0.0 buh-finance-expert.ru
 0.0.0.0 buhagay.com.ph
 0.0.0.0 buhagay300.com.ph
@@ -403288,7 +403257,6 @@
 0.0.0.0 bumbletwins.com
 0.0.0.0 bumbling.info
 0.0.0.0 bumblingidiotsdating.com
-0.0.0.0 bumbocubeb.net
 0.0.0.0 bumboobs.info
 0.0.0.0 bumboobs.net
 0.0.0.0 bumbook.xyz
@@ -449334,7 +449302,6 @@
 0.0.0.0 cagg.tk
 0.0.0.0 caggayrimenkul.xyz
 0.0.0.0 caggiageh.blogspot.com
-0.0.0.0 caggynext.net
 0.0.0.0 cagijgrbdytahygayuxipgjjg.fis.thf.test.prod.sadbirds.aws.a2z.eu
 0.0.0.0 cagilfirat-art.workers.dev
 0.0.0.0 cagilfirat.workers.dev
@@ -449343,7 +449310,6 @@
 0.0.0.0 cagire-consulting.eu
 0.0.0.0 cagirl9270.tumblr.com
 0.0.0.0 cagirls.com
-0.0.0.0 caglarteknik.com
 0.0.0.0 caglayanescort.com
 0.0.0.0 caglayangayrimenkul.com.tr
 0.0.0.0 caglayangayrimenkulinsaat.com.tr
@@ -456258,8 +456224,6 @@
 0.0.0.0 callescort.org
 0.0.0.0 callescortgirl.com
 0.0.0.0 callescortgirls.ca
-0.0.0.0 callescorts.com
-0.0.0.0 callescorts.net
 0.0.0.0 callesexo.com
 0.0.0.0 callesexpress.com
 0.0.0.0 callesexta.com
@@ -459412,7 +459376,6 @@
 0.0.0.0 calltheslots.com
 0.0.0.0 calltocasino.com
 0.0.0.0 calltoday.net
-0.0.0.0 calltollfree.net
 0.0.0.0 calltonysexteriors.com
 0.0.0.0 calltopoker.com
 0.0.0.0 calltrackingmetrics.com
@@ -481030,7 +480993,6 @@
 0.0.0.0 camrbbit.sex
 0.0.0.0 camrebels.com
 0.0.0.0 camrec.top
-0.0.0.0 camrecord.com
 0.0.0.0 camrecord.net
 0.0.0.0 camrecord.to
 0.0.0.0 camrecordings.me
@@ -489118,7 +489080,6 @@
 0.0.0.0 canadarocks.info
 0.0.0.0 canadart.tk
 0.0.0.0 canadarxconnection.com
-0.0.0.0 canadarxpills.org
 0.0.0.0 canadary.com
 0.0.0.0 canadas.casino
 0.0.0.0 canadasafecasino.com
@@ -529179,7 +529140,6 @@
 0.0.0.0 cash.neweramediaworks.com
 0.0.0.0 cash.redkernel-softwares.com
 0.0.0.0 cash0master.tumblr.com
-0.0.0.0 cash1-binary.com
 0.0.0.0 cash101.info
 0.0.0.0 cash123.de
 0.0.0.0 cash1x1.de
@@ -571290,7 +571250,6 @@
 0.0.0.0 casino-non-aams-one-92117.pages.dev
 0.0.0.0 casino-non-aams-online.arezia.it
 0.0.0.0 casino-non-aams-online.it
-0.0.0.0 casino-non-aams-paypal-it.pages.dev
 0.0.0.0 casino-non-aams-paypal.it
 0.0.0.0 casino-non-aams-paysafecard.com
 0.0.0.0 casino-non-aams-paysafecard.it
@@ -574198,7 +574157,6 @@
 0.0.0.0 casino-online-miskolckoktel-hu.pages.dev
 0.0.0.0 casino-online-mit-echtgeld.pansohvora.com
 0.0.0.0 casino-online-mit-handyrechnung.at
-0.0.0.0 casino-online-mit-paypal.de
 0.0.0.0 casino-online-mixgardenbudapest-hu.pages.dev
 0.0.0.0 casino-online-mk.site
 0.0.0.0 casino-online-modern-pohon189net.pages.dev
@@ -576708,7 +576666,6 @@
 0.0.0.0 casino-paypal.net
 0.0.0.0 casino-paypal.nl
 0.0.0.0 casino-paypal.opinionysalud.com
-0.0.0.0 casino-paypal.pl
 0.0.0.0 casino-paypal.withdrawal.in
 0.0.0.0 casino-paysafe-card.com
 0.0.0.0 casino-paysafe-card.info
@@ -715559,7 +715516,6 @@
 0.0.0.0 casinomcw77.life
 0.0.0.0 casinomcw77.live
 0.0.0.0 casinomcw77.net
-0.0.0.0 casinomcw77.org
 0.0.0.0 casinomcw77.site
 0.0.0.0 casinomcw77.today
 0.0.0.0 casinomcw77.vip
@@ -728046,7 +728002,6 @@
 0.0.0.0 casinoohnelimitneukunden.com
 0.0.0.0 casinoohnelimitoasis.com
 0.0.0.0 casinoohnelimitonline.com
-0.0.0.0 casinoohnelimitpaypal.com
 0.0.0.0 casinoohnelimitpaysafecard.com
 0.0.0.0 casinoohnelimits-de-4394.pages.dev
 0.0.0.0 casinoohnelimits.com
@@ -733931,7 +733886,6 @@
 0.0.0.0 casinopaypalchile.com
 0.0.0.0 casinopaypalde1.com
 0.0.0.0 casinopaypaldeposit.com
-0.0.0.0 casinopaypalenligne.com
 0.0.0.0 casinopaypalenligne.net
 0.0.0.0 casinopaypales.com
 0.0.0.0 casinopaypalnonaams.com
@@ -829736,7 +829690,6 @@
 0.0.0.0 caviarx.co.cc
 0.0.0.0 caviasso.com.ar
 0.0.0.0 caviclothing.shop
-0.0.0.0 cavieuredo.net
 0.0.0.0 cavilcasino.com
 0.0.0.0 cavimuledo.icu
 0.0.0.0 cavintageclothing.com
@@ -832362,7 +832315,6 @@
 0.0.0.0 cbbsnmrwpqou.com
 0.0.0.0 cbbsxpbhtvyanvjdrs.top
 0.0.0.0 cbbusinessexpress.com
-0.0.0.0 cbbwedsskgjj.com
 0.0.0.0 cbc-casino101.com
 0.0.0.0 cbc-dev-perfsingle.azure-4.sme-qm.shoot.live.k8s-hana.ondemand.com
 0.0.0.0 cbc-hotfix-perfsingle.azure-3.sme-qm.shoot.live.k8s-hana.ondemand.com
@@ -869817,7 +869769,6 @@
 0.0.0.0 cfaesarscasino.ph
 0.0.0.0 cfaffiliateapp.com
 0.0.0.0 cfaitmsexam.com
-0.0.0.0 cfake.com
 0.0.0.0 cfakjtrjftmvoao.cn
 0.0.0.0 cfam36.org
 0.0.0.0 cfamilfordmiami.com
@@ -894930,7 +894881,6 @@
 0.0.0.0 chatlog.de
 0.0.0.0 chatloveflirty.info
 0.0.0.0 chatlovemesingleflirty.slemv.fun
-0.0.0.0 chatloveonline.com
 0.0.0.0 chatlovers.de
 0.0.0.0 chatluder.com
 0.0.0.0 chatluder.de
@@ -906526,7 +906476,6 @@
 0.0.0.0 checkonlinedates.com
 0.0.0.0 checkonlytoday.com
 0.0.0.0 checkorderconfirmation.com
-0.0.0.0 checkorders.net
 0.0.0.0 checkordersexpress.com.ph
 0.0.0.0 checkouingouting.de
 0.0.0.0 checkourproxy.com
@@ -915950,7 +915899,6 @@
 0.0.0.0 chewycentral.com
 0.0.0.0 chewydates.com
 0.0.0.0 chewydates.ph
-0.0.0.0 chewysissy.net
 0.0.0.0 chexiaoxin.cn
 0.0.0.0 chexiw.com
 0.0.0.0 chexwl.com
@@ -935143,7 +935091,6 @@
 0.0.0.0 chmuhhvtmidbial.cn
 0.0.0.0 chmulti.com
 0.0.0.0 chmultioldslots.com
-0.0.0.0 chmxnautoparts.com
 0.0.0.0 chmycasino.com
 0.0.0.0 chn-1xbetsport.com
 0.0.0.0 chn-ag-livecasino.com
@@ -937525,7 +937472,6 @@
 0.0.0.0 choongmoosports.co.kr
 0.0.0.0 choongou.com
 0.0.0.0 choop.h15.ru
-0.0.0.0 choopchirk.net
 0.0.0.0 choopinggcasinoolline.it.com
 0.0.0.0 choorgiw.net
 0.0.0.0 choose-casino.bonus-bez-depozita.buzz
@@ -954646,7 +954592,6 @@
 0.0.0.0 cialisoceania.com
 0.0.0.0 cialisonline.es
 0.0.0.0 cialisonlinebtm.com
-0.0.0.0 cialisonlinecheapusa.com
 0.0.0.0 cialisonlinefff.com
 0.0.0.0 cialisonlineffx.com
 0.0.0.0 cialisonlinegeneric-us.com
@@ -957672,7 +957617,6 @@
 0.0.0.0 cimberlygayle.ca
 0.0.0.0 cimbetsybilling.ph
 0.0.0.0 cimbniagay.ph
-0.0.0.0 cimbonline.xyz
 0.0.0.0 cimbri.singles
 0.0.0.0 cimbzxfiwbbbsxxxeox.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 cimcachondo.blogspot.ae
@@ -961386,7 +961330,6 @@
 0.0.0.0 cipla.peoplestrong.alt.com
 0.0.0.0 cipla.ws
 0.0.0.0 ciplabestmdbrand.com
-0.0.0.0 ciplabrandeddrugs.com
 0.0.0.0 ciplakgor.com
 0.0.0.0 ciplakkizlar.com
 0.0.0.0 ciplakpornoizle.click
@@ -963910,7 +963853,6 @@
 0.0.0.0 citigateway.com
 0.0.0.0 citigayrimenkul.com
 0.0.0.0 citigbankusa.com
-0.0.0.0 citigirls.com
 0.0.0.0 citigroup-cagayan-oro-city-misamis-oriental.com.ph
 0.0.0.0 citigrouponl.com
 0.0.0.0 citihardwarecagayanbranch.com.ph
@@ -966004,7 +965946,6 @@
 0.0.0.0 cityxflirt.online.trapixel.com
 0.0.0.0 cityxfollowguide.com
 0.0.0.0 cityxguide.app
-0.0.0.0 cityxguide.com
 0.0.0.0 cityxguide.dating
 0.0.0.0 cityxxx.com
 0.0.0.0 cityxxx.xyz
@@ -992629,7 +992570,6 @@
 0.0.0.0 clnm.poker
 0.0.0.0 clnmend5inyk6rkzel3l4uvko2lc4ccnvxxx3bzzqmnqi7hvmsqq.eastus2.waconazure.com
 0.0.0.0 clnmowiypsbkxxxesgy.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
-0.0.0.0 clnnfgvk.com
 0.0.0.0 clnnnx.garden
 0.0.0.0 clnovibetcasino.com
 0.0.0.0 clnovibetcasinochile.cl
@@ -993140,7 +993080,6 @@
 0.0.0.0 clone.affordable.cm
 0.0.0.0 clone.dating
 0.0.0.0 clone0proxy.tk
-0.0.0.0 clone147.com
 0.0.0.0 clone1proxypro.tk
 0.0.0.0 clone2-casino0302-top.pages.dev
 0.0.0.0 clone2single.wordifysites.com

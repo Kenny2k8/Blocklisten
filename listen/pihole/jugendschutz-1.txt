@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 1 von 9
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.924
 0.0.0.0 0------------0-------------0.0n-line.biz
 0.0.0.0 0------------0-------------0.0n-line.info
 0.0.0.0 0------------0-------------0.123erp.net
@@ -9905,7 +9905,6 @@
 0.0.0.0 0cnc.cn
 0.0.0.0 0co.cc
 0.0.0.0 0controlpanel444444444444444xxx5555551111111ph.ph
-0.0.0.0 0cost.com
 0.0.0.0 0cow.info
 0.0.0.0 0cp.casino
 0.0.0.0 0cps.com
@@ -27938,8 +27937,6 @@
 0.0.0.0 123erotiekwinkel.com
 0.0.0.0 123erotikshop.de
 0.0.0.0 123escortes.com
-0.0.0.0 123escorts.com
-0.0.0.0 123escorts.net
 0.0.0.0 123essex.com
 0.0.0.0 123estet.blogspot.com
 0.0.0.0 123ezbets.com
@@ -28396,7 +28393,6 @@
 0.0.0.0 123porn.de
 0.0.0.0 123porn.lol
 0.0.0.0 123porn.me
-0.0.0.0 123porn.net
 0.0.0.0 123porn.pro
 0.0.0.0 123porn.webstriple.com
 0.0.0.0 123porn.xyz
@@ -29015,7 +29011,6 @@
 0.0.0.0 123xxx.lz55.cc
 0.0.0.0 123xxx.me
 0.0.0.0 123xxx.mom
-0.0.0.0 123xxx.net
 0.0.0.0 123xxx.org
 0.0.0.0 123xxx.pages.dev
 0.0.0.0 123xxx.shop
@@ -45085,7 +45080,6 @@
 0.0.0.0 1800cisternas.com
 0.0.0.0 1800contac.xxx
 0.0.0.0 1800contacts.xxx
-0.0.0.0 1800date.com
 0.0.0.0 1800dates.com
 0.0.0.0 1800dating.com
 0.0.0.0 1800deepwet.com
@@ -45185,7 +45179,6 @@
 0.0.0.0 1800proxy.com
 0.0.0.0 1800proxy.net
 0.0.0.0 1800proxynow.info
-0.0.0.0 1800pussy.net
 0.0.0.0 1800quickie.com
 0.0.0.0 1800realsex.com
 0.0.0.0 1800replace.xxx
@@ -45193,7 +45186,6 @@
 0.0.0.0 1800safesexxx.com
 0.0.0.0 1800sex.com
 0.0.0.0 1800sex.in
-0.0.0.0 1800sex.net
 0.0.0.0 1800sexchat.com
 0.0.0.0 1800sexchat.net
 0.0.0.0 1800sexed4u.com
@@ -53874,7 +53866,6 @@
 0.0.0.0 1cxjv7n2u8w9brm.e8273.pro
 0.0.0.0 1cxxxewwwcfgatfoo.crowdinmiddleware.textmaster.com
 0.0.0.0 1cy.top
-0.0.0.0 1cybermall.net
 0.0.0.0 1cytoteconline.com
 0.0.0.0 1cz.casino
 0.0.0.0 1cz3.top
@@ -63974,8 +63965,6 @@
 0.0.0.0 1sexvideo.fun
 0.0.0.0 1sexvuhpw.gasanbieter-preisvergleich-tarifcheck.de
 0.0.0.0 1sexw.top
-0.0.0.0 1sexworld.com
-0.0.0.0 1sexworld.net
 0.0.0.0 1sexx.com
 0.0.0.0 1sexx.cosper.mx
 0.0.0.0 1sexxes.blogwart.net
@@ -65000,7 +64989,6 @@
 0.0.0.0 1storal.com
 0.0.0.0 1storalsex.com
 0.0.0.0 1stpassexam.com
-0.0.0.0 1stpharm.com
 0.0.0.0 1stpoker.co.uk
 0.0.0.0 1stpoker.dk
 0.0.0.0 1stpoker.ru
@@ -98203,7 +98191,6 @@
 0.0.0.0 24h-erotik.de
 0.0.0.0 24h-erotikchat.com
 0.0.0.0 24h-flirt.de
-0.0.0.0 24h-genericstore.com
 0.0.0.0 24h-h.com
 0.0.0.0 24h-kontakte.com
 0.0.0.0 24h-kontakte.de
@@ -98214,7 +98201,6 @@
 0.0.0.0 24h-livesex.net
 0.0.0.0 24h-livesexcam.de
 0.0.0.0 24h-medsecure.com
-0.0.0.0 24h-pharmacyonline.com
 0.0.0.0 24h-poker.asia
 0.0.0.0 24h-poker.org
 0.0.0.0 24h-porn.com
@@ -229734,7 +229720,6 @@
 0.0.0.0 88aa.poker
 0.0.0.0 88aa.singles
 0.0.0.0 88aa5.casino
-0.0.0.0 88aaa.casino
 0.0.0.0 88aacasino.cfd
 0.0.0.0 88aacasino.click
 0.0.0.0 88aacasino.club
@@ -230471,7 +230456,6 @@
 0.0.0.0 88mcasino.cam
 0.0.0.0 88mcasino.com
 0.0.0.0 88mcasino.net
-0.0.0.0 88mcom.casino
 0.0.0.0 88mcw.com
 0.0.0.0 88me.info
 0.0.0.0 88megayou.com
@@ -234093,7 +234077,6 @@
 0.0.0.0 8kbets.domains
 0.0.0.0 8kbets.f168nwin.com
 0.0.0.0 8kbets.fun
-0.0.0.0 8kbets.games
 0.0.0.0 8kbets.icu
 0.0.0.0 8kbets.im
 0.0.0.0 8kbets.in.net
@@ -251769,7 +251752,6 @@
 0.0.0.0 9inches-londoner.tumblr.com
 0.0.0.0 9inchesoflove.tumblr.com
 0.0.0.0 9inchezhorny.newcoresports.com
-0.0.0.0 9inchmales.com
 0.0.0.0 9inchversfreak.tumblr.com
 0.0.0.0 9inflirtangelx.mynewcounter.com
 0.0.0.0 9inningdating.com
@@ -266788,7 +266770,6 @@
 0.0.0.0 abcsex.extrem-bizarr.de
 0.0.0.0 abcsex.info
 0.0.0.0 abcsex.moviexxl.de
-0.0.0.0 abcsex.net
 0.0.0.0 abcsex.nl
 0.0.0.0 abcsex.ro
 0.0.0.0 abcsex0.hpg.ig.com.br
@@ -272917,7 +272898,6 @@
 0.0.0.0 abrilfvculjmh.blogspot.com
 0.0.0.0 abrilgayoarchitects.com
 0.0.0.0 abrilxxx.stay-younger.net
-0.0.0.0 abrintonal.com
 0.0.0.0 abrirtodo.info
 0.0.0.0 abris-jardin-france.com
 0.0.0.0 abris.montreapp.com
@@ -281095,7 +281075,6 @@
 0.0.0.0 accounts-updatesecurity.com
 0.0.0.0 accounts-verification.xyz
 0.0.0.0 accounts-verifiedpayment.com
-0.0.0.0 accounts-verify.xyz
 0.0.0.0 accounts-virgin.com
 0.0.0.0 accounts.5song.app
 0.0.0.0 accounts.accounts-alert.xyz
@@ -284349,10 +284328,6 @@
 0.0.0.0 achetersexy.com
 0.0.0.0 acheterviagra.net
 0.0.0.0 acheterviagra.ws
-0.0.0.0 acheterviagrageneriqueenligne.net
-0.0.0.0 acheterviagrageneriqueenligne1.com
-0.0.0.0 acheterviagrageneriquepascher.com
-0.0.0.0 acheterviagragneriquefrance50mg.com
 0.0.0.0 achetervibro.com
 0.0.0.0 acheterxenical.com
 0.0.0.0 achetez-ici.com
@@ -305446,7 +305421,6 @@
 0.0.0.0 adfrtycshkytewd.xyz
 0.0.0.0 adfrut.cl
 0.0.0.0 adfrxidyetdabdd.su
-0.0.0.0 adfs-senate.services
 0.0.0.0 adfs.regions.microsoftcloudapps.com
 0.0.0.0 adfsext.wto.org
 0.0.0.0 adfsexternal.delaval.com
@@ -305979,7 +305953,6 @@
 0.0.0.0 adidasdreaming.blogspot.sn
 0.0.0.0 adidasdreaming.blogspot.tw
 0.0.0.0 adidasdreaming.blogspot.ug
-0.0.0.0 adidasex.com
 0.0.0.0 adidasexclusivo.site
 0.0.0.0 adidasexperience.com
 0.0.0.0 adidasfrsoldes.fr
@@ -365316,7 +365289,6 @@
 0.0.0.0 adultgingin.com
 0.0.0.0 adultginimu.com
 0.0.0.0 adultgirl.appflys.com
-0.0.0.0 adultgirl.com
 0.0.0.0 adultgirl.de
 0.0.0.0 adultgirl.direct.ne.jp
 0.0.0.0 adultgirl.xyz
@@ -366560,7 +366532,6 @@
 0.0.0.0 adulthelpservices.com
 0.0.0.0 adulthelpservices.com.prontoclick.it
 0.0.0.0 adulthelpwanted.ca
-0.0.0.0 adulthelpwanted.com
 0.0.0.0 adulthemp.com.primetimedjs.com
 0.0.0.0 adulthemp.xyz
 0.0.0.0 adulthentai.com
@@ -367948,7 +367919,6 @@
 0.0.0.0 adultima1660741787.zendesk.com
 0.0.0.0 adultimage.com
 0.0.0.0 adultimage.groupti.co.kr
-0.0.0.0 adultimage.net
 0.0.0.0 adultimage.xyz
 0.0.0.0 adultimage0.h01.jp
 0.0.0.0 adultimage1.rocketdns.info
@@ -376439,7 +376409,6 @@
 0.0.0.0 adultnewsline.com
 0.0.0.0 adultnewsnow.com
 0.0.0.0 adultnewsonline.com
-0.0.0.0 adultnewspaper.com
 0.0.0.0 adultnewsplus.com
 0.0.0.0 adultnewsradio.com
 0.0.0.0 adultnewsstand.com
@@ -379476,7 +379445,6 @@
 0.0.0.0 adultphoneservice.co.uk
 0.0.0.0 adultphoneservices.com
 0.0.0.0 adultphonesex.co.uk
-0.0.0.0 adultphonesex.com
 0.0.0.0 adultphonesex.ffytm.co.uk
 0.0.0.0 adultphonesex.net
 0.0.0.0 adultphonesex.us
@@ -379940,7 +379908,6 @@
 0.0.0.0 adultpianostart.net
 0.0.0.0 adultpianostarter.com
 0.0.0.0 adultpianoteacher.com
-0.0.0.0 adultpic.biz
 0.0.0.0 adultpic.cn
 0.0.0.0 adultpic.com
 0.0.0.0 adultpic.de
@@ -391724,8 +391691,6 @@
 0.0.0.0 adultsneed.in
 0.0.0.0 adultsneedingadults.com
 0.0.0.0 adultsneeds.net
-0.0.0.0 adultsnet.com
-0.0.0.0 adultsnet.net
 0.0.0.0 adultsnetwork.com
 0.0.0.0 adultsnetwork.workers.dev
 0.0.0.0 adultsnetwork.xyz
@@ -402160,10 +402125,8 @@
 0.0.0.0 adultwoek.com
 0.0.0.0 adultwok.com
 0.0.0.0 adultwokr.com
-0.0.0.0 adultwoman.com
 0.0.0.0 adultwomans.com
 0.0.0.0 adultwomen.cn
-0.0.0.0 adultwomen.com
 0.0.0.0 adultwomenbeauty.com
 0.0.0.0 adultwomennaked.com
 0.0.0.0 adultwomenseatingdisorder.com
@@ -406060,7 +406023,6 @@
 0.0.0.0 advertisinglessons.com
 0.0.0.0 advertisinglevy.co.uk
 0.0.0.0 advertisingnemesis.com
-0.0.0.0 advertisingnewspaper.com
 0.0.0.0 advertisingpath.net
 0.0.0.0 advertisingph.com
 0.0.0.0 advertisingpoker.com
@@ -407099,7 +407061,6 @@
 0.0.0.0 aebgayrimenkul.com
 0.0.0.0 aebgpxtgayddhilmluh.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 aebigayle-kolkman.ericefo.org
-0.0.0.0 aeblrkyvqmk.com
 0.0.0.0 aebmnpgjpjkpeyx.cn
 0.0.0.0 aebn-12017e.blogspot.ae
 0.0.0.0 aebn-12017e.blogspot.al
@@ -414715,7 +414676,6 @@
 0.0.0.0 afspreken.xxx
 0.0.0.0 afsprekenvoorsex.net
 0.0.0.0 afspy.info
-0.0.0.0 afspypmvmh.com
 0.0.0.0 afsqh.poker
 0.0.0.0 afssexstyoooadmhntk.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 afstakesingles.com
@@ -424179,7 +424139,6 @@
 0.0.0.0 agroindustriasfoodsexport.com
 0.0.0.0 agroinnovasa-my.sharepoint.com
 0.0.0.0 agroinovacia.ge
-0.0.0.0 agroinovate.online
 0.0.0.0 agroirisexporters.com.ph
 0.0.0.0 agrokita.com
 0.0.0.0 agrokombos.gr
@@ -428084,7 +428043,6 @@
 0.0.0.0 ahumanbeingwhatelse.blogspot.tw
 0.0.0.0 ahumanbeingwhatelse.blogspot.ug
 0.0.0.0 ahumanfleshlight.tumblr.com
-0.0.0.0 ahumgobio.net
 0.0.0.0 ahumiliatedhusband.blogspot.ae
 0.0.0.0 ahumiliatedhusband.blogspot.al
 0.0.0.0 ahumiliatedhusband.blogspot.am
@@ -436802,7 +436760,6 @@
 0.0.0.0 airporttransportessex.co.uk
 0.0.0.0 airporttravelservicesluton.co.uk
 0.0.0.0 airportvip.tk
-0.0.0.0 airportwake-money.com
 0.0.0.0 airportxxx.xyz
 0.0.0.0 airpothole.tumblr.com
 0.0.0.0 airpowerexpo.com
@@ -463629,7 +463586,6 @@
 0.0.0.0 alfcasino1.at
 0.0.0.0 alfcasino1.be
 0.0.0.0 alfcasino1.ch
-0.0.0.0 alfcasino1.com
 0.0.0.0 alfcasino1.cz
 0.0.0.0 alfcasino1.de
 0.0.0.0 alfcasino1.es
@@ -483605,7 +483561,6 @@
 0.0.0.0 allhentaiporn.blogspot.ug
 0.0.0.0 allhentaiporn.net
 0.0.0.0 allher.info
-0.0.0.0 allherbalonline.com
 0.0.0.0 allherefrees.tk
 0.0.0.0 allherholes.com
 0.0.0.0 allherluv.com
@@ -488527,7 +488482,6 @@
 0.0.0.0 allnaughtynonice.tumblr.com
 0.0.0.0 allncbets.com
 0.0.0.0 allneed.info
-0.0.0.0 allneededpills.biz
 0.0.0.0 allneeds4u.com
 0.0.0.0 allnet.casino
 0.0.0.0 allnet.front.ru
@@ -500139,7 +500093,6 @@
 0.0.0.0 alone3004.blogspot.sn
 0.0.0.0 alone3004.blogspot.tw
 0.0.0.0 alone3004.blogspot.ug
-0.0.0.0 aloneadage.com
 0.0.0.0 aloneadults.com
 0.0.0.0 aloneafterdark.tumblr.com
 0.0.0.0 aloneandhorny.com
@@ -503857,7 +503810,6 @@
 0.0.0.0 alshanfari.su
 0.0.0.0 alshangay.pages.dev
 0.0.0.0 alsharqdates.com
-0.0.0.0 alsharqpaper.net
 0.0.0.0 alshateamall.com
 0.0.0.0 alsheikhcasino.com
 0.0.0.0 alsheraa-dates.com
@@ -557553,7 +557505,6 @@
 0.0.0.0 americadrojas1999.blogspot.tw
 0.0.0.0 americadrojas1999.blogspot.ug
 0.0.0.0 americaerotica.com
-0.0.0.0 americaescorts.com
 0.0.0.0 americaexpress.myjino.ru
 0.0.0.0 americaexpress.xvmiznat.com
 0.0.0.0 americaexpresssxxxx.trusthelp.site
@@ -557705,8 +557656,6 @@
 0.0.0.0 american-dragon-hentai.com
 0.0.0.0 american-dream.fr
 0.0.0.0 american-ecstasy.org
-0.0.0.0 american-escorts.com
-0.0.0.0 american-expres.com
 0.0.0.0 american-express-1v3a.com
 0.0.0.0 american-express-4dw3.com
 0.0.0.0 american-express-casino.net
@@ -558225,7 +558174,6 @@
 0.0.0.0 americanadultmovies.com.ph
 0.0.0.0 americanadultproducts.com
 0.0.0.0 americanadvocate.info
-0.0.0.0 americanaescorts.com
 0.0.0.0 americanairlinescasino.ph
 0.0.0.0 americanairlinesexpress.ph
 0.0.0.0 americanalojaofc.com
@@ -558966,8 +558914,6 @@
 0.0.0.0 americanelitedating.com
 0.0.0.0 americanerotic.xyz
 0.0.0.0 americanerotica.com
-0.0.0.0 americanescort.com
-0.0.0.0 americanescorts.com
 0.0.0.0 americanesingles.com
 0.0.0.0 americanexhibitionist.tumblr.com
 0.0.0.0 americanexpr-gay.com.ph
@@ -560772,7 +560718,6 @@
 0.0.0.0 americasex.co
 0.0.0.0 americasex.co.uk
 0.0.0.0 americasex.com
-0.0.0.0 americasex.net
 0.0.0.0 americasex.xyz
 0.0.0.0 americasexcessfundsrecovery.org
 0.0.0.0 americasexchange.xyz
@@ -596520,7 +596465,6 @@
 0.0.0.0 anbstudios.com
 0.0.0.0 anbtjmtcuruqqvig-dot-millinium.ey.r.appspot.com
 0.0.0.0 anbtjpqefmgbsexxszw.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
-0.0.0.0 anbtr.com
 0.0.0.0 anbudsexperten.no
 0.0.0.0 anbudsexperten.se
 0.0.0.0 anbudslotsen.se
@@ -643329,7 +643273,6 @@
 0.0.0.0 anyproxy.ga
 0.0.0.0 anyproxy.info
 0.0.0.0 anyproxy.ml
-0.0.0.0 anyproxy.net
 0.0.0.0 anyracial.com
 0.0.0.0 anyrandomname.ml
 0.0.0.0 anyras.com
@@ -646294,7 +646237,6 @@
 0.0.0.0 aotdates.xyz
 0.0.0.0 aotearoa-leading-casinos1.online
 0.0.0.0 aotearoacasinos.co.nz
-0.0.0.0 aoteatrial.net
 0.0.0.0 aoteen.net
 0.0.0.0 aotengcc.com
 0.0.0.0 aoteup.com
@@ -662255,7 +662197,6 @@
 0.0.0.0 approvedrefund-covid-19.com
 0.0.0.0 approvedsextoy.com
 0.0.0.0 approvedsextoys.com
-0.0.0.0 approvedtablets.com
 0.0.0.0 approvedusurfsb8.tk
 0.0.0.0 approvedweb.tk
 0.0.0.0 approvedwebs.com
@@ -672858,7 +672799,6 @@
 0.0.0.0 archesexpertnetworks.com
 0.0.0.0 archesexpertpartners.com
 0.0.0.0 archesexpertstrategy.com
-0.0.0.0 archessee.com
 0.0.0.0 archesussex.com
 0.0.0.0 archet.net
 0.0.0.0 archetypejs.org
@@ -681137,7 +681077,6 @@
 0.0.0.0 arilacgaragedoors-essex.co.uk
 0.0.0.0 arilennoxdating.com
 0.0.0.0 arim626.tumblr.com
-0.0.0.0 arimaexim.com
 0.0.0.0 arimarxxx.com
 0.0.0.0 arimba.info
 0.0.0.0 arimidex.ws
@@ -800660,7 +800599,6 @@
 0.0.0.0 avipcasino.com
 0.0.0.0 avipescort.com
 0.0.0.0 avipharmacy.com
-0.0.0.0 avipharmacy.net
 0.0.0.0 avipoker.com
 0.0.0.0 aviporn.com
 0.0.0.0 aviporno.com
@@ -810315,7 +810253,6 @@
 0.0.0.0 axle-asia.com
 0.0.0.0 axleandroseslots.com
 0.0.0.0 axlecasino.xyz
-0.0.0.0 axledha.net
 0.0.0.0 axleischic.tumblr.com
 0.0.0.0 axleproto.gay
 0.0.0.0 axlerushslots.online
@@ -841375,7 +841312,6 @@
 0.0.0.0 badbabes.blogspot.tw
 0.0.0.0 badbabes.blogspot.ug
 0.0.0.0 badbabygirlphonesex.com
-0.0.0.0 badback.net
 0.0.0.0 badbacksexsolutions.com
 0.0.0.0 badbad-brenda.com
 0.0.0.0 badbadbadbadgirl.tumblr.com
@@ -850705,7 +850641,6 @@
 0.0.0.0 bahumblog.blogspot.sn
 0.0.0.0 bahumblog.blogspot.tw
 0.0.0.0 bahumblog.blogspot.ug
-0.0.0.0 bahutnorma.net
 0.0.0.0 bahwy.com
 0.0.0.0 bai-casino.click
 0.0.0.0 bai-heng.com
@@ -859095,11 +859030,6 @@
 0.0.0.0 ballerinacappuccinaslotsmx.vip
 0.0.0.0 ballerinacappuccinaslotsus2.vip
 0.0.0.0 ballerinaerotica.com
-0.0.0.0 ballerinaescort.com
-0.0.0.0 ballerinaescort.net
-0.0.0.0 ballerinaescorts.com
-0.0.0.0 ballerinaescorts.net
-0.0.0.0 ballerinagirls.net
 0.0.0.0 ballerinaporn.com
 0.0.0.0 ballerinasacademy.com
 0.0.0.0 ballerinasex.de
@@ -878000,7 +877930,6 @@
 0.0.0.0 bara18.biz
 0.0.0.0 bara18.com
 0.0.0.0 bara22slots.com
-0.0.0.0 baraag.net
 0.0.0.0 baraandgaypornxxx.tumblr.com
 0.0.0.0 baraandothergayshit.tumblr.com
 0.0.0.0 baraavsluta.se
@@ -898508,7 +898437,6 @@
 0.0.0.0 bbbmk-bets.com
 0.0.0.0 bbbmkslots.com
 0.0.0.0 bbbnow.info
-0.0.0.0 bbbnvkthwbwm.com
 0.0.0.0 bbbnyc.org
 0.0.0.0 bbbommejcrvvcrh.ru
 0.0.0.0 bbbondage.com
@@ -943870,7 +943798,6 @@
 0.0.0.0 beautifuleroticexotic.tumblr.com
 0.0.0.0 beautifuleroticism.tumblr.com
 0.0.0.0 beautifuleroticnudes.com
-0.0.0.0 beautifulescort.com
 0.0.0.0 beautifulescort.net
 0.0.0.0 beautifuleyedfucked.blogspot.com
 0.0.0.0 beautifulfacial.free.fr
@@ -963209,7 +963136,6 @@
 0.0.0.0 beingthelesbian.tumblr.com
 0.0.0.0 beinguseful.tumblr.com
 0.0.0.0 beinhentai.com
-0.0.0.0 beinmatsh.com
 0.0.0.0 beinpoker.com
 0.0.0.0 beinporn.com
 0.0.0.0 beinscasino.com
@@ -979046,7 +978972,6 @@
 0.0.0.0 beshop.info
 0.0.0.0 beshutdown.tk
 0.0.0.0 besianag.com
-0.0.0.0 besiasmere.site
 0.0.0.0 besichange.com
 0.0.0.0 besichenge.live
 0.0.0.0 besichenge.site
@@ -985566,7 +985491,6 @@
 0.0.0.0 best-for-low-stakes-slots-656.erogan-indonesia.site
 0.0.0.0 best-forex-broker-4.tk
 0.0.0.0 best-forex-broker-5.tk
-0.0.0.0 best-forsale.com
 0.0.0.0 best-france-casino.com
 0.0.0.0 best-free-bets.com
 0.0.0.0 best-free-casino-slot-games.pansohvora.com

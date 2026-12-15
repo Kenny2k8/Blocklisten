@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 6 von 33
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.994
 0.0.0.0 volksbank-erft.de.anquan
 0.0.0.0 volksbank-erft.de.anz
 0.0.0.0 volksbank-erft.de.ao
@@ -878961,7 +878961,6 @@
 0.0.0.0 wadeckler-bank.de
 0.0.0.0 wadeclker-bank.de
 0.0.0.0 wadelcker-bank.de
-0.0.0.0 wadidas.com.ph
 0.0.0.0 wadlecker-bank.de
 0.0.0.0 wadrtburg-sparkasse.de
 0.0.0.0 wads-amazon-curator.navercorp.com
@@ -911479,7 +911478,6 @@
 0.0.0.0 welome.oneog.ch
 0.0.0.0 welome.onlog.ch
 0.0.0.0 welotsparen.de
-0.0.0.0 weloveadidas.com
 0.0.0.0 weloveamazonia.com
 0.0.0.0 weloveapple-co-nz.1dm.co.nz
 0.0.0.0 weloveapple.com
@@ -946888,7 +946886,6 @@
 0.0.0.0 www.med-rodo.info
 0.0.0.0 www.medpik.com
 0.0.0.0 www.megasorteoconlatarjetaverde.com
-0.0.0.0 www.meindlpolska.pl
 0.0.0.0 www.mellavia.shop
 0.0.0.0 www.meobsogu.shop
 0.0.0.0 www.merviko.com
@@ -946911,7 +946908,6 @@
 0.0.0.0 www.militaria-field.shop
 0.0.0.0 www.militaria-sell.top
 0.0.0.0 www.militariaoutlet.top
-0.0.0.0 www.miniaturetitans.com
 0.0.0.0 www.minigmalis.shop
 0.0.0.0 www.minimalis.shop
 0.0.0.0 www.minimyaluxe.shop
@@ -947233,7 +947229,6 @@
 0.0.0.0 www.roblox.com.am
 0.0.0.0 www.roblox.com.et
 0.0.0.0 www.roblox.com.ml
-0.0.0.0 www.roblox.com.ss
 0.0.0.0 www.robloxc.com.es
 0.0.0.0 www.robzak.click
 0.0.0.0 www.rochestercontemporary.org
@@ -947735,7 +947730,6 @@
 0.0.0.0 wwwaddikoat.com
 0.0.0.0 wwwaddikocom.com
 0.0.0.0 wwwadidas.buchagentur.ch
-0.0.0.0 wwwadidas.com.ph
 0.0.0.0 wwwadidas.enmart.com
 0.0.0.0 wwwadidas.hotelspi.com
 0.0.0.0 wwwadidas88nike.v.internetpraxis.at

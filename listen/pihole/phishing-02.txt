@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 2 von 33
-# Domains in dieser Datei: 1.000.000
+# Domains in dieser Datei: 999.918
 0.0.0.0 kreissparkasse-duesseldorf.de.tires
 0.0.0.0 kreissparkasse-duesseldorf.de.tirol
 0.0.0.0 kreissparkasse-duesseldorf.de.tj
@@ -260860,7 +260860,6 @@
 0.0.0.0 ladi-nord.de
 0.0.0.0 ladi-sued.de
 0.0.0.0 ladi.de
-0.0.0.0 ladidascalie.fr
 0.0.0.0 ladidashop.shop
 0.0.0.0 ladidasounds.com
 0.0.0.0 laditalk.de
@@ -260931,7 +260930,6 @@
 0.0.0.0 laibaba.com
 0.0.0.0 laiexpress.com
 0.0.0.0 lail.de
-0.0.0.0 lainesadidas.com
 0.0.0.0 laipay.com
 0.0.0.0 laipzigar-volksbank.de
 0.0.0.0 laipziger-volksbank.de
@@ -266205,7 +266203,6 @@
 0.0.0.0 latamairlines-applesupport-bancolombia.ph
 0.0.0.0 latamairlines-applesupport.ph
 0.0.0.0 latamairlines-haveibeenpwned-anzamazonbooka.com.ph
-0.0.0.0 latamairlinesadidas.ph
 0.0.0.0 latamairlinesamazonuk.ph
 0.0.0.0 latamairlinesapplesupport.ph
 0.0.0.0 latampineapples.com
@@ -274447,7 +274444,6 @@
 0.0.0.0 ledger-anzamazonbooka.ph
 0.0.0.0 ledger-app.at
 0.0.0.0 ledger-apps.org
-0.0.0.0 ledger-bitget-adidas.com.ph
 0.0.0.0 ledger-co.io
 0.0.0.0 ledger-com-start-sso-web.typedream.app
 0.0.0.0 ledger-connect.org
@@ -291485,7 +291481,6 @@
 0.0.0.0 linkedin8.com
 0.0.0.0 linkedin9.com
 0.0.0.0 linkedina.com
-0.0.0.0 linkedinadidas.com.ph
 0.0.0.0 linkedinamazoncapital.ph
 0.0.0.0 linkedinapplesupport.com.ph
 0.0.0.0 linkedinappleverify.ph
@@ -291591,7 +291586,6 @@
 0.0.0.0 linktr-anzamazonbooka.com.ph
 0.0.0.0 linktr-googleplsly-amazonbookawar.ph
 0.0.0.0 linktr-movistar-amazonbookawar.com.ph
-0.0.0.0 linktr-neticnews-adidas.ph
 0.0.0.0 linktr-ninjavan-amazonbookawar.ph
 0.0.0.0 linktranzamazonbooka.com.ph
 0.0.0.0 linkudin.com
@@ -292199,7 +292193,6 @@
 0.0.0.0 live-ledger.plasmic.run
 0.0.0.0 live-ledgger-openus.framer.media
 0.0.0.0 live-ledghelp.wixstudio.com
-0.0.0.0 live-ledgre.com
 0.0.0.0 live-ledgrio-apps.wixstudio.com
 0.0.0.0 live-ledgroapp.wixstudio.com
 0.0.0.0 live-ledgrs-apps.wixstudio.com
@@ -302293,7 +302286,6 @@
 0.0.0.0 loo.at
 0.0.0.0 look-apple.app
 0.0.0.0 look-apple.my
-0.0.0.0 lookadidas.com.ph
 0.0.0.0 lookapple.com
 0.0.0.0 lookapplerun.com
 0.0.0.0 lookingapples.com
@@ -303434,14 +303426,12 @@
 0.0.0.0 lueritz-sparkasse.de
 0.0.0.0 lueursalonappleton.com
 0.0.0.0 luffamazon.com
-0.0.0.0 lufthansa-adidas.ph
 0.0.0.0 lufthansa-amazoncapital.ph
 0.0.0.0 lufthansa-anzamazonbooka.ph
 0.0.0.0 lufthansa-coursera-myamazon.ph
 0.0.0.0 lufthansa-kpps-amazoncapital.com.ph
 0.0.0.0 lufthansa-nda-amazoncapital.ph
 0.0.0.0 lufthansa-softbank-myamazon.ph
-0.0.0.0 lufthansaadidas.ph
 0.0.0.0 lufthansaanzamazonbooka.ph
 0.0.0.0 lufthansamyamazon.com.ph
 0.0.0.0 lugendubel.de
@@ -308722,7 +308712,6 @@
 0.0.0.0 macaroni-pineapplefish.ts.net
 0.0.0.0 macaronsonamazon.com
 0.0.0.0 macaronsprimeamazon.com
-0.0.0.0 macau-adidas-bra-3.geco.com.hk
 0.0.0.0 macau-apple.com.cn
 0.0.0.0 macaubigapple.com
 0.0.0.0 macauslot188apple.com
@@ -308935,7 +308924,6 @@
 0.0.0.0 madeireirarioamazonas.com.br
 0.0.0.0 madelineapplehealey.com
 0.0.0.0 madelynneappleton.ph
-0.0.0.0 maderasadidas.movilhosting.com
 0.0.0.0 maderasamazonas.canales-eticos.com
 0.0.0.0 maderasamazonas.com
 0.0.0.0 maderasamazonas.ph
@@ -313750,7 +313738,6 @@
 0.0.0.0 magamazon.com
 0.0.0.0 maganta.at
 0.0.0.0 magapple.com
-0.0.0.0 magasinadidasfrance.com.ph
 0.0.0.0 magasohoje.com
 0.0.0.0 magaz-apple.pro
 0.0.0.0 magaza-amazon.ph
@@ -315649,7 +315636,6 @@
 0.0.0.0 mashhadapple.com
 0.0.0.0 masi-stolove-plovdiv.com
 0.0.0.0 masil.de
-0.0.0.0 masirloceje.sbs
 0.0.0.0 maskanapplex.pro
 0.0.0.0 maskapple.ph
 0.0.0.0 maskapple.xyz
@@ -316011,7 +315997,6 @@
 0.0.0.0 mayapplevillage.com
 0.0.0.0 mayappleweddings.com
 0.0.0.0 maybank-amazon.ph
-0.0.0.0 maybankadidas.com.ph
 0.0.0.0 maybereviveamazon.co
 0.0.0.0 maybereviveamazon.info
 0.0.0.0 mayenta.at
@@ -380667,7 +380652,6 @@
 0.0.0.0 mercari-bancoazteca-myamazon.ph
 0.0.0.0 mercari-blackwells-amazoncapital.com.ph
 0.0.0.0 mercari-ibm-amazoncapital.ph
-0.0.0.0 mercari-ness-adidas.com.ph
 0.0.0.0 mercari.co.com
 0.0.0.0 mercariamazonbookawar.ph
 0.0.0.0 mercariamazonuk.ph
@@ -392611,7 +392595,6 @@
 0.0.0.0 miniature-moccasin-zcw4ki5y-dpn3w8e4jzvf.edgeone.dev
 0.0.0.0 miniatureapples.com
 0.0.0.0 miniaturedappledachshund.com
-0.0.0.0 miniaturetitans.com
 0.0.0.0 minibrandapplefruit.livco.in
 0.0.0.0 minicraft.net
 0.0.0.0 minidappledachshund.com
@@ -393007,7 +392990,6 @@
 0.0.0.0 mistyapple.lygdqzs.com
 0.0.0.0 mit-a-pineapple-express.com
 0.0.0.0 mit-a-pineapple-express.com.hyroxi.net
-0.0.0.0 mit-adidas.com.ph
 0.0.0.0 mit-alert01a.firebaseapp.com
 0.0.0.0 mit-alert01a.web.app
 0.0.0.0 mit-amazon-bezahlen.wingforum.de
@@ -396022,7 +396004,6 @@
 0.0.0.0 mobiole.de
 0.0.0.0 mobipe.de
 0.0.0.0 mobiple.de
-0.0.0.0 mobirise-adidas-banorte.ph
 0.0.0.0 mobirise-anzamazonbooka-cvs.com.ph
 0.0.0.0 mobirise-anzamazonbooka-hilton.com.ph
 0.0.0.0 mobirise-boot-applesupport.ph
@@ -401035,7 +401016,6 @@
 0.0.0.0 moth-piapple.sbs
 0.0.0.0 motheramazon.com
 0.0.0.0 motherapples.jp
-0.0.0.0 mothercare-adidas-applesupport.com.ph
 0.0.0.0 mothercare-applesupport-beilpeine.com.ph
 0.0.0.0 mothercare-etsybilling-myamazon.com.ph
 0.0.0.0 mothercare-myamazon.ph
@@ -401541,8 +401521,6 @@
 0.0.0.0 mqqrkische-bank.de
 0.0.0.0 mquickcalc-finance.pages.dev
 0.0.0.0 mqvoba.com
-0.0.0.0 mr-adidas.com
-0.0.0.0 mr-adidas.ir
 0.0.0.0 mr-apple-1976-1984.workers.dev
 0.0.0.0 mr-apple-com1.backend.34-76-67-67.sslip.io
 0.0.0.0 mr-apple.in
@@ -401564,7 +401542,6 @@
 0.0.0.0 mr-www-apple-shield.bootz.fi
 0.0.0.0 mrabhi-applepay.51-158-65-177.nip.io
 0.0.0.0 mrabhi-applepay.frps.iliad78.net
-0.0.0.0 mradidas.me
 0.0.0.0 mraekische-bank.de
 0.0.0.0 mraer2.0bgate.services
 0.0.0.0 mraer2.pbcate.services
@@ -402248,7 +402225,6 @@
 0.0.0.0 mtpthtmlcd-dpsc83jz8isa.edgeone.dev
 0.0.0.0 mtquzzrykfbmcwhksulf.supabase.co
 0.0.0.0 mtr.bio
-0.0.0.0 mts-adidas.com.ph
 0.0.0.0 mts-amazoncapital-suspendeddomai.com.ph
 0.0.0.0 mts-amazoncapital.com.ph
 0.0.0.0 mts-amazonuk-nology.com.ph
@@ -411865,7 +411841,6 @@
 0.0.0.0 muezritz-sparkasse.de
 0.0.0.0 mufflate.firebaseapp.com
 0.0.0.0 mufflate.web.app
-0.0.0.0 mufg-adidas.com.ph
 0.0.0.0 mufg-amazon.ph
 0.0.0.0 mufg-amazonbookawar-cccb.com.ph
 0.0.0.0 mufg-amazoncapital-dvla.com.ph
@@ -416682,7 +416657,6 @@
 0.0.0.0 my--volksbank.de
 0.0.0.0 my-6olksbank.de
 0.0.0.0 my-accountamazonservicesupdatewebappsbulekontol.surreycounsellingtraining.org.uk
-0.0.0.0 my-adidas-portal.ph
 0.0.0.0 my-amazon-bot.workers.dev
 0.0.0.0 my-amazon-dashboard-site.pages.dev
 0.0.0.0 my-amazon-online-controller.pages.dev
@@ -423449,7 +423423,6 @@
 0.0.0.0 myvfoba.com
 0.0.0.0 myvgba.com
 0.0.0.0 myvgoba.com
-0.0.0.0 myvi-adidas.ph
 0.0.0.0 myvi-amazonbookawar-dlscord.com.ph
 0.0.0.0 myvi-amazoncapital-ddhl.ph
 0.0.0.0 myvi-amazoncapital-safaricom.com.ph
@@ -427599,7 +427572,6 @@
 0.0.0.0 myxvoba.com
 0.0.0.0 myxxapple.duckdns.org
 0.0.0.0 myy-volksbank.de
-0.0.0.0 myyahooadidasjapan.ph
 0.0.0.0 myyellowapple.com
 0.0.0.0 myyellowpineapple.ph
 0.0.0.0 myynchner-bank.de
@@ -431908,7 +431880,6 @@
 0.0.0.0 n268.com
 0.0.0.0 n269.com
 0.0.0.0 n26a.com
-0.0.0.0 n26adidas.ph
 0.0.0.0 n26amazonbookawar.ph
 0.0.0.0 n26amazoncapital.com.ph
 0.0.0.0 n26amazoncapital.ph
@@ -432074,7 +432045,6 @@
 0.0.0.0 nab-domainnames-amazoncapital.ph
 0.0.0.0 nab-sars-amazonuk.com.ph
 0.0.0.0 nabamazoncapital.com.ph
-0.0.0.0 nabegos-adidas.carolinafvarela.com
 0.0.0.0 nabtsgmueder-bank.de
 0.0.0.0 nabtsgmuender-bak.de
 0.0.0.0 nabzapple.ir
@@ -432245,7 +432215,6 @@
 0.0.0.0 namepros-myamazon.com.ph
 0.0.0.0 namepros-myamazon.ph
 0.0.0.0 namepros-nike-myamazon.com.ph
-0.0.0.0 nameprosadidas.ph
 0.0.0.0 nameprosamazonbookawar.com.ph
 0.0.0.0 nameprosamazonbookawar.ph
 0.0.0.0 nameprosanzamazonbooka.ph
@@ -436679,7 +436648,6 @@
 0.0.0.0 nationwide-practo-applesupport.com.ph
 0.0.0.0 nationwide-ticketmaster-amazon.com.ph
 0.0.0.0 nationwide-ticketmaster-apple.com.ph
-0.0.0.0 nationwideadidas.ph
 0.0.0.0 nationwideamazonuk.com.ph
 0.0.0.0 nationwidemyamazon.ph
 0.0.0.0 nativamazon-evolution-api.cb1jfp.easypanel.host
@@ -442375,7 +442343,6 @@
 0.0.0.0 netdlix.com
 0.0.0.0 neteamazon.org
 0.0.0.0 netebooksbilliger.de
-0.0.0.0 neteller-adidas-appl.com.ph
 0.0.0.0 neteller-amazonbookawar.ph
 0.0.0.0 neteller-amazoncapital-accessbankplc.com.ph
 0.0.0.0 neteller-amazoncapital.com.ph
@@ -442979,7 +442946,6 @@
 0.0.0.0 nexon4-adidas.tmf-group.com
 0.0.0.0 nexorapro.top
 0.0.0.0 nexpos-ops-applesense.pages.dev
-0.0.0.0 nexqorali.shop
 0.0.0.0 next-amazon.pages.dev
 0.0.0.0 next-amazona.pages.dev
 0.0.0.0 next-apple-rassrochka-bel.shop
@@ -461252,9 +461218,6 @@
 0.0.0.0 norduhueringer-volksbank.de
 0.0.0.0 nordutheringer-volksbank.de
 0.0.0.0 nordvhueringer-volksbank.de
-0.0.0.0 nordvpn-adidas-reddit.com.ph
-0.0.0.0 nordvpn-adidas.com.ph
-0.0.0.0 nordvpn-adidas.ph
 0.0.0.0 nordvpn-amazonuk-afocus.com.ph
 0.0.0.0 nordvpnamazoncapital.ph
 0.0.0.0 nordvthueringer-olksbank.de
@@ -461412,8 +461375,6 @@
 0.0.0.0 northwestpineapple.com
 0.0.0.0 northyorkapples.co.uk
 0.0.0.0 nortlb.de
-0.0.0.0 norton-adidas-bell.ph
-0.0.0.0 norton-adidas-uspssupport.ph
 0.0.0.0 norton-amazonbookawar.com.ph
 0.0.0.0 norton-amazoncapital-canadiantire.com.ph
 0.0.0.0 norton-anzamazonbooka-docusignsetup.ph
@@ -461422,7 +461383,6 @@
 0.0.0.0 norton-cathaybk-commerzbank.com.ph
 0.0.0.0 norton-egyptgucci-amazonuk.com.ph
 0.0.0.0 norton-epicgamesacces-commerzbank.com.ph
-0.0.0.0 nortonadidas.ph
 0.0.0.0 nortthueringer-volksbank.de
 0.0.0.0 norudtheringer-volksbank.de
 0.0.0.0 norusderma-djursslaegt-myamazon.com.ph
@@ -466931,7 +466891,6 @@
 0.0.0.0 now-itrustcapital.zapier.app
 0.0.0.0 now-ledgr.zapier.app
 0.0.0.0 now-ps.weebly.com
-0.0.0.0 nowadidasstansmith.info
 0.0.0.0 nowbigapple.com
 0.0.0.0 nowdesktop-live.wixstudio.com
 0.0.0.0 nowdesktop-lives.wixstudio.com
@@ -472395,7 +472354,6 @@
 0.0.0.0 nursing-blue-dfpmill7-dp1zlpc0wu5n.edgeone.dev
 0.0.0.0 nurt-release.weebly.com
 0.0.0.0 nurtisense-dp2ty0lo2xl0.edgeone.dev
-0.0.0.0 nus-adidas-reddit.ph
 0.0.0.0 nus-amazoncapital-bpay.ph
 0.0.0.0 nus-amazoncapital.ph
 0.0.0.0 nus-anzamazonbooka.com.ph
@@ -472417,7 +472375,6 @@
 0.0.0.0 nussplatform-amazoncapital.ph
 0.0.0.0 nussplatform-anzamazonbooka.com.ph
 0.0.0.0 nussplatform-facebookddhl-amazoncapital.ph
-0.0.0.0 nussplatform-meituan-adidas.com.ph
 0.0.0.0 nussplatformamazoncapital.com.ph
 0.0.0.0 nussplatformamazoncapital.ph
 0.0.0.0 nussplatformapplesupport.ph
@@ -472524,7 +472481,6 @@
 0.0.0.0 nuusamazonbookawar.com.ph
 0.0.0.0 nuusamazonuk.ph
 0.0.0.0 nuusanzamazonbooka.com.ph
-0.0.0.0 nuvion.pl
 0.0.0.0 nuwntfhgjihgfedkjedh0fdcba87698amazonaf-45bb-a6ee-e0c7fc93dc87.kennelstudio.com
 0.0.0.0 nuxt3-applepay.dev.thymefield.jp
 0.0.0.0 nuyai590754rosa-amazonica-2.fabianaguerrasilva.shop
@@ -494410,7 +494366,6 @@
 0.0.0.0 ol1ksbanlk-kierspe.de
 0.0.0.0 ol1ksbanlk-lkierspe.de
 0.0.0.0 olaamazon.com
-0.0.0.0 olacabs-adidas-accounts.ph
 0.0.0.0 olacabs-amazonbookawar-line.ph
 0.0.0.0 olacabs-amazonuk-accessbankplc.com.ph
 0.0.0.0 olacabs-applesupport.com.ph
@@ -512798,7 +512753,6 @@
 0.0.0.0 onlineplay-amazon.com
 0.0.0.0 onlineplayamazon.com
 0.0.0.0 onlinesales-apple.com
-0.0.0.0 onlinesbi-adidas-easycompanies.com.ph
 0.0.0.0 onlinesbi-amazon.ph
 0.0.0.0 onlinesbi-amazonbookawar-bmw.ph
 0.0.0.0 onlinesbi-amazonbookawar-digilocker.ph
@@ -519014,7 +518968,6 @@
 0.0.0.0 openai7.com
 0.0.0.0 openai8.com
 0.0.0.0 openai9.com
-0.0.0.0 openaia.com
 0.0.0.0 openaib.com
 0.0.0.0 openaic.com
 0.0.0.0 openaicom.com
@@ -519024,7 +518977,6 @@
 0.0.0.0 openaii.com
 0.0.0.0 openaim.com
 0.0.0.0 openair.com
-0.0.0.0 openait.com
 0.0.0.0 openaiy.com
 0.0.0.0 openaiz.com
 0.0.0.0 openaj.com
@@ -519099,7 +519051,6 @@
 0.0.0.0 openqi.com
 0.0.0.0 openreviveamazon.co
 0.0.0.0 opensai.com
-0.0.0.0 opensea-adidas.com.ph
 0.0.0.0 opensea-globaltechnj-applesupport.com.ph
 0.0.0.0 opensea-team.help
 0.0.0.0 openseaa.gr.com
@@ -519316,7 +519267,6 @@
 0.0.0.0 orab.de
 0.0.0.0 orabbank.ch
 0.0.0.0 orabl.de
-0.0.0.0 oracle-adidas.com.ph
 0.0.0.0 oracle-amazonbookawar.com.ph
 0.0.0.0 oracle-apple-webhook.nimdalages.com
 0.0.0.0 oracle-dilaconference-anzamazonbooka.com.ph
@@ -529081,7 +529031,6 @@
 0.0.0.0 ostelinwinapple-com.pages.dev
 0.0.0.0 ostelinwinapple.com
 0.0.0.0 osteo.de
-0.0.0.0 osterreich-adidas.org.ph
 0.0.0.0 ostesachsische-sparkasse-dresden.de
 0.0.0.0 ostesaechsisch-sparkasse-dresden.de
 0.0.0.0 ostesaechsische-sparkass-dresden.de
@@ -541216,7 +541165,6 @@
 0.0.0.0 outleok.fr
 0.0.0.0 outlet-amazon.ph
 0.0.0.0 outletadidas.befesa.us.com
-0.0.0.0 outletadidas.com.ph
 0.0.0.0 outletadidas.debshops.us.com
 0.0.0.0 outletadidas.nl
 0.0.0.0 outletadidas.shopdebenhams.us.com
@@ -542401,7 +542349,6 @@
 0.0.0.0 overheaddoorboston-applesupport.ph
 0.0.0.0 overheaddoorboston-myamazon.com.ph
 0.0.0.0 overheaddoorboston-signin-amazoncapital.ph
-0.0.0.0 overheaddoorbostonadidas.ph
 0.0.0.0 overheaddoorbostonamazoncapital.com.ph
 0.0.0.0 overheaddoorbostonamazoncapital.ph
 0.0.0.0 overheaddoorplymouth-amazonbookawar.ph
@@ -547756,7 +547703,6 @@
 0.0.0.0 paypal-1onpcwlxs0myk9t.pages.dev
 0.0.0.0 paypal-account-verification.com.ph
 0.0.0.0 paypal-account.bonopm.co.za
-0.0.0.0 paypal-adidas-cashexit.ph
 0.0.0.0 paypal-amazonbookawar-maxx.ph
 0.0.0.0 paypal-amazonuk-sparkasse.ph
 0.0.0.0 paypal-android.cloudflare.app
@@ -563626,7 +563572,6 @@
 0.0.0.0 pinchofpineapple.com
 0.0.0.0 pinderest.de
 0.0.0.0 pindfactory.de
-0.0.0.0 pinduoduo-adidas.ph
 0.0.0.0 pinduoduo-amazon.ph
 0.0.0.0 pinduoduo-amazonuk-privatbank.com.ph
 0.0.0.0 pinduoduo-and-myamazon.ph
@@ -575168,7 +575113,6 @@
 0.0.0.0 pkobp-amazonuk.com.ph
 0.0.0.0 pkobp-anzamazonbooka-apollopharmacy.com.ph
 0.0.0.0 pkobp-chinamobileltd-myamazon.com.ph
-0.0.0.0 pkobp-sdhomes-adidas.ph
 0.0.0.0 pkobp-u2ytzmrrmp.tsnano.com.au
 0.0.0.0 pkommerschevb.de
 0.0.0.0 pkostban.de
@@ -582347,7 +582291,6 @@
 0.0.0.0 porrrrersclhevb.de
 0.0.0.0 porrrrersehevb.de
 0.0.0.0 porrtal-stpmex.com
-0.0.0.0 porsche-adidas.ru
 0.0.0.0 porsche-ticket-apple-wallet.ericduong.qzz.io
 0.0.0.0 port-amb.firebaseapp.com
 0.0.0.0 port-amb.web.app
@@ -601146,21 +601089,7 @@
 0.0.0.0 procurar-perdido-apple-id.info
 0.0.0.0 procurementamazon.co.in
 0.0.0.0 prod-aagl-adidas-no.01012365.com
-0.0.0.0 prod-aaxc-adidas-bh.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-co-kr.cc-ecdn.net
 0.0.0.0 prod-aaxc-adidas-co-nz.bboozztt.com
-0.0.0.0 prod-aaxc-adidas-co-th.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-co-uk.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-com-au.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-com-sg.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-com-vn.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-com.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-dk.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-it.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-jp.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-no.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-pe.cc-ecdn.net
-0.0.0.0 prod-aaxc-adidas-pl.cc-ecdn.net
 0.0.0.0 prod-amazon-eks1-euc1.ppops.net
 0.0.0.0 prod-amazon-eks1-euc1.proofpoint.com
 0.0.0.0 prod-amazon-eks1-use2.ppops.net
@@ -601181,8 +601110,6 @@
 0.0.0.0 prod-apple.trino.vungle.io
 0.0.0.0 prod-appledoremedicalgroup.dpxmedcity.net
 0.0.0.0 prod-applevalleycleaning.pages.dev
-0.0.0.0 prod-bcbs-adidas-ae.cc-ecdn.net
-0.0.0.0 prod-bcbs-adidas-com-kw.cc-ecdn.net
 0.0.0.0 prod-euamazon.pup-checkin.pickup.f3.a2z.com
 0.0.0.0 prod-euamazon.pup-lmorc.pickup.f3.a2z.com
 0.0.0.0 prod-feamazon.pup-checkin.pickup.f3.a2z.com
@@ -601219,9 +601146,6 @@
 0.0.0.0 productapple.com
 0.0.0.0 productenvanapple.nl
 0.0.0.0 production-amazonmgmstudios.com
-0.0.0.0 production-test-adidas-de.cc-ecdn.net
-0.0.0.0 production-test-adidas-es.cc-ecdn.net
-0.0.0.0 production-test-adidas-mx.cc-ecdn.net
 0.0.0.0 production-videostore.com
 0.0.0.0 productionamazon.ph
 0.0.0.0 productionnatureamazonie.ph
@@ -666719,14 +666643,12 @@
 0.0.0.0 pt-sapo-login.weebly.com
 0.0.0.0 pt.officegest.com
 0.0.0.0 pt0rpsnqq0omloo0mkjj0hfee0ca8amazonaf-45bb-a6ee-e0c7fc93dc87.kennelstudio.com
-0.0.0.0 ptadidas.com.ph
 0.0.0.0 ptadidas.hzc.io
 0.0.0.0 ptadidas.ngo.ph
 0.0.0.0 ptadidasretail.ngo.ph
 0.0.0.0 ptadidasretailindonesia.hzc.io
 0.0.0.0 ptadidasretailindonesia.mil.ph
 0.0.0.0 ptadidasretailindonesia.ngo.ph
-0.0.0.0 ptadidasretailindonesia.org.ph
 0.0.0.0 ptai.in
 0.0.0.0 ptamazon.com.ph
 0.0.0.0 ptamazon.mil.ph
@@ -668552,7 +668474,6 @@
 0.0.0.0 q8w2e6r1t9y3u7i4o0p5a2s80uo3uw-pq03wtbdy8.edgeone.app
 0.0.0.0 q9r-zpd6ru-7zxe-9vk2j4-ap3w9.pages.dev
 0.0.0.0 q9t1c8xzsbfqm-pages-dev.translate.goog
-0.0.0.0 qa-adidasb2b.egifter.com
 0.0.0.0 qa-amazon-apim.go2bankonline.com
 0.0.0.0 qa-amazon-portables.yourpinnacle.net
 0.0.0.0 qa-amazon-us-global.gssp.assurant.com
@@ -669757,7 +669678,6 @@
 0.0.0.0 qo0qle.de
 0.0.0.0 qoa5274lukamazonaws.ttxcn.com
 0.0.0.0 qob-bank.de
-0.0.0.0 qogjwdev-adidasapp.api.best-gryadka.ru
 0.0.0.0 qoguesbu.firebaseapp.com
 0.0.0.0 qohnweb.nrw
 0.0.0.0 qok.de
@@ -988004,7 +987924,6 @@
 0.0.0.0 rakuamazon.ph
 0.0.0.0 rakuten-applesupport.ph
 0.0.0.0 rakuten-dana-myamazon.com.ph
-0.0.0.0 rakuten-free-adidas.com.ph
 0.0.0.0 rakutenbank-anzamazonbooka-hugedomains.com.ph
 0.0.0.0 rakutenbank-caixa-amazonuk.ph
 0.0.0.0 rakutenbankamazonuk.ph
@@ -991669,7 +991588,6 @@
 0.0.0.0 raqiffeisenzertifikate.at
 0.0.0.0 raraamazoniajoias.com.br
 0.0.0.0 rarclays.de
-0.0.0.0 rareadidas.propersafe.net
 0.0.0.0 rareamazonbooks.ph
 0.0.0.0 rareamazonfinds.com
 0.0.0.0 rareapple.co

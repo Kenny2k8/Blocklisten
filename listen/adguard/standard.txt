@@ -8,6 +8,8 @@
 ||0.blissfullyzebra.com^
 ||0.duhquietly.com^
 ||0.gadzooksrudely.com^
+||0.jump.shinyalto.pro^
+||0.lift.openhorse.me^
 ||0.maturequart.com^
 ||0.nextyourcontent.com^
 ||0.softlypacesock.com^
@@ -26,6 +28,8 @@
 ||1.blissfullyzebra.com^
 ||1.duhquietly.com^
 ||1.gadzooksrudely.com^
+||1.jump.shinyalto.pro^
+||1.lift.openhorse.me^
 ||1.maturequart.com^
 ||1.softlypacesock.com^
 ||10-letter-words.com^
@@ -71,6 +75,8 @@
 ||2.blissfullyzebra.com^
 ||2.duhquietly.com^
 ||2.gadzooksrudely.com^
+||2.jump.shinyalto.pro^
+||2.lift.openhorse.me^
 ||2.maaqkj.com^
 ||2.marketbanker.com^
 ||2.maturequart.com^
@@ -101,6 +107,8 @@
 ||3.blissfullyzebra.com^
 ||3.duhquietly.com^
 ||3.gadzooksrudely.com^
+||3.jump.shinyalto.pro^
+||3.lift.openhorse.me^
 ||3.maturequart.com^
 ||3.softlypacesock.com^
 ||30280827a.l2m.net^
@@ -119,6 +127,8 @@
 ||3696.api.swrve.com^
 ||3696.content.swrve.com^
 ||3765329.fls.doubleclick.net^
+||38.fp.gb.acr.unruly.co^
+||39.fp.gb.acr.unruly.co^
 ||3957.hittail.com^
 ||3dcgfx.net^
 ||3dns-1.adobe.com^
@@ -132,6 +142,8 @@
 ||4.blissfullyzebra.com^
 ||4.duhquietly.com^
 ||4.gadzooksrudely.com^
+||4.jump.shinyalto.pro^
+||4.lift.openhorse.me^
 ||4.maturequart.com^
 ||4.softlypacesock.com^
 ||4134.hittail.com^
@@ -156,8 +168,11 @@
 ||5.blissfullyzebra.com^
 ||5.duhquietly.com^
 ||5.gadzooksrudely.com^
+||5.jump.shinyalto.pro^
+||5.lift.openhorse.me^
 ||5.maturequart.com^
 ||5.softlypacesock.com^
+||51.fp.gb.acr.unruly.co^
 ||5197248-trckp05t.com^
 ||55.2myip.com^
 ||5b008e.r.axf8.net^
@@ -168,6 +183,8 @@
 ||6.blissfullyzebra.com^
 ||6.duhquietly.com^
 ||6.gadzooksrudely.com^
+||6.jump.shinyalto.pro^
+||6.lift.openhorse.me^
 ||6.maturequart.com^
 ||6.softlypacesock.com^
 ||6000518.com^
@@ -188,6 +205,8 @@
 ||7.blissfullyzebra.com^
 ||7.duhquietly.com^
 ||7.gadzooksrudely.com^
+||7.jump.shinyalto.pro^
+||7.lift.openhorse.me^
 ||7.maturequart.com^
 ||7.softlypacesock.com^
 ||72-news.com^
@@ -202,6 +221,8 @@
 ||8.blissfullyzebra.com^
 ||8.duhquietly.com^
 ||8.gadzooksrudely.com^
+||8.jump.shinyalto.pro^
+||8.lift.openhorse.me^
 ||8.maturequart.com^
 ||8.softlypacesock.com^
 ||803.stats.misstrends.com^
@@ -222,6 +243,8 @@
 ||9.blissfullyzebra.com^
 ||9.duhquietly.com^
 ||9.gadzooksrudely.com^
+||9.jump.shinyalto.pro^
+||9.lift.openhorse.me^
 ||9.maturequart.com^
 ||9.softlypacesock.com^
 ||918a7a98a85c63f2244669a0f54e12ba.clo.footprintdns.com^
@@ -783,6 +806,7 @@
 ||azulerie.it^
 ||azz.badazz.org^
 ||b.doloaqywbvq.ru^
+||b.pub.network^
 ||b.thanksearch.com^
 ||b.webwise.org^
 ||b1.perfb.com^
@@ -887,6 +911,7 @@
 ||bootstrap.livefyre.com^
 ||bot2.googlerenewals.net^
 ||botw.topbucks.com^
+||bouncemultiple.pro^
 ||bowlinvit.site^
 ||box-en.com^
 ||boxingscene.us.intellitxt.com^
@@ -895,7 +920,6 @@
 ||bradpittnow.us.intellitxt.com^
 ||brainns.sa.com^
 ||brandcopy2016.com^
-||brandparis6.com^
 ||brides4you.sa.com^
 ||brothersoft.us.intellitxt.com^
 ||browserprotecter.com^
@@ -1264,7 +1288,6 @@
 ||ct2.momijioroshi.com^
 ||ct2.wakatono.jp^
 ||ctfile.ziyu.net^
-||ctibrc.org^
 ||ctmsapp.com^
 ||ctologger01.analytics.go.com^
 ||ctt.pt-particulares.mandalozz.com^
@@ -1693,7 +1716,37 @@
 ||fightline.us.intellitxt.com^
 ||file.gamefeat.net^
 ||file.ziyu.net^
+||fileamorphophalluslab.com^
+||fileasgardproxy.com^
+||filebisoncore.com^
+||filebragidata.com^
+||filecloaknet.com^
+||filedriftcore.com^
+||fileearwigpixel.com^
+||filefenrirvault.com^
+||filefreyaengine.com^
+||filegrainhub.com^
+||fileharvestcore.com^
+||fileheimdalcore.com^
+||fileheimdaldata.com^
+||fileheimdalsync.com^
+||fileheimdalvault.com^
+||filehibiscuszone.com^
+||filehorustech.com^
+||fileidunbackup.com^
+||filejadechai.com^
+||filejadecore.com^
+||filejasminebridge.com^
+||filelokistorage.com^
 ||files.ukr.net.ssl2.in^
+||filethorflow.com^
+||filethorvault.com^
+||fileumbraworks.com^
+||filevalhallabyte.com^
+||filevalhallaproxy.com^
+||filevalhallastack.com^
+||filevalhallasync.com^
+||filevidarhost.com^
 ||filmthreat.us.intellitxt.com^
 ||fin.adbureau.net^
 ||finance-offer.com^
@@ -1836,6 +1889,7 @@
 ||go.rightdailyfeed.com^
 ||go.spaceshipads.com^
 ||goal.us.intellitxt.com^
+||godotenv.com^
 ||goku.brightcove.com^
 ||gommoneusato.it^
 ||gondesss.albarikfabric.com^
@@ -1902,7 +1956,6 @@
 ||hiphoprx.us.intellitxt.com^
 ||hippo.adultadworld.com^
 ||hiq.fotolog.com^
-||hirtop.in^
 ||hit.8digits.com^
 ||hit.reference-sexe.com^
 ||hit2.hotlog.ru^
@@ -1972,7 +2025,6 @@
 ||id11938.luxup.ru^
 ||id451295.com^
 ||id5576.al21.luxup.ru^
-||idecoideas.com^
 ||idontlikeyouinthatway.us.intellitxt.com^
 ||ieee.adbureau.net^
 ||iesb.us.intellitxt.com^
@@ -2382,7 +2434,6 @@
 ||macworld.uk.intellitxt.com^
 ||mad.uk.intellitxt.com^
 ||magento01.datatrics.com^
-||magyarnep.me^
 ||mahalowood.com^
 ||mail.domsearch.net^
 ||mailcheckisp.biz^
@@ -2697,6 +2748,7 @@
 ||opr.adx.opera.com^
 ||optag.searchteria.co.jp^
 ||or.5.p2l.info^
+||orange-dragonfly.staticdomains.app^
 ||orderadipex.findmenow.info^
 ||ordie.adbureau.net^
 ||orowy.comfortykive.xyz^
@@ -3250,7 +3302,6 @@
 ||sports.ign.us.intellitxt.com^
 ||sports.rightpundits.us.intellitxt.com^
 ||sportscarillustrated.us.intellitxt.com^
-||sportscatchup.com^
 ||spot-01.trackingpro.pro^
 ||sprintusers.us.intellitxt.com^
 ||sr.i2i.jp^
@@ -3601,6 +3652,7 @@
 ||ultracet.1.p2l.info^
 ||ultram.1.p2l.info^
 ||umamistreet.analytics.qlook.net^
+||umbreldesktop.co^
 ||umgpjdlllhl.ru^
 ||unimed.oewabox.at^
 ||unitdotto.club^
@@ -3727,6 +3779,7 @@
 ||wildcard.aaxads.com.edgekey.net^
 ||wildcard.applovin.com.edgekey.net^
 ||wincert.us.intellitxt.com^
+||windiskwriter.com^
 ||windowsbbs.us.intellitxt.com^
 ||winmatrix.us.intellitxt.com^
 ||wiregirl.us.intellitxt.com^
@@ -4520,7 +4573,6 @@
 ||www.applicationwiki.com^
 ||www.appliedsemantics.com^
 ||www.apps.id.net^
-||www.apteline.ecipo.life^
 ||www.aptracking1.com^
 ||www.aptrafficnetwork.com^
 ||www.aqtreno.shop^
@@ -5425,7 +5477,6 @@
 ||www.easy2date.net^
 ||www.easybloomshop.shop^
 ||www.easycounter.com^
-||www.easygoingmarket.shop^
 ||www.easymetal.it^
 ||www.eazysports.online^
 ||www.ebayadservices.com^
@@ -5438,7 +5489,6 @@
 ||www.ecgoexfe.shop^
 ||www.echininsel.store^
 ||www.echiurojjidgunnel.info^
-||www.ecipo.life^
 ||www.ecoledessciences.com^
 ||www.ecvk5p.odcinek86.forum^
 ||www.edacrunilyqu.info^
@@ -6359,6 +6409,7 @@
 ||www.idealtits.net^
 ||www.ideas.com.uy^
 ||www.ideawheel.com^
+||www.idecoideas.com^
 ||www.idirect.com^
 ||www.idkom.com^
 ||www.ido3.com^
