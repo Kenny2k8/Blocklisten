@@ -10,10 +10,11 @@ Pi-hole bekommt die volle Fassung. Technitium und AdGuard bekommen nur Themen mi
 
 Volle Hosts-Fassung. Pi-hole sperrt nur den eingetragenen Namen.
 
-Es sind 52 Adressen.
+Es sind 53 Adressen.
 
 ```
-https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/malware.txt
+https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/malware-1.txt
+https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/malware-2.txt
 https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/phishing-01.txt
 https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/phishing-02.txt
 https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/phishing-03.txt
@@ -72,7 +73,8 @@ https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/stan
 Schadsoftware, Stalkerware und Cryptojacking.
 
 ```
-https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/malware.txt
+https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/malware-1.txt
+https://raw.githubusercontent.com/Kenny2k8/Blocklisten/master/listen/pihole/malware-2.txt
 ```
 
 ### Pi-hole: Phishing
