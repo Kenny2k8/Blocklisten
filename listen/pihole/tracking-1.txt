@@ -13,7 +13,7 @@
 # https://github.com/AdguardTeam/cname-trackers
 # https://github.com/FadeMind/hosts.extras
 # Teil: 1 von 2
-# Domains in dieser Datei: 997.115
+# Domains in dieser Datei: 997.102
 0.0.0.0 0--0.ml
 0.0.0.0 0--skitch--0.tt.omtrdc.net
 0.0.0.0 0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com
@@ -122947,7 +122947,6 @@
 0.0.0.0 anydeskdownload.icu
 0.0.0.0 anydeskinvestingo.com
 0.0.0.0 anydeskkapdo.info
-0.0.0.0 anydeskofferblackfriday.com
 0.0.0.0 anydeskos.com
 0.0.0.0 anydeskremote.shop
 0.0.0.0 anydeskremote1.websiteseguro.com
@@ -215585,7 +215584,6 @@
 0.0.0.0 cdn-ww.adikteev.com
 0.0.0.0 cdn-x.omniconvert.com
 0.0.0.0 cdn-xinghuatupian-cdn.com
-0.0.0.0 cdn-xxx.yieldlove.com
 0.0.0.0 cdn-yjp.taboola.com
 0.0.0.0 cdn-za.geo.tt.omtrdc.net
 0.0.0.0 cdn.00-assets.net.daraz.com
@@ -339465,7 +339463,6 @@
 0.0.0.0 easyrawhideip.amazonservicesllc.tt.omtrdc.net
 0.0.0.0 easyredirectorhideip.bbraunmelsungenag.tt.omtrdc.net
 0.0.0.0 easyreg.com
-0.0.0.0 easyrentbyowner.com
 0.0.0.0 easyrest.focusit.pe
 0.0.0.0 easyride.tt.omtrdc.net
 0.0.0.0 easyrtr.com
@@ -364534,7 +364531,6 @@
 0.0.0.0 esko.corbus.com
 0.0.0.0 esko7.cf
 0.0.0.0 eskoidumkpqwgts.xyz
-0.0.0.0 eskortlar.biz
 0.0.0.0 eskowg.xyz
 0.0.0.0 esl-77knives.space
 0.0.0.0 esl-give.com
@@ -639525,7 +639521,6 @@
 0.0.0.0 microsoftonlinr.com
 0.0.0.0 microsoftonlinu.com
 0.0.0.0 microsoftonllne.co.uk
-0.0.0.0 microsoftonlne.com
 0.0.0.0 microsoftpavilion.duckdns.org
 0.0.0.0 microsoftpods.com
 0.0.0.0 microsoftq-886ef884f3294f81a8e09ad83c63aa6b.at
@@ -684771,7 +684766,6 @@
 0.0.0.0 neflixonline.com
 0.0.0.0 neflx1093-lgnacnt.dnset.com
 0.0.0.0 neforts-xyz.preview-domain.com
-0.0.0.0 nefosferta.com
 0.0.0.0 nefraommyr.top
 0.0.0.0 nefrittobas.site
 0.0.0.0 neft-pl.web.app
@@ -738824,7 +738818,6 @@
 0.0.0.0 passyourlicence.com
 0.0.0.0 passzygw8vncsfovient.net.daraz.com
 0.0.0.0 past-date-attempt-uspost.dns-report.com
-0.0.0.0 pasta-rada.ch
 0.0.0.0 pasta.esfile.duapps.com
 0.0.0.0 pasta.zero.xyz
 0.0.0.0 pastablog.com
@@ -755223,7 +755216,6 @@
 0.0.0.0 poker-go.pxf.io
 0.0.0.0 poker-stage.advance.net
 0.0.0.0 poker-star-top-casino.net
-0.0.0.0 poker.advance.net
 0.0.0.0 poker.reddigital.sandbox.redventures.io
 0.0.0.0 poker.totalh.net
 0.0.0.0 poker.whizwhener.ru
@@ -780817,7 +780809,6 @@
 0.0.0.0 raisnacur.ml
 0.0.0.0 raison-sociale.com
 0.0.0.0 raiss.voluumtrk.com
-0.0.0.0 raitanori.xyz
 0.0.0.0 raiu68bf.emltrk.com
 0.0.0.0 raivel.pt
 0.0.0.0 raiz.estilorarojoias.com.br
@@ -857557,7 +857548,6 @@
 0.0.0.0 sonioubemeal.com
 0.0.0.0 sonitrol.indexexchange.com
 0.0.0.0 soniviz.com
-0.0.0.0 soniyamona.xyz
 0.0.0.0 sonja.clickfunnels.com
 0.0.0.0 sonjamont.hldns.ru
 0.0.0.0 sonjapuetz.clickfunnels.com
@@ -886007,7 +885997,6 @@
 0.0.0.0 stepup.confidentmotherhoodbd.com
 0.0.0.0 stepup.dhakarhaat.com
 0.0.0.0 stepup.sohojghor.com
-0.0.0.0 stepupnetworks.com
 0.0.0.0 stepvanrepair.com
 0.0.0.0 stepvanrevolution.com
 0.0.0.0 stepwisevideo.com
@@ -933542,7 +933531,6 @@
 0.0.0.0 trebelmusic-d.openx.net
 0.0.0.0 trebeshina.com
 0.0.0.0 trebghoru.com
-0.0.0.0 trebingview.com
 0.0.0.0 treble-bilge.000webhostapp.com
 0.0.0.0 treble.crsspxl.com
 0.0.0.0 treblehook.tt.omtrdc.net
@@ -954664,7 +954652,6 @@
 0.0.0.0 upload-ue1.pardot.com
 0.0.0.0 upload-uploads.cl.bellsouth.net.daraz.com
 0.0.0.0 upload-webim.c.ns.emailvision.net.daraz.com
-0.0.0.0 upload-wefiles.com
 0.0.0.0 upload.1p.bugsnag.appstore.a2z.com
 0.0.0.0 upload.360safe.com
 0.0.0.0 upload.aca.bugsnag.appstore.a2z.com

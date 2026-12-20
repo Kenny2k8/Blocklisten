@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 6 von 9
-# Domains in dieser Datei: 999.920
+# Domains in dieser Datei: 999.910
 0.0.0.0 mobilepornx.blogspot.pe
 0.0.0.0 mobilepornx.blogspot.pt
 0.0.0.0 mobilepornx.blogspot.qa
@@ -121389,7 +121389,6 @@
 0.0.0.0 myhentai2.blogspot.com
 0.0.0.0 myhentaiacademia.com
 0.0.0.0 myhentaicams.com
-0.0.0.0 myhentaicomics.com
 0.0.0.0 myhentaicomics.us
 0.0.0.0 myhentaicomics.xxx
 0.0.0.0 myhentaicomixxx.blogspot.com
@@ -232417,7 +232416,6 @@
 0.0.0.0 neue-casinos-online.colmooc.eu
 0.0.0.0 neue-casinos-online.com
 0.0.0.0 neue-casinos-online.de
-0.0.0.0 neue-casinos-online.net
 0.0.0.0 neue-casinos-online.space
 0.0.0.0 neue-casinos-play.best
 0.0.0.0 neue-casinos-play24.space
@@ -281061,7 +281059,6 @@
 0.0.0.0 ninecasino2.pt
 0.0.0.0 ninecasino2.uk
 0.0.0.0 ninecasino22go.com
-0.0.0.0 ninecasino24.fr
 0.0.0.0 ninecasino24.it
 0.0.0.0 ninecasino24.online
 0.0.0.0 ninecasino27.com
@@ -483256,7 +483253,6 @@
 0.0.0.0 onlinecasinomentor.org
 0.0.0.0 onlinecasinomet-crypto-com-de.pages.dev
 0.0.0.0 onlinecasinomet-crypto.com.de
-0.0.0.0 onlinecasinomet-paypal.com.de
 0.0.0.0 onlinecasinometapplepay-nl.pages.dev
 0.0.0.0 onlinecasinometaverse.com
 0.0.0.0 onlinecasinometbankoverschrijving-co-nl.pages.dev
@@ -599275,7 +599271,6 @@
 0.0.0.0 pasacasino.cam
 0.0.0.0 pasacasino.casino
 0.0.0.0 pasacasino.cc
-0.0.0.0 pasacasino.center
 0.0.0.0 pasacasino.cfd
 0.0.0.0 pasacasino.click
 0.0.0.0 pasacasino.co
@@ -612952,7 +612947,6 @@
 0.0.0.0 paypal-casino-cz.cz
 0.0.0.0 paypal-casino-de-mobile-2026.pages.dev
 0.0.0.0 paypal-casino-de.com
-0.0.0.0 paypal-casino-fr-com.pages.dev
 0.0.0.0 paypal-casino-liste.de
 0.0.0.0 paypal-casino-nederland.com
 0.0.0.0 paypal-casino-nl-com.pages.dev
@@ -615188,7 +615182,6 @@
 0.0.0.0 paypalcasino.de
 0.0.0.0 paypalcasino.dk
 0.0.0.0 paypalcasino.es
-0.0.0.0 paypalcasino.eu
 0.0.0.0 paypalcasino.fi
 0.0.0.0 paypalcasino.fr
 0.0.0.0 paypalcasino.gr
@@ -615208,7 +615201,6 @@
 0.0.0.0 paypalcasino.sk
 0.0.0.0 paypalcasino.ukgambling.org
 0.0.0.0 paypalcasino.us.com
-0.0.0.0 paypalcasino.xyz
 0.0.0.0 paypalcasino24.de
 0.0.0.0 paypalcasinoalternativen.com.de
 0.0.0.0 paypalcasinoaustralia.com
@@ -687950,7 +687942,6 @@
 0.0.0.0 physics.uctm.edu
 0.0.0.0 physicsarticles.info
 0.0.0.0 physicsbeckons.com
-0.0.0.0 physicsbyfiziks.org
 0.0.0.0 physicscafe.com.sg
 0.0.0.0 physicsex.com
 0.0.0.0 physicsex.direct.quickconnect.cn
@@ -842316,7 +842307,6 @@
 0.0.0.0 pokersitesusaplayers.com
 0.0.0.0 pokersitesusaplayers.net
 0.0.0.0 pokersitesusplayers.com
-0.0.0.0 pokersiteswithpaypal.wrexhamcameras.com
 0.0.0.0 pokersitetraffic.com
 0.0.0.0 pokersiteusa.com
 0.0.0.0 pokersiteworld.com

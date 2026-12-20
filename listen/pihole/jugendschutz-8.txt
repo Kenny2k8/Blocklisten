@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 8 von 9
-# Domains in dieser Datei: 999.906
+# Domains in dieser Datei: 999.896
 0.0.0.0 site-de-rencontre-pute.blogspot.fr
 0.0.0.0 site-de-rencontre-pute.blogspot.gr
 0.0.0.0 site-de-rencontre-pute.blogspot.hk
@@ -45947,7 +45947,6 @@
 0.0.0.0 slotsense.zebrademo.app
 0.0.0.0 slotsensei.com
 0.0.0.0 slotsenses.ai
-0.0.0.0 slotsensi138.com
 0.0.0.0 slotsensi138.org
 0.0.0.0 slotsensitoto.site
 0.0.0.0 slotsensus.com
@@ -46974,7 +46973,6 @@
 0.0.0.0 slotsfp.xyz
 0.0.0.0 slotsfr.apps-play.store
 0.0.0.0 slotsfr.bestcazino.fun
-0.0.0.0 slotsfr.fr
 0.0.0.0 slotsfr.grandstavka.site
 0.0.0.0 slotsfr.install-apps.net
 0.0.0.0 slotsfr.onlinerealmoneytopgame.xyz
@@ -64659,7 +64657,6 @@
 0.0.0.0 slotycasino.de
 0.0.0.0 slotycasino.es
 0.0.0.0 slotycasino.fi
-0.0.0.0 slotycasino.fr
 0.0.0.0 slotycasino.it
 0.0.0.0 slotycasino.it.com
 0.0.0.0 slotycasino.kr
@@ -80842,7 +80839,6 @@
 0.0.0.0 smashcasinofra.com
 0.0.0.0 smashcasinofrance-fr.pages.dev
 0.0.0.0 smashcasinofrance.com
-0.0.0.0 smashcasinofrance.fr
 0.0.0.0 smashcasinofrance.net
 0.0.0.0 smashcasinogb-28d2fe.pages.dev
 0.0.0.0 smashcasinogb.co.uk
@@ -179591,7 +179587,6 @@
 0.0.0.0 splitcardpoker.com
 0.0.0.0 splitcasino.com
 0.0.0.0 splitcasino.de
-0.0.0.0 splitcasino.fr
 0.0.0.0 splitcasino.live
 0.0.0.0 splitcasinocroatia-com.pages.dev
 0.0.0.0 splitcasinocroatia.com
@@ -382743,7 +382738,6 @@
 0.0.0.0 technofilter.com.ua
 0.0.0.0 technofizi.net
 0.0.0.0 technofux.de
-0.0.0.0 technogamma.ru
 0.0.0.0 technogayan.com
 0.0.0.0 technogeek.website
 0.0.0.0 technogo.info
@@ -709512,7 +709506,6 @@
 0.0.0.0 twincasinoenligne-fr.com
 0.0.0.0 twincasinoenligne-fr.pages.dev
 0.0.0.0 twincasinoenligne.com
-0.0.0.0 twincasinoenligne.fr
 0.0.0.0 twincasinoenligne.net
 0.0.0.0 twincasinoenligne.pages.dev
 0.0.0.0 twincasinoespana.es
@@ -761334,7 +761327,6 @@
 0.0.0.0 uniquecasino1.com
 0.0.0.0 uniquecasino1.de
 0.0.0.0 uniquecasino1.es
-0.0.0.0 uniquecasino1.fr
 0.0.0.0 uniquecasino1.net
 0.0.0.0 uniquecasino1.nl
 0.0.0.0 uniquecasino1.org
@@ -838352,7 +838344,6 @@
 0.0.0.0 vegaspluscasinos-uk.com
 0.0.0.0 vegaspluscasinos.com
 0.0.0.0 vegaspluscasinos.es
-0.0.0.0 vegaspluscasinos.fr
 0.0.0.0 vegaspluscasinos.net
 0.0.0.0 vegaspluscasinos.org
 0.0.0.0 vegaspluscasinos.uk
@@ -968903,7 +968894,6 @@
 0.0.0.0 vulcancasino.download
 0.0.0.0 vulcancasino.email
 0.0.0.0 vulcancasino.faith
-0.0.0.0 vulcancasino.fr
 0.0.0.0 vulcancasino.fun
 0.0.0.0 vulcancasino.futbol
 0.0.0.0 vulcancasino.gr.com

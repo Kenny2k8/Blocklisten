@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 6 von 33
-# Domains in dieser Datei: 999.994
+# Domains in dieser Datei: 999.989
 0.0.0.0 volksbank-erft.de.anquan
 0.0.0.0 volksbank-erft.de.anz
 0.0.0.0 volksbank-erft.de.ao
@@ -930000,7 +930000,6 @@
 0.0.0.0 whatsappdownloadapkforapple.com.ph
 0.0.0.0 whatsappe.com
 0.0.0.0 whatsappf.com
-0.0.0.0 whatsappfreewhatsapp.blogspot.com
 0.0.0.0 whatsappg.com
 0.0.0.0 whatsapph.com
 0.0.0.0 whatsappi.com
@@ -938834,12 +938833,10 @@
 0.0.0.0 workforamazonfulfillment.ph
 0.0.0.0 workforappletv.net
 0.0.0.0 workforindappletv.shop
-0.0.0.0 workfutureadidas.info
 0.0.0.0 working-salmon-oqx479in-dprnljub9fx2.edgeone.dev
 0.0.0.0 workinginamazon.ph
 0.0.0.0 workinxamazon.com
 0.0.0.0 workmailamazon.ph
-0.0.0.0 worknextadidas.online
 0.0.0.0 workoutapple.com
 0.0.0.0 workpineapple.com
 0.0.0.0 workspaceamazon.ph
@@ -938851,7 +938848,6 @@
 0.0.0.0 workswithapplehomekitapp.com
 0.0.0.0 workswithappleshomekit.com
 0.0.0.0 workwellbypineapple.com
-0.0.0.0 workwithadidas.info
 0.0.0.0 worlbpress.com
 0.0.0.0 world-amazon.net
 0.0.0.0 world-amazon.ph
@@ -947279,7 +947275,6 @@
 0.0.0.0 www.scarpaspolska.com
 0.0.0.0 www.scforum.jp
 0.0.0.0 www.scissoron.com
-0.0.0.0 www.scufferpolskas.com
 0.0.0.0 www.scuffershoodiepoland.com
 0.0.0.0 www.sdajkfhasjk.shop
 0.0.0.0 www.sdjhwieiok.shop

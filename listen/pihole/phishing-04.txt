@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 4 von 33
-# Domains in dieser Datei: 999.996
+# Domains in dieser Datei: 999.987
 0.0.0.0 sparkasse-hagenherdecke.auspost
 0.0.0.0 sparkasse-hagenherdecke.author
 0.0.0.0 sparkasse-hagenherdecke.auto
@@ -839526,7 +839526,6 @@
 0.0.0.0 spk-vonrpommer.de
 0.0.0.0 spk-voorpmmern.de
 0.0.0.0 spk-voorpommern.de
-0.0.0.0 spk-vopommern.de
 0.0.0.0 spk-vopommerrn.de
 0.0.0.0 spk-vopommrern.de
 0.0.0.0 spk-vopomrmern.de
@@ -839598,7 +839597,6 @@
 0.0.0.0 spk-vorplmmern.de
 0.0.0.0 spk-vorplommern.de
 0.0.0.0 spk-vorpmmeorn.de
-0.0.0.0 spk-vorpmmern.de
 0.0.0.0 spk-vorpmmeron.de
 0.0.0.0 spk-vorpmmmern.de
 0.0.0.0 spk-vorpmmoern.de
@@ -839630,7 +839628,6 @@
 0.0.0.0 spk-vorpomeern.de
 0.0.0.0 spk-vorpomemrn.de
 0.0.0.0 spk-vorpomermn.de
-0.0.0.0 spk-vorpomern.de
 0.0.0.0 spk-vorpomiern.de
 0.0.0.0 spk-vorpomjern.de
 0.0.0.0 spk-vorpomjjrn.de
@@ -841169,7 +841166,6 @@
 0.0.0.0 spk-vorpommern.bing
 0.0.0.0 spk-vorpommern.bingo
 0.0.0.0 spk-vorpommern.bio
-0.0.0.0 spk-vorpommern.biz
 0.0.0.0 spk-vorpommern.bj
 0.0.0.0 spk-vorpommern.black
 0.0.0.0 spk-vorpommern.blackfriday
@@ -841298,7 +841294,6 @@
 0.0.0.0 spk-vorpommern.coffee
 0.0.0.0 spk-vorpommern.college
 0.0.0.0 spk-vorpommern.cologne
-0.0.0.0 spk-vorpommern.com
 0.0.0.0 spk-vorpommern.comcast
 0.0.0.0 spk-vorpommern.commbank
 0.0.0.0 spk-vorpommern.community
@@ -842752,7 +842747,6 @@
 0.0.0.0 spk-vorpommern.estate
 0.0.0.0 spk-vorpommern.et
 0.0.0.0 spk-vorpommern.etisalat
-0.0.0.0 spk-vorpommern.eu
 0.0.0.0 spk-vorpommern.eurovision
 0.0.0.0 spk-vorpommern.eus
 0.0.0.0 spk-vorpommern.events
@@ -842961,7 +842955,6 @@
 0.0.0.0 spk-vorpommern.inc
 0.0.0.0 spk-vorpommern.industries
 0.0.0.0 spk-vorpommern.infiniti
-0.0.0.0 spk-vorpommern.info
 0.0.0.0 spk-vorpommern.ing
 0.0.0.0 spk-vorpommern.ink
 0.0.0.0 spk-vorpommern.institute
@@ -843195,7 +843188,6 @@
 0.0.0.0 spk-vorpommern.nc
 0.0.0.0 spk-vorpommern.ne
 0.0.0.0 spk-vorpommern.nec
-0.0.0.0 spk-vorpommern.net
 0.0.0.0 spk-vorpommern.netbank
 0.0.0.0 spk-vorpommern.netflix
 0.0.0.0 spk-vorpommern.network
@@ -843251,7 +843243,6 @@
 0.0.0.0 spk-vorpommern.open
 0.0.0.0 spk-vorpommern.oracle
 0.0.0.0 spk-vorpommern.orange
-0.0.0.0 spk-vorpommern.org
 0.0.0.0 spk-vorpommern.organic
 0.0.0.0 spk-vorpommern.origins
 0.0.0.0 spk-vorpommern.osaka

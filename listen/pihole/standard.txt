@@ -2196,7 +2196,6 @@
 0.0.0.0 joblo.us.intellitxt.com
 0.0.0.0 joe.freelogs.com
 0.0.0.0 jonpoor.com
-0.0.0.0 joshan.fun
 0.0.0.0 jp-microsoft-store.com
 0.0.0.0 jp.api.share.mob.com
 0.0.0.0 jp.devs.data.mob.com
@@ -2263,7 +2262,6 @@
 0.0.0.0 kissingsuzykolber.us.intellitxt.com
 0.0.0.0 kittygfs.cc
 0.0.0.0 klikk.linkpulse.com
-0.0.0.0 kliniksam.com
 0.0.0.0 klowns4phun.com
 0.0.0.0 knac.us.intellitxt.com
 0.0.0.0 komachi.yomiuri.co.jp
@@ -2945,7 +2943,6 @@
 0.0.0.0 r.refinedads.com
 0.0.0.0 r1.zedo.com
 0.0.0.0 rainbow.topbucks.com
-0.0.0.0 rakuprop.net
 0.0.0.0 rankc1.apserver.net
 0.0.0.0 rankmytattoos.us.intellitxt.com
 0.0.0.0 rata.ero-advertising.com
@@ -3231,7 +3228,6 @@
 0.0.0.0 skelaxin.3.p2l.info
 0.0.0.0 skelaxin.4.p2l.info
 0.0.0.0 skin-care.1.p2l.info
-0.0.0.0 slack-app.net
 0.0.0.0 sleep-aids.1.p2l.info
 0.0.0.0 smart-ad.sakura.ne.jp
 0.0.0.0 smart.synergy-e.com
@@ -9303,3 +9299,4 @@
 0.0.0.0 9.jump.shinyalto.pro
 0.0.0.0 9.lift.openhorse.me
 0.0.0.0 b.pub.network
+0.0.0.0 socrepes.shop

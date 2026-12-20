@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 1 von 9
-# Domains in dieser Datei: 999.924
+# Domains in dieser Datei: 999.917
 0.0.0.0 0------------0-------------0.0n-line.biz
 0.0.0.0 0------------0-------------0.0n-line.info
 0.0.0.0 0------------0-------------0.123erp.net
@@ -70606,7 +70606,6 @@
 0.0.0.0 1winscasino.com.ve
 0.0.0.0 1winscasino.cz
 0.0.0.0 1winscasino.de
-0.0.0.0 1winscasino.fr
 0.0.0.0 1winscasino.fyi
 0.0.0.0 1winscasino.in
 0.0.0.0 1winscasino.lv
@@ -418826,7 +418825,6 @@
 0.0.0.0 agenciabasex.com
 0.0.0.0 agenciablancanieves.com
 0.0.0.0 agenciablou.cl
-0.0.0.0 agenciaborges.com.br
 0.0.0.0 agenciabrasil.online
 0.0.0.0 agenciacasablanca.cl
 0.0.0.0 agenciacimark.com
@@ -650032,7 +650030,6 @@
 0.0.0.0 aphroditecasino1771404686.zendesk.com
 0.0.0.0 aphroditecasino2.com
 0.0.0.0 aphroditecasino24.com
-0.0.0.0 aphroditecasino24.fr
 0.0.0.0 aphroditecasino7.com
 0.0.0.0 aphroditecasino777.com
 0.0.0.0 aphroditecasino777.fr
@@ -650111,7 +650108,6 @@
 0.0.0.0 aphroditecasinos.bet
 0.0.0.0 aphroditecasinos.co.nl
 0.0.0.0 aphroditecasinos.com
-0.0.0.0 aphroditecasinos.fr
 0.0.0.0 aphroditecasinos.gr
 0.0.0.0 aphroditecasinos.net
 0.0.0.0 aphroditecasinos.org
@@ -781658,7 +781654,6 @@
 0.0.0.0 aus-wynscasino.com
 0.0.0.0 aus-yabbycasino.com
 0.0.0.0 aus-zoome-casino.com
-0.0.0.0 aus-zoomecasino-com.pages.dev
 0.0.0.0 aus-zoomecasino.com
 0.0.0.0 aus.casino
 0.0.0.0 aus.laola1.tv
@@ -877248,7 +877243,6 @@
 0.0.0.0 banzaicasino.de.com
 0.0.0.0 banzaicasino.ec
 0.0.0.0 banzaicasino.eu
-0.0.0.0 banzaicasino.fr
 0.0.0.0 banzaicasino.info
 0.0.0.0 banzaicasino.jetzt
 0.0.0.0 banzaicasino.kz
@@ -921549,7 +921543,6 @@
 0.0.0.0 bdsm.saharadigitals.com
 0.0.0.0 bdsm.sanibrothers.com
 0.0.0.0 bdsm.saret.tk
-0.0.0.0 bdsm.savagebr.com
 0.0.0.0 bdsm.schindler-service.de
 0.0.0.0 bdsm.school
 0.0.0.0 bdsm.se

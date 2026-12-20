@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 2 von 33
-# Domains in dieser Datei: 999.918
+# Domains in dieser Datei: 999.914
 0.0.0.0 kreissparkasse-duesseldorf.de.tires
 0.0.0.0 kreissparkasse-duesseldorf.de.tirol
 0.0.0.0 kreissparkasse-duesseldorf.de.tj
@@ -437569,7 +437569,6 @@
 0.0.0.0 necva.com
 0.0.0.0 ned1amarkt.de
 0.0.0.0 ned1anarkt.de
-0.0.0.0 neda-facebook.blogspot.com
 0.0.0.0 nedcbehgbnotexists876543654321notexistsnotexistszclquamazon.com.deni.do
 0.0.0.0 nedcbxbtjy08698amazonaf-45bb-a6ee-e0c7fc93dc87.kennelstudio.com
 0.0.0.0 nedeva.com
@@ -448485,7 +448484,6 @@
 0.0.0.0 nmbs.de
 0.0.0.0 nmc-host24.de
 0.0.0.0 nmcxeskgfihgfalgfehgfedcba87698amazonaf-45bb-a6ee-e0c7fc93dc87.kennelstudio.com
-0.0.0.0 nmd-adidas.info
 0.0.0.0 nmdadidasshoes.in.net
 0.0.0.0 nmdadidasshoes.us.com
 0.0.0.0 nmdcbedcnotexists5436583254321notexistsnotexistszclquamazon.com.deni.do
@@ -472314,7 +472312,6 @@
 0.0.0.0 nuon-fruu.ch
 0.0.0.0 nuordtheringer-volksbank.de
 0.0.0.0 nuovamazon.com
-0.0.0.0 nuoveadidasstore.org.ph
 0.0.0.0 nuovomondoapple.altervista.org
 0.0.0.0 nupkjihgjedcfedcbamazonaw8761backend.34-71-7dqciyvj.edu.doge-tools.dynip.online
 0.0.0.0 nupkjihkjehgjedh0fdcba87698amazonaf-45bb-a6ee-e0c7fc93dc87.kennelstudio.com
@@ -570214,7 +570211,6 @@
 0.0.0.0 pjapplequist.infprojects.fhsu.edu
 0.0.0.0 pjassistenciajuridica.digital
 0.0.0.0 pjatualizacaotopaz.digital
-0.0.0.0 pjatualizar.com
 0.0.0.0 pjb.ch
 0.0.0.0 pjbdirekt.com
 0.0.0.0 pjbiaclientes.digital

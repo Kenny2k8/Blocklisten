@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 3 von 9
-# Domains in dieser Datei: 999.930
+# Domains in dieser Datei: 999.924
 0.0.0.0 clubcindycupcakes.com
 0.0.0.0 clubcindystarfall.com
 0.0.0.0 clubclairedames.com
@@ -134493,7 +134493,6 @@
 0.0.0.0 cresusslots.shop
 0.0.0.0 cresusvipcasino.com
 0.0.0.0 cresuswin.casino
-0.0.0.0 cresvin.com
 0.0.0.0 creswellbets.net.ph
 0.0.0.0 cresynrussia.ru
 0.0.0.0 cretaadultedu.gr
@@ -392429,7 +392428,6 @@
 0.0.0.0 dewacasino338.sepuluuh.co.uk
 0.0.0.0 dewacasino388-05082026.pages.dev
 0.0.0.0 dewacasino388-info.pages.dev
-0.0.0.0 dewacasino388.co
 0.0.0.0 dewacasino388.com
 0.0.0.0 dewacasino388.com.ph
 0.0.0.0 dewacasino388.net
@@ -571096,7 +571094,6 @@
 0.0.0.0 eagertop.tumblr.com
 0.0.0.0 eagesexm.rest
 0.0.0.0 eagfu.blogspot.com
-0.0.0.0 eaggdbhz.club
 0.0.0.0 eagilfinancialgroup.com
 0.0.0.0 eagiqqslutnfcihkxxa.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 eagirls.com
@@ -607558,7 +607555,6 @@
 0.0.0.0 eidgayklcluoiezzoni.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 eidjimwjgveksbkf-dot-millinium.ey.r.appspot.com
 0.0.0.0 eidos.org
-0.0.0.0 eidoss.mx
 0.0.0.0 eidrien-sun.tumblr.com
 0.0.0.0 eidvvgatnksrtdu.ru
 0.0.0.0 eie.casino
@@ -630715,7 +630711,6 @@
 0.0.0.0 elitecasino.si
 0.0.0.0 elitecasino.site
 0.0.0.0 elitecasino.sk
-0.0.0.0 elitecasino.top
 0.0.0.0 elitecasino.uk
 0.0.0.0 elitecasino.xyz
 0.0.0.0 elitecasino1-com.pages.dev
@@ -954810,7 +954805,6 @@
 0.0.0.0 filebets.com
 0.0.0.0 filebets.xyz
 0.0.0.0 filebin.ca
-0.0.0.0 filebin.net
 0.0.0.0 fileboard.live
 0.0.0.0 filebomber.tk
 0.0.0.0 fileboomporn.com

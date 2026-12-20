@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 4 von 9
-# Domains in dieser Datei: 999.915
+# Domains in dieser Datei: 999.906
 0.0.0.0 flirta.wetplatecollodion.com
 0.0.0.0 flirta.xyz
 0.0.0.0 flirta247.com
@@ -29288,7 +29288,6 @@
 0.0.0.0 fomazcampicbets.com
 0.0.0.0 fomdidbdbf.com
 0.0.0.0 fomeksx.com
-0.0.0.0 fomema.org
 0.0.0.0 fomfzwdypdrtqfbxjwslwzkvuwfgxhfgdrjq-dot-cryptic-now-290917.ey.r.appspot.com
 0.0.0.0 fomgoobllihidcf.ru
 0.0.0.0 fomgqmsexch2k13.elegant.ca
@@ -512776,7 +512775,6 @@
 0.0.0.0 godzcasinoespana.es
 0.0.0.0 godzcasinoexpert.world
 0.0.0.0 godzcasinofr.com
-0.0.0.0 godzcasinofr.fr
 0.0.0.0 godzcasinofr.net
 0.0.0.0 godzcasinofrance.com
 0.0.0.0 godzcasinogodz.at
@@ -521071,7 +521069,6 @@
 0.0.0.0 goldenguncasino.de
 0.0.0.0 goldenguncasino.es
 0.0.0.0 goldenguncasino.fi
-0.0.0.0 goldenguncasino.fr
 0.0.0.0 goldenguncasino.gr
 0.0.0.0 goldenguncasino.it
 0.0.0.0 goldenguncasino.net
@@ -555180,7 +555177,6 @@
 0.0.0.0 grandbet88-slots.pro
 0.0.0.0 grandbet88.casino
 0.0.0.0 grandbet88slots.com
-0.0.0.0 grandbetcasino.fr
 0.0.0.0 grandbets.com
 0.0.0.0 grandbets.comment.quest
 0.0.0.0 grandbets.getmyreview.shop
@@ -558817,7 +558813,6 @@
 0.0.0.0 grandzcasino.online
 0.0.0.0 grandzcasino.uy
 0.0.0.0 grandzcasino1.com
-0.0.0.0 grandzcasino1.fr
 0.0.0.0 grandzcasinofr.shop
 0.0.0.0 grandzcasinohotel.com
 0.0.0.0 grandzcasinologin.com
@@ -563036,7 +563031,6 @@
 0.0.0.0 gransinocasino.eu
 0.0.0.0 gransinocasino.eu.com
 0.0.0.0 gransinocasino.fi
-0.0.0.0 gransinocasino.fr
 0.0.0.0 gransinocasino.fyi
 0.0.0.0 gransinocasino.games
 0.0.0.0 gransinocasino.gb.net
@@ -597491,7 +597485,6 @@
 0.0.0.0 gtbetscasifreespins.click
 0.0.0.0 gtbetscasino-nl.pages.dev
 0.0.0.0 gtbetscasino.co.nl
-0.0.0.0 gtbetscasino.fr
 0.0.0.0 gtbetscasino.live
 0.0.0.0 gtbetscasino.nl
 0.0.0.0 gtbetscasino.org
@@ -907919,7 +907912,6 @@
 0.0.0.0 hunnyplaycasino.com
 0.0.0.0 hunnyplaycasino.com.pl
 0.0.0.0 hunnyplaycasino.de
-0.0.0.0 hunnyplaycasino.fr
 0.0.0.0 hunnyplaycasino.gr
 0.0.0.0 hunnyplaycasino.kiwi
 0.0.0.0 hunnyplaycasino.lol
@@ -968954,7 +968946,6 @@
 0.0.0.0 imperialcasino.com.tr
 0.0.0.0 imperialcasino.de
 0.0.0.0 imperialcasino.eu
-0.0.0.0 imperialcasino.fr
 0.0.0.0 imperialcasino.live
 0.0.0.0 imperialcasino.mx
 0.0.0.0 imperialcasino.online

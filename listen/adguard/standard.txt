@@ -2226,7 +2226,6 @@
 ||joblo.us.intellitxt.com^
 ||joe.freelogs.com^
 ||jonpoor.com^
-||joshan.fun^
 ||jp-microsoft-store.com^
 ||jp.api.share.mob.com^
 ||jp.devs.data.mob.com^
@@ -2293,7 +2292,6 @@
 ||kissingsuzykolber.us.intellitxt.com^
 ||kittygfs.cc^
 ||klikk.linkpulse.com^
-||kliniksam.com^
 ||klowns4phun.com^
 ||knac.us.intellitxt.com^
 ||komachi.yomiuri.co.jp^
@@ -2969,7 +2967,6 @@
 ||r.refinedads.com^
 ||r1.zedo.com^
 ||rainbow.topbucks.com^
-||rakuprop.net^
 ||rankc1.apserver.net^
 ||rankmytattoos.us.intellitxt.com^
 ||rata.ero-advertising.com^
@@ -3250,7 +3247,6 @@
 ||skelaxin.3.p2l.info^
 ||skelaxin.4.p2l.info^
 ||skin-care.1.p2l.info^
-||slack-app.net^
 ||sleep-aids.1.p2l.info^
 ||smart-ad.sakura.ne.jp^
 ||smart.synergy-e.com^
@@ -3268,6 +3264,7 @@
 ||socialanxietysupport.us.intellitxt.com^
 ||socialitelife.us.intellitxt.com^
 ||sociallitelife.tags.crwdcntrl.net^
+||socrepes.shop^
 ||sofaglobal.best^
 ||sofia.whatcaniseeinkiev.info^
 ||soft32.us.intellitxt.com^

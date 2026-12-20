@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 7 von 9
-# Domains in dieser Datei: 999.912
+# Domains in dieser Datei: 999.902
 0.0.0.0 pornpicsdaily.blogspot.se
 0.0.0.0 pornpicsdaily.blogspot.sg
 0.0.0.0 pornpicsdaily.blogspot.si
@@ -89279,7 +89279,6 @@
 0.0.0.0 prismcasino.de
 0.0.0.0 prismcasino.de.com
 0.0.0.0 prismcasino.es
-0.0.0.0 prismcasino.fr
 0.0.0.0 prismcasino.hu.net
 0.0.0.0 prismcasino.in
 0.0.0.0 prismcasino.info
@@ -133366,7 +133365,6 @@
 0.0.0.0 psyahoo.weebly.com
 0.0.0.0 psyarawtqmlsynk.com
 0.0.0.0 psyazhd.cn
-0.0.0.0 psyberhawk.com
 0.0.0.0 psybermagic.com
 0.0.0.0 psyberporn.com
 0.0.0.0 psyberxxx.com
@@ -150066,7 +150064,6 @@
 0.0.0.0 purecasino1-uk.pages.dev
 0.0.0.0 purecasino1.com
 0.0.0.0 purecasino1.de
-0.0.0.0 purecasino1.fr
 0.0.0.0 purecasino1.net
 0.0.0.0 purecasino1.org
 0.0.0.0 purecasino1.org.uk
@@ -189348,7 +189345,6 @@
 0.0.0.0 quatrobet.casino
 0.0.0.0 quatrobetcasino.com
 0.0.0.0 quatrobetsportsbook.com
-0.0.0.0 quatrocanadacasino.com
 0.0.0.0 quatrocanadacasino.org
 0.0.0.0 quatrocasino-at.at
 0.0.0.0 quatrocasino-at.com
@@ -249488,7 +249484,6 @@
 0.0.0.0 real-money-online-casinos-australia.eu.com
 0.0.0.0 real-money-online-casinos.click
 0.0.0.0 real-money-online-casinos.it.com
-0.0.0.0 real-money-online-casinos.net
 0.0.0.0 real-money-paying-casino-games.shop
 0.0.0.0 real-money-payout-casino.shop
 0.0.0.0 real-money-penny-slots.pages.dev
@@ -357712,7 +357707,6 @@
 0.0.0.0 robocatcasino.eu.com
 0.0.0.0 robocatcasino.fi
 0.0.0.0 robocatcasino.fit
-0.0.0.0 robocatcasino.fr
 0.0.0.0 robocatcasino.gr
 0.0.0.0 robocatcasino.gr.com
 0.0.0.0 robocatcasino.help
@@ -362656,7 +362650,6 @@
 0.0.0.0 rockstarcasino.eu
 0.0.0.0 rockstarcasino.eu.com
 0.0.0.0 rockstarcasino.fi
-0.0.0.0 rockstarcasino.fr
 0.0.0.0 rockstarcasino.gr
 0.0.0.0 rockstarcasino.gr.com
 0.0.0.0 rockstarcasino.hu.net
@@ -388022,7 +388015,6 @@
 0.0.0.0 roxcasino.de.com
 0.0.0.0 roxcasino.ec
 0.0.0.0 roxcasino.es
-0.0.0.0 roxcasino.fr
 0.0.0.0 roxcasino.fun
 0.0.0.0 roxcasino.games
 0.0.0.0 roxcasino.gold
@@ -395737,7 +395729,6 @@
 0.0.0.0 royalscasino.co.com
 0.0.0.0 royalscasino.com
 0.0.0.0 royalscasino.de
-0.0.0.0 royalscasino.fr
 0.0.0.0 royalscasino.net
 0.0.0.0 royalscasino.online
 0.0.0.0 royalscasino.org
@@ -554485,7 +554476,6 @@
 0.0.0.0 sex-ag.ch
 0.0.0.0 sex-ag.com
 0.0.0.0 sex-ag.de
-0.0.0.0 sex-ag.mobi
 0.0.0.0 sex-again.biz
 0.0.0.0 sex-against-the-wall.tumblr.com
 0.0.0.0 sex-agent.com

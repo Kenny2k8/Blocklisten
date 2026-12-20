@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 1 von 33
-# Domains in dieser Datei: 999.452
+# Domains in dieser Datei: 999.430
 0.0.0.0 0-applepay.t-access.com
 0.0.0.0 0-lix-a8sbqnxt.d1cdej.top
 0.0.0.0 00-hole.net
@@ -34162,7 +34162,6 @@
 0.0.0.0 adidas-ponybuy-closet.sneakers2buy.com
 0.0.0.0 adidas-portal.datanoesis.gr
 0.0.0.0 adidas-predator-bola.benchmarkfactory.io
-0.0.0.0 adidas-pureboost-1.geco.com.hk
 0.0.0.0 adidas-qa.anchor.store
 0.0.0.0 adidas-respect-me.wingforum.de
 0.0.0.0 adidas-ru.com
@@ -34247,12 +34246,10 @@
 0.0.0.0 adidas.coupob.com
 0.0.0.0 adidas.cpo.in
 0.0.0.0 adidas.crud.pe
-0.0.0.0 adidas.crud.uz
 0.0.0.0 adidas.cvicte.sk
 0.0.0.0 adidas.deportivomarcial.com.ar.deportivoymarcial.com.ar
 0.0.0.0 adidas.dev-86c884xqj.hesh.tech
 0.0.0.0 adidas.dev-86c9t7npz.hesh.tech
-0.0.0.0 adidas.elilabord.be
 0.0.0.0 adidas.enquiz.io
 0.0.0.0 adidas.esklep-obuwniczy.pl
 0.0.0.0 adidas.eu.vg
@@ -34267,7 +34264,6 @@
 0.0.0.0 adidas.hyperproof.com
 0.0.0.0 adidas.hzc.io
 0.0.0.0 adidas.ibomma.cfd
-0.0.0.0 adidas.inventivabt.it
 0.0.0.0 adidas.invitationbysara.com
 0.0.0.0 adidas.j-soft.tech
 0.0.0.0 adidas.jam3.cloud.jam3.net
@@ -34471,7 +34467,6 @@
 0.0.0.0 adidasformsubmit.com.ph
 0.0.0.0 adidasforum.de
 0.0.0.0 adidasfussballschuhe.at
-0.0.0.0 adidasfuturepath.info
 0.0.0.0 adidasg.com
 0.0.0.0 adidasg.de
 0.0.0.0 adidasgarantibbva.ph
@@ -34494,8 +34489,6 @@
 0.0.0.0 adidashellas.mil.ph
 0.0.0.0 adidashellas.ngo.ph
 0.0.0.0 adidashermes.biz.ua
-0.0.0.0 adidashiringteam.info
-0.0.0.0 adidashiringteam.online
 0.0.0.0 adidashoian.com
 0.0.0.0 adidashsu.besthometreadmill.co.za
 0.0.0.0 adidashungaryeu.mil.ph
@@ -34591,10 +34584,8 @@
 0.0.0.0 adidasnescafe.biz.ua
 0.0.0.0 adidasnetflix.biz.ua
 0.0.0.0 adidasnew.mil.ph
-0.0.0.0 adidasnewjourney.online
 0.0.0.0 adidasnewzealand.mil.ph
 0.0.0.0 adidasnextgeneration.euroleaguebasketball.com
-0.0.0.0 adidasnextstep.info
 0.0.0.0 adidasnft.co.uk
 0.0.0.0 adidasnike.de.com
 0.0.0.0 adidasninhoconcours.nds.acquia-psi.com
@@ -34656,7 +34647,6 @@
 0.0.0.0 adidasperusac.ngo.ph
 0.0.0.0 adidaspidoras.lol
 0.0.0.0 adidaspodcast.com
-0.0.0.0 adidaspoker.net
 0.0.0.0 adidaspoland.hzc.io
 0.0.0.0 adidaspoland.mil.ph
 0.0.0.0 adidaspoland.ngo.ph
@@ -128510,7 +128500,6 @@
 0.0.0.0 apple-support.swifthelpdesk.expert
 0.0.0.0 apple-support.techvision.eu.cc
 0.0.0.0 apple-support.tengyunjiasu.com
-0.0.0.0 apple-support.today
 0.0.0.0 apple-support.tokyo
 0.0.0.0 apple-support.top.ipsw.online
 0.0.0.0 apple-support.uk
@@ -163846,7 +163835,6 @@
 0.0.0.0 appleinc.br.com
 0.0.0.0 appleinc.center
 0.0.0.0 appleinc.click
-0.0.0.0 appleinc.cn
 0.0.0.0 appleinc.co.in
 0.0.0.0 appleinc.com.in
 0.0.0.0 appleinc.com.tr
@@ -201613,7 +201601,6 @@
 0.0.0.0 asset2ucommerzbank.com.ph
 0.0.0.0 assetamazon.ph
 0.0.0.0 assetapple.ph
-0.0.0.0 assetmaplewood.com
 0.0.0.0 assets-amazon.pages.dev
 0.0.0.0 assets-amazonbookawar-boot.com.ph
 0.0.0.0 assets-apple.passes.me
@@ -398746,7 +398733,6 @@
 0.0.0.0 buildingcontrols.shop
 0.0.0.0 buildmyamazonbusiness.co.uk
 0.0.0.0 buildmyamazonbusiness.com
-0.0.0.0 buildtalentadidas.info
 0.0.0.0 buildwithamazon.com
 0.0.0.0 buildyourbrandsalesonamazon.com
 0.0.0.0 builla.at
@@ -431249,7 +431235,6 @@
 0.0.0.0 careers-amazon.ph
 0.0.0.0 careersatapple.com
 0.0.0.0 careersatapplehonda.com
-0.0.0.0 careerwayadidas.info
 0.0.0.0 carefix-apple.com
 0.0.0.0 careful-grapple.workers.dev
 0.0.0.0 careful-white-dfadnt0j-dplj590ib36p.edgeone.dev
@@ -663579,7 +663564,6 @@
 0.0.0.0 faceboolc.com
 0.0.0.0 faceboole.com
 0.0.0.0 faceboolik.com
-0.0.0.0 faceboolk.com
 0.0.0.0 faceboollc.com
 0.0.0.0 faceboollk.com
 0.0.0.0 faceboom.com
@@ -667449,7 +667433,6 @@
 0.0.0.0 finddevice-apple.com
 0.0.0.0 finddevices-apple.live
 0.0.0.0 findeviceapple.lat
-0.0.0.0 findfutureadidas.online
 0.0.0.0 findhaunts.com
 0.0.0.0 findid-apple.cn.com
 0.0.0.0 findimyapple.net.ph
@@ -737019,7 +737002,6 @@
 0.0.0.0 growlikeapple.com
 0.0.0.0 groworganicapples.com
 0.0.0.0 groworganicapples.org
-0.0.0.0 growpathadidas.info
 0.0.0.0 growpineapple.ph
 0.0.0.0 growpineapples.com.tw
 0.0.0.0 growthamazon.ph
@@ -942266,7 +942248,6 @@
 0.0.0.0 itapples.com
 0.0.0.0 itapplestore.com.ph
 0.0.0.0 itatualizarempresascadastro.online
-0.0.0.0 itau-acesse-sua-conta.org
 0.0.0.0 itau-amazonbookawar-swisscom.com.ph
 0.0.0.0 itau-amazonbookawar.ph
 0.0.0.0 itau-amazoncapital.com.ph
@@ -943464,7 +943445,6 @@
 0.0.0.0 jacobbentsen.wixsite.com
 0.0.0.0 jacobgoodapple.workers.dev
 0.0.0.0 jacobhomesappleton.com
-0.0.0.0 jacobrhubbard.github.io
 0.0.0.0 jacobsconcreteappleton.com
 0.0.0.0 jacoidser.me
 0.0.0.0 jacqueapplegate.com
@@ -949550,8 +949530,6 @@
 0.0.0.0 joinlaunchonamazon.com
 0.0.0.0 joinmyamazonguys.agency
 0.0.0.0 joinmyamazonguys.com
-0.0.0.0 joinouradidas.info
-0.0.0.0 joinouradidas.online
 0.0.0.0 joinpineapple.co
 0.0.0.0 joinpineapplepools.com
 0.0.0.0 joinreviveamazon.co

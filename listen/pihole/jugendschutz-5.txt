@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 5 von 9
-# Domains in dieser Datei: 999.916
+# Domains in dieser Datei: 999.906
 0.0.0.0 infatuatelov-ee15.blogspot.pt
 0.0.0.0 infatuatelov-ee15.blogspot.qa
 0.0.0.0 infatuatelov-ee15.blogspot.ro
@@ -18202,7 +18202,6 @@
 0.0.0.0 instantcasinos.cz
 0.0.0.0 instantcasinos.dk
 0.0.0.0 instantcasinos.eu.com
-0.0.0.0 instantcasinos.fr
 0.0.0.0 instantcasinos.games
 0.0.0.0 instantcasinos.info
 0.0.0.0 instantcasinos.ink
@@ -246553,7 +246552,6 @@
 0.0.0.0 juliuscasinos.app
 0.0.0.0 juliuscasinos.bet
 0.0.0.0 juliuscasinos.com
-0.0.0.0 juliuscasinos.fr
 0.0.0.0 juliuscasinos.live
 0.0.0.0 juliuscasinos.net
 0.0.0.0 juliuscasinos.org
@@ -403795,7 +403793,6 @@
 0.0.0.0 l8betslot.com
 0.0.0.0 l8betslots.com
 0.0.0.0 l8c.casino
-0.0.0.0 l8casino.fr
 0.0.0.0 l8dating.com
 0.0.0.0 l8ersk8er6smut.tumblr.com
 0.0.0.0 l8fbjilicasino.ph
@@ -586578,7 +586575,6 @@
 0.0.0.0 livecasino007.com
 0.0.0.0 livecasino1.com
 0.0.0.0 livecasino1.de
-0.0.0.0 livecasino1.fr
 0.0.0.0 livecasino1.lol
 0.0.0.0 livecasino1.xyz
 0.0.0.0 livecasino11okt.pages.dev
@@ -611991,7 +611987,6 @@
 0.0.0.0 loaded.co.uk
 0.0.0.0 loaded420.tumblr.com
 0.0.0.0 loadedcasino.de
-0.0.0.0 loadedcasino.fr
 0.0.0.0 loadeddates.com
 0.0.0.0 loadeddicebets.com
 0.0.0.0 loadedgays.com
@@ -686260,7 +686255,6 @@
 0.0.0.0 lunaslots.de.com
 0.0.0.0 lunaslots.eu
 0.0.0.0 lunaslots.eu.com
-0.0.0.0 lunaslots.fr
 0.0.0.0 lunaslots.net
 0.0.0.0 lunaslots.org
 0.0.0.0 lunaslots.site
@@ -726368,7 +726362,6 @@
 0.0.0.0 magicalcasino.co.uk
 0.0.0.0 magicalcasino.com
 0.0.0.0 magicalcasino.de
-0.0.0.0 magicalcasino.fr
 0.0.0.0 magicalcasino.im
 0.0.0.0 magicalcasino.info
 0.0.0.0 magicalcasino.it
@@ -726620,7 +726613,6 @@
 0.0.0.0 magicalspincasino.com.de
 0.0.0.0 magicalspincasino.de
 0.0.0.0 magicalspincasino.de.com
-0.0.0.0 magicalspincasino.fr
 0.0.0.0 magicalspincasino.info
 0.0.0.0 magicalspincasino.it
 0.0.0.0 magicalspincasino.net
@@ -756711,7 +756703,6 @@
 0.0.0.0 mamabajicasinos.com
 0.0.0.0 mamabasah69.blogspot.com
 0.0.0.0 mamabear.gay
-0.0.0.0 mamabearcoffee.com
 0.0.0.0 mamabet-casino-2026.com
 0.0.0.0 mamabet-casino-nl.nl
 0.0.0.0 mamabet-casino-tech-4633.pages.dev
@@ -867511,7 +867502,6 @@
 0.0.0.0 megawinscasino.co.com
 0.0.0.0 megawinscasino.com
 0.0.0.0 megawinscasino.de
-0.0.0.0 megawinscasino.fr
 0.0.0.0 megawinscasino.net
 0.0.0.0 megawinscasino.net.wpsites.validbox.com
 0.0.0.0 megawinscasino.org

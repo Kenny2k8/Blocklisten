@@ -3,7 +3,7 @@
 # https://github.com/RPiList/specials
 # https://oisd.nl
 # Teil: 2 von 9
-# Domains in dieser Datei: 999.939
+# Domains in dieser Datei: 999.901
 0.0.0.0 bestcryptocasinoph.com
 0.0.0.0 bestcryptocasinopromos.com
 0.0.0.0 bestcryptocasinoreddit.com
@@ -32752,7 +32752,6 @@
 0.0.0.0 betarcticacasino.biz
 0.0.0.0 betarcticacasino.casino
 0.0.0.0 betarcticacasino.co.uk
-0.0.0.0 betarcticacasino.fr
 0.0.0.0 betarcticacasino.help
 0.0.0.0 betarcticacasino.net
 0.0.0.0 betarcticacasino.nl
@@ -48688,7 +48687,6 @@
 0.0.0.0 betonecasino-ro.ro
 0.0.0.0 betonecasino.com.ro
 0.0.0.0 betonecasino.de
-0.0.0.0 betonecasino.fr
 0.0.0.0 betonecasino.info
 0.0.0.0 betonecasino.net
 0.0.0.0 betonecasino.org
@@ -59256,7 +59254,6 @@
 0.0.0.0 bets807.com
 0.0.0.0 bets808.com
 0.0.0.0 bets808.net
-0.0.0.0 bets808.org
 0.0.0.0 bets809.co
 0.0.0.0 bets809.com
 0.0.0.0 bets809.net
@@ -69800,7 +69797,6 @@
 0.0.0.0 betsbunny.de.com
 0.0.0.0 betsbunny.eu
 0.0.0.0 betsbunny.fi
-0.0.0.0 betsbunny.fr
 0.0.0.0 betsbunny.io
 0.0.0.0 betsbunny.net
 0.0.0.0 betsbunny.nl
@@ -81595,7 +81591,6 @@
 0.0.0.0 betslot1a.com
 0.0.0.0 betslot1k.com
 0.0.0.0 betslot2.com
-0.0.0.0 betslot2.org
 0.0.0.0 betslot2.vip
 0.0.0.0 betslot200.com
 0.0.0.0 betslot200.net
@@ -91413,7 +91408,6 @@
 0.0.0.0 betsport7.org
 0.0.0.0 betsport77.com
 0.0.0.0 betsport77.loan
-0.0.0.0 betsport77.net
 0.0.0.0 betsport77.org
 0.0.0.0 betsport777.com
 0.0.0.0 betsport777.com.ph
@@ -107696,7 +107690,6 @@
 0.0.0.0 bettogoal-casino.pages.dev
 0.0.0.0 bettogoal.casino
 0.0.0.0 bettogoalcasino.com
-0.0.0.0 bettogoalcasino.fr
 0.0.0.0 bettogoalcasino.ro
 0.0.0.0 bettogocasino.com
 0.0.0.0 bettogopoker.com
@@ -155231,7 +155224,6 @@
 0.0.0.0 bigs-slots.vip
 0.0.0.0 bigs-topcasino.nargilia-service.ru
 0.0.0.0 bigs-topcasinos.nargilia-service.ru
-0.0.0.0 bigs.bikershop.biz
 0.0.0.0 bigs.com.br
 0.0.0.0 bigsaggytits.net
 0.0.0.0 bigsaggytitspics.com
@@ -297597,7 +297589,6 @@
 0.0.0.0 bonus44.casino
 0.0.0.0 bonus4casino.club
 0.0.0.0 bonus4casino.com
-0.0.0.0 bonus4casino.fr
 0.0.0.0 bonus4casino.net
 0.0.0.0 bonus4casinos.com
 0.0.0.0 bonus4poker.fr
@@ -348800,7 +348791,6 @@
 0.0.0.0 bravocasino.co.uk
 0.0.0.0 bravocasino.com
 0.0.0.0 bravocasino.de
-0.0.0.0 bravocasino.fr
 0.0.0.0 bravocasino.games
 0.0.0.0 bravocasino.gr.com
 0.0.0.0 bravocasino.jp
@@ -531743,7 +531733,6 @@
 0.0.0.0 cashycasino.co
 0.0.0.0 cashycasino.com
 0.0.0.0 cashycasino.de
-0.0.0.0 cashycasino.fr
 0.0.0.0 cashycasino.info
 0.0.0.0 cashycasino.io
 0.0.0.0 cashycasino.net
@@ -647190,7 +647179,6 @@
 0.0.0.0 casinoalawin.de.com
 0.0.0.0 casinoalawin.es
 0.0.0.0 casinoalawin.fi
-0.0.0.0 casinoalawin.fr
 0.0.0.0 casinoalawin.gr
 0.0.0.0 casinoalawin.io
 0.0.0.0 casinoalawin.it
@@ -649671,7 +649659,6 @@
 0.0.0.0 casinoas.co
 0.0.0.0 casinoas.de
 0.0.0.0 casinoas.discount
-0.0.0.0 casinoas.fr
 0.0.0.0 casinoas.icu
 0.0.0.0 casinoas.info
 0.0.0.0 casinoas.io
@@ -652029,7 +652016,6 @@
 0.0.0.0 casinobatasmeja.net
 0.0.0.0 casinobatavia.info
 0.0.0.0 casinobatavia.org
-0.0.0.0 casinobatdinh.co.uk
 0.0.0.0 casinobatdinh.edu.pl
 0.0.0.0 casinobateliereplazza.com
 0.0.0.0 casinobatery.ca
@@ -655840,7 +655826,6 @@
 0.0.0.0 casinobit.uk
 0.0.0.0 casinobit.vip
 0.0.0.0 casinobit.xyz
-0.0.0.0 casinobit1.fr
 0.0.0.0 casinobit8.team
 0.0.0.0 casinobita6.com
 0.0.0.0 casinobitaustralia.com
@@ -662528,7 +662513,6 @@
 0.0.0.0 casinobyw.buzz
 0.0.0.0 casinobywhite.com
 0.0.0.0 casinobyz.buzz
-0.0.0.0 casinobyzance.fr
 0.0.0.0 casinobz.com
 0.0.0.0 casinobz1.buzz
 0.0.0.0 casinobz4.buzz
@@ -666638,7 +666622,6 @@
 0.0.0.0 casinoclassicparty.xyz
 0.0.0.0 casinoclassicph.com
 0.0.0.0 casinoclassics-at.com
-0.0.0.0 casinoclassics-fr.com
 0.0.0.0 casinoclassics-net.pages.dev
 0.0.0.0 casinoclassics-online.com
 0.0.0.0 casinoclassics.at
@@ -666853,7 +666836,6 @@
 0.0.0.0 casinoclick.ca
 0.0.0.0 casinoclick.co.uk
 0.0.0.0 casinoclick.de
-0.0.0.0 casinoclick.fr
 0.0.0.0 casinoclick.net
 0.0.0.0 casinoclick.online
 0.0.0.0 casinoclick.org
@@ -669539,7 +669521,6 @@
 0.0.0.0 casinocrypto.website
 0.0.0.0 casinocrypto.win
 0.0.0.0 casinocrypto.xyz
-0.0.0.0 casinocrypto1.fr
 0.0.0.0 casinocrypto1.lol
 0.0.0.0 casinocrypto2025.com
 0.0.0.0 casinocrypto365.com
@@ -683560,7 +683541,6 @@
 0.0.0.0 casinofranceelite.com
 0.0.0.0 casinofranceenligne.com
 0.0.0.0 casinofranceenligne.eu
-0.0.0.0 casinofranceenligne.fr
 0.0.0.0 casinofranceenligne.info
 0.0.0.0 casinofranceenligne.net
 0.0.0.0 casinofranceenligne.org
@@ -688055,7 +688035,6 @@
 0.0.0.0 casinogodz.de.com
 0.0.0.0 casinogodz.es
 0.0.0.0 casinogodz.fi
-0.0.0.0 casinogodz.fr
 0.0.0.0 casinogodz.ink
 0.0.0.0 casinogodz.it
 0.0.0.0 casinogodz.net
@@ -691433,7 +691412,6 @@
 0.0.0.0 casinohermes.website
 0.0.0.0 casinohermes1.bond
 0.0.0.0 casinohermes1.com
-0.0.0.0 casinohermes1.fr
 0.0.0.0 casinohermes2.bond
 0.0.0.0 casinohermes2.com
 0.0.0.0 casinohermes3.bond
@@ -694741,7 +694719,6 @@
 0.0.0.0 casinoinfernoclub.com
 0.0.0.0 casinoinfernorun.com
 0.0.0.0 casinoinfernos.com
-0.0.0.0 casinoinfernos.fr
 0.0.0.0 casinoinfernos.net
 0.0.0.0 casinoinfernos.pl
 0.0.0.0 casinoinfernosnogamstop.ink
@@ -700430,7 +700407,6 @@
 0.0.0.0 casinoking.xyz
 0.0.0.0 casinoking1.click
 0.0.0.0 casinoking1.com
-0.0.0.0 casinoking1.fr
 0.0.0.0 casinoking1288.com
 0.0.0.0 casinoking24.com
 0.0.0.0 casinoking247.com
@@ -700776,7 +700752,6 @@
 0.0.0.0 casinokings.dk
 0.0.0.0 casinokings.es
 0.0.0.0 casinokings.eu
-0.0.0.0 casinokings.fr
 0.0.0.0 casinokings.frontwebdev.com
 0.0.0.0 casinokings.fun
 0.0.0.0 casinokings.games
@@ -703960,7 +703935,6 @@
 0.0.0.0 casinolariviera.pages.dev
 0.0.0.0 casinolariviera1-com-cf5c04.pages.dev
 0.0.0.0 casinolariviera1.com
-0.0.0.0 casinolariviera1.fr
 0.0.0.0 casinolariviera2.bond
 0.0.0.0 casinolariviera2.com
 0.0.0.0 casinolariviera3.bond
@@ -711405,7 +711379,6 @@
 0.0.0.0 casinomadnix-fr.com
 0.0.0.0 casinomadnix.com
 0.0.0.0 casinomadnix.de
-0.0.0.0 casinomadnix.fr
 0.0.0.0 casinomadnix.info
 0.0.0.0 casinomadnix.net
 0.0.0.0 casinomadnix.org
@@ -715939,7 +715912,6 @@
 0.0.0.0 casinomega.es
 0.0.0.0 casinomega.express
 0.0.0.0 casinomega.fi
-0.0.0.0 casinomega.fr
 0.0.0.0 casinomega.fun
 0.0.0.0 casinomega.im
 0.0.0.0 casinomega.io
@@ -720173,7 +720145,6 @@
 0.0.0.0 casinomobile.directory
 0.0.0.0 casinomobile.es
 0.0.0.0 casinomobile.eu
-0.0.0.0 casinomobile.fr
 0.0.0.0 casinomobile.info
 0.0.0.0 casinomobile.me
 0.0.0.0 casinomobile.net
@@ -730728,7 +730699,6 @@
 0.0.0.0 casinoonlinepaypal-it.pages.dev
 0.0.0.0 casinoonlinepaypal.app
 0.0.0.0 casinoonlinepaypal.co.it
-0.0.0.0 casinoonlinepaypal.it
 0.0.0.0 casinoonlinepaysafecard.com
 0.0.0.0 casinoonlinepaysafecard.de
 0.0.0.0 casinoonlinepaysafecard.net
@@ -748833,7 +748803,6 @@
 0.0.0.0 casinoroyal0.live
 0.0.0.0 casinoroyal1.cam
 0.0.0.0 casinoroyal1.co
-0.0.0.0 casinoroyal1.fr
 0.0.0.0 casinoroyal1.icu
 0.0.0.0 casinoroyal1.live
 0.0.0.0 casinoroyal100.icu
@@ -771584,7 +771553,6 @@
 0.0.0.0 casinospinboss.es
 0.0.0.0 casinospinboss.eu
 0.0.0.0 casinospinboss.fi
-0.0.0.0 casinospinboss.fr
 0.0.0.0 casinospinboss.gr
 0.0.0.0 casinospinboss.info
 0.0.0.0 casinospinboss.io
@@ -777321,7 +777289,6 @@
 0.0.0.0 casinosvirtualeschile.cl
 0.0.0.0 casinosvirtualesperu.com
 0.0.0.0 casinosvirtuels.com
-0.0.0.0 casinosvirtuels.fr
 0.0.0.0 casinosvisa.com
 0.0.0.0 casinosvision.xyz
 0.0.0.0 casinosvivodom.com
@@ -780192,7 +780159,6 @@
 0.0.0.0 casinotogether.site
 0.0.0.0 casinotogether.xyz
 0.0.0.0 casinotogether1.com
-0.0.0.0 casinotogether1.fr
 0.0.0.0 casinotogether1750866479.zendesk.com
 0.0.0.0 casinotogether2.com
 0.0.0.0 casinotogether3.com
@@ -781325,7 +781291,6 @@
 0.0.0.0 casinotower.com.de
 0.0.0.0 casinotower.de
 0.0.0.0 casinotower.de.com
-0.0.0.0 casinotower.fr
 0.0.0.0 casinotower.it.com
 0.0.0.0 casinotower.net
 0.0.0.0 casinotower.org
@@ -840438,7 +840403,6 @@
 0.0.0.0 cec18.cc
 0.0.0.0 cec18.com
 0.0.0.0 cec18.pro
-0.0.0.0 cec2aeb59ce74a933b249b838d5b182264cb6c83.ph
 0.0.0.0 cecacowoodryn.bar
 0.0.0.0 cecadsoft.com
 0.0.0.0 cecafieirl.com
@@ -911168,7 +911132,6 @@
 0.0.0.0 chericasino.de
 0.0.0.0 chericasino.es
 0.0.0.0 chericasino.eu
-0.0.0.0 chericasino.fr
 0.0.0.0 chericasino.lol
 0.0.0.0 chericasino.mom
 0.0.0.0 chericasino.net
@@ -957591,7 +957554,6 @@
 0.0.0.0 cimalivehd.blogspot.sn
 0.0.0.0 cimalivehd.blogspot.tw
 0.0.0.0 cimalivehd.blogspot.ug
-0.0.0.0 cimanchesterescorts.co.uk
 0.0.0.0 cimanqpcixugayvngfe.fis.thf.globaltest.prod.sadbirds.aws.a2z.eu
 0.0.0.0 cimaporno.en.wanadoo.es
 0.0.0.0 cimaproject.com

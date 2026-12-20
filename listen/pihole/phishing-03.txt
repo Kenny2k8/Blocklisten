@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 3 von 33
-# Domains in dieser Datei: 999.971
+# Domains in dieser Datei: 999.970
 0.0.0.0 rb-ags.de.tatar
 0.0.0.0 rb-ags.de.tattoo
 0.0.0.0 rb-ags.de.tax
@@ -624293,7 +624293,6 @@
 0.0.0.0 skeb.de
 0.0.0.0 sked.de
 0.0.0.0 skeet.skeers.lat
-0.0.0.0 skegeegurll.wixstudio.io
 0.0.0.0 skeill.com
 0.0.0.0 skemapple.com
 0.0.0.0 sken.de

@@ -5,7 +5,7 @@
 # https://www.einmalzahlungzweihundert.de/bl-einmalzahlung.txt
 # https://phishing.army/download/phishing_army_blocklist_extended.txt
 # Teil: 5 von 33
-# Domains in dieser Datei: 999.988
+# Domains in dieser Datei: 999.984
 0.0.0.0 stadtsparkasse-schwalmsadtt.de
 0.0.0.0 stadtsparkasse-schwalmsatadt.de
 0.0.0.0 stadtsparkasse-schwalmsatdt.de
@@ -15686,7 +15686,6 @@
 0.0.0.0 store.steampoweredn.com
 0.0.0.0 store.steampoweredo.com
 0.0.0.0 store.steampoweredp.com
-0.0.0.0 store.steampoweredq.com
 0.0.0.0 store.steampoweredr.com
 0.0.0.0 store.steampowereds.com
 0.0.0.0 store.steampoweredt.com
@@ -30165,7 +30164,6 @@
 0.0.0.0 support-apple.com.ph
 0.0.0.0 support-apple.com.se
 0.0.0.0 support-apple.compt.com
-0.0.0.0 support-apple.digital
 0.0.0.0 support-apple.eu.com
 0.0.0.0 support-apple.group
 0.0.0.0 support-apple.help
@@ -30181,7 +30179,6 @@
 0.0.0.0 support-apple.ru.com
 0.0.0.0 support-apple.rusteve.com
 0.0.0.0 support-apple.site
-0.0.0.0 support-apple.top
 0.0.0.0 support-apple.uk.com
 0.0.0.0 support-apple.us
 0.0.0.0 support-apple.us.com
@@ -110498,7 +110495,6 @@
 0.0.0.0 talentadidasmatch.info
 0.0.0.0 talentamazon.com
 0.0.0.0 talentnetworkproductions.com
-0.0.0.0 talentnextadidas.info
 0.0.0.0 talento-credix.vercel.app
 0.0.0.0 talia.de
 0.0.0.0 taliaapple.com
